@@ -154,7 +154,7 @@ export const photos = [
   {
     src: "/photos/students.webp",
     alt: "Jimmy Inman with two medal-winning students in a Covington High gym",
-    caption: "With Lions athletes",
+    caption: "Recognizing student athletes",
   },
   {
     src: "/photos/family-stadium.webp",
