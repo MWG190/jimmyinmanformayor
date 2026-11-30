@@ -59,7 +59,7 @@ export const pillars = [
   {
     title: "Continuity",
     promise: "Keep what is working and build on it, with no learning curve on day one.",
-    proof: "On the council since 2023, already working with Public Works, the Covington Police and Fire Departments, and St. Tammany Parish.",
+    proof: "On the council since 2023, already working with Public Works, the Covington Police and Fire Departments, and city administrative staff.",
   },
   {
     title: "Commitment",
