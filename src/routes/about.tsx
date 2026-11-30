@@ -61,14 +61,29 @@ function About() {
           </Link>
         </div>
         <div className="grid content-start gap-4">
-          <img
-            src="/photos/graduation.webp"
-            alt="Jimmy Inman in academic regalia with a St. Tammany graduate"
-            className="w-full object-cover"
-          />
+          <figure>
+            <img
+              src="/photos/family-austin.webp"
+              alt="Jimmy Inman with his wife Gina and son Austin"
+              width={857}
+              height={427}
+              className="w-full object-cover"
+            />
+            <figcaption className="mt-2 text-sm font-semibold text-navy">Jimmy, Gina and Austin</figcaption>
+          </figure>
           <div className="grid grid-cols-2 gap-4">
-            <img src="/photos/family-stadium.webp" alt="Jimmy and Gina at a night game" className="aspect-square w-full object-cover" />
-            <img src="/photos/navy-dress.webp" alt="Jimmy Inman in U.S. Navy dress uniform" className="aspect-square w-full object-cover object-top" />
+            <img
+              src="/photos/graduation.webp"
+              alt="Jimmy Inman in academic regalia with a St. Tammany graduate"
+              loading="lazy"
+              className="aspect-square w-full object-cover"
+            />
+            <img
+              src="/photos/navy-sn.webp"
+              alt="Seaman Jimmy Inman's U.S. Navy cruise book photo"
+              loading="lazy"
+              className="aspect-square w-full object-cover object-top"
+            />
           </div>
         </div>
       </section>

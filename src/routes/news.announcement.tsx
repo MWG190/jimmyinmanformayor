@@ -23,13 +23,16 @@ function News() {
           Educator, coach, Navy veteran, and District D representative says the city needs a mayor
           who will be a steward for our future.
         </p>
-        <img
-          src="/photos/hero-trailhead-960.webp"
-          alt="Jimmy Inman at the Covington Trailhead"
-          width={960}
-          height={542}
-          className="mt-8 w-full object-cover"
-        />
+        <figure className="mt-8">
+          <img
+            src="/photos/kickoff.webp"
+            alt="Jimmy Inman at the campaign kickoff"
+            width={960}
+            height={617}
+            className="w-full object-cover"
+          />
+          <figcaption className="mt-2 text-sm font-semibold text-navy">At the campaign kickoff</figcaption>
+        </figure>
         <div className="mt-8 space-y-5 text-lg leading-relaxed">
           <p>
             Covington City Councilman Jimmy Inman announced that he will be a candidate for Mayor of

@@ -147,6 +147,11 @@ export const photos = [
     caption: "At the city podium",
   },
   {
+    src: "/photos/commencement.webp",
+    alt: "Jimmy Inman in academic regalia with a smiling graduate giving a thumbs-up",
+    caption: "Commencement day",
+  },
+  {
     src: "/photos/students.webp",
     alt: "Jimmy Inman with two medal-winning students in a Covington High gym",
     caption: "With Lions athletes",
