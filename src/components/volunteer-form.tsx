@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { contact, helpOptions } from "@/lib/campaign";
-import { sendToCampaign, type SubmitState } from "@/lib/forms";
+import { saveSignup, type SubmitState } from "@/lib/forms";
 
 const label = "grid gap-1 text-sm font-semibold text-navy";
 
@@ -16,13 +16,14 @@ export function VolunteerForm() {
     setName(first.split(" ")[0] ?? "");
     setState("sending");
     try {
-      await sendToCampaign("New volunteer: jimmyinmanformayor.com", {
-        Name: first,
-        Email: String(data.get("email") ?? "").trim(),
-        Phone: String(data.get("phone") ?? "").trim(),
-        Neighborhood: String(data.get("neighborhood") ?? "").trim(),
-        "Wants to help with": data.getAll("help").map(String).join(", ") || "Not specified",
-        Message: String(data.get("message") ?? "").trim(),
+      await saveSignup({
+        kind: "volunteer",
+        name: first,
+        email: String(data.get("email") ?? "").trim(),
+        phone: String(data.get("phone") ?? "").trim(),
+        neighborhood: String(data.get("neighborhood") ?? "").trim(),
+        help: data.getAll("help").map(String),
+        message: String(data.get("message") ?? "").trim(),
       });
       setState("sent");
     } catch {
@@ -35,7 +36,7 @@ export function VolunteerForm() {
       <div className="border border-line bg-cream p-6" role="status">
         <h3 className="text-3xl text-navy">Thank you{name ? `, ${name}` : ""}.</h3>
         <p className="mt-3 leading-relaxed">
-          Your note went straight to the campaign. Someone will reach out soon. Questions before then? Call{" "}
+          You’re on the campaign’s list. Someone will reach out soon. Questions before then? Call{" "}
           <a href={contact.phoneHref} className="font-semibold text-navy underline decoration-gold underline-offset-4">
             {contact.phone}
           </a>

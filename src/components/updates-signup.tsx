@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { sendToCampaign, type SubmitState } from "@/lib/forms";
+import { saveSignup, type SubmitState } from "@/lib/forms";
 
 /** Two-field "Get updates" sign-up. `tone` picks colors for light or navy backgrounds. */
 export function UpdatesSignup({ tone = "light", id = "updates" }: { tone?: "light" | "dark"; id?: string }) {
@@ -12,10 +12,10 @@ export function UpdatesSignup({ tone = "light", id = "updates" }: { tone?: "ligh
     if (String(data.get("_honey") ?? "")) return;
     setState("sending");
     try {
-      await sendToCampaign("Get updates sign-up: jimmyinmanformayor.com", {
-        Email: String(data.get("email") ?? "").trim(),
-        Phone: String(data.get("phone") ?? "").trim(),
-        "Wants to help with": "Campaign updates",
+      await saveSignup({
+        kind: "updates",
+        email: String(data.get("email") ?? "").trim(),
+        phone: String(data.get("phone") ?? "").trim(),
       });
       setState("sent");
     } catch {
