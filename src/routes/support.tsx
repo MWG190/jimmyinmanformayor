@@ -1,60 +1,92 @@
-import { createFileRoute } from "@tanstack/react-router";
-import { PageIntro } from "@/components/page-intro";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteShell } from "@/components/site-shell";
 import { VolunteerForm } from "@/components/volunteer-form";
-import { election, ways } from "@/lib/campaign";
+import { contact, election, pageTitle, ways } from "@/lib/campaign";
 
-export const Route = createFileRoute("/support")({ component: Support });
+export const Route = createFileRoute("/support")({
+  head: () => ({ meta: [{ title: pageTitle("Volunteer") }] }),
+  component: Support,
+});
 
 function Support() {
   return (
     <SiteShell>
-      <PageIntro kicker="Support" title="This campaign begins with you">
-        <p>
-          Tell a neighbor. Host a coffee. Walk a block. Jimmy will spend the coming months walking
-          neighborhoods, listening to residents and businesses, and laying out a more detailed
-          platform.
-        </p>
-      </PageIntro>
+      <section className="border-b border-line">
+        <div className="mx-auto grid max-w-6xl gap-10 px-5 py-10 sm:px-8 lg:grid-cols-2 lg:py-16">
+          <div>
+            <p className="kicker">Join the team</p>
+            <h1 className="mt-2 text-6xl leading-[0.9] font-extrabold text-navy uppercase italic sm:text-7xl">I’m Inman</h1>
+            <p className="mt-5 max-w-xl text-lg leading-relaxed">
+              Tell a neighbor. Host a coffee. Walk a block. Jimmy will spend the coming months walking neighborhoods and
+              listening to residents and businesses. Sign up and the campaign will be in touch.
+            </p>
+            <p className="mt-4 text-lg">
+              Prefer to talk? Call{" "}
+              <a href={contact.phoneHref} className="font-semibold text-navy underline decoration-gold underline-offset-4">
+                {contact.phone}
+              </a>{" "}
+              or email{" "}
+              <a href={`mailto:${contact.email}`} className="font-semibold text-navy underline decoration-gold underline-offset-4">
+                {contact.email}
+              </a>
+              .
+            </p>
+            <dl className="mt-8 hidden divide-y divide-line border-y border-line text-sm leading-relaxed lg:block">
+              <ElectionDates />
+            </dl>
+          </div>
+          <VolunteerForm />
+        </div>
+      </section>
 
       <section className="border-b border-line bg-cream">
-        <div className="mx-auto grid max-w-6xl gap-8 px-5 py-10 sm:grid-cols-2 sm:px-8 lg:grid-cols-4">
-          {ways.map((item) => (
-            <article key={item.title}>
-              <h2 className="font-display text-2xl text-navy">{item.title}</h2>
-              <p className="mt-2 leading-relaxed">{item.copy}</p>
-            </article>
-          ))}
+        <div className="mx-auto max-w-6xl px-5 py-12 sm:px-8">
+          <h2 className="text-4xl text-navy">Ways to help</h2>
+          <div className="mt-6 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+            {ways.map((item) => (
+              <article key={item.title} className="border-t-2 border-gold pt-3">
+                <h3 className="text-2xl text-navy">{item.title}</h3>
+                <p className="mt-1 leading-relaxed">{item.copy}</p>
+              </article>
+            ))}
+          </div>
+          <p className="mt-8">
+            Want to give instead?{" "}
+            <Link to="/donate" className="font-semibold text-navy underline decoration-gold underline-offset-4">
+              Donate to the campaign
+            </Link>
+            .
+          </p>
         </div>
       </section>
 
-      <section className="mx-auto grid max-w-6xl gap-12 px-5 py-14 sm:px-8 lg:grid-cols-2 lg:py-16">
-        <div>
-          <h2 className="font-display text-4xl text-navy">I’M INMAN</h2>
-          <p className="mt-4 text-lg leading-relaxed">
-            Leave a note here. It stays in this browser. You can also call the campaign at (985) 801-9750.
-          </p>
-          <dl className="mt-8 divide-y divide-line border-y border-line text-sm leading-relaxed">
-            <div className="grid gap-1 py-3 sm:grid-cols-[9rem_1fr]">
-              <dt className="font-semibold text-navy">Register</dt>
-              <dd>In person or by mail, by {election.registration}</dd>
-            </div>
-            <div className="grid gap-1 py-3 sm:grid-cols-[9rem_1fr]">
-              <dt className="font-semibold text-navy">Early voting</dt>
-              <dd>{election.earlyVoting}</dd>
-            </div>
-            <div className="grid gap-1 py-3 sm:grid-cols-[9rem_1fr]">
-              <dt className="font-semibold text-navy">Primary</dt>
-              <dd>{election.primary}</dd>
-            </div>
-            <div className="grid gap-1 py-3 sm:grid-cols-[9rem_1fr]">
-              <dt className="font-semibold text-navy">General, if needed</dt>
-              <dd>{election.general}</dd>
-            </div>
+      <section className="lg:hidden">
+        <div className="mx-auto max-w-6xl px-5 py-10 sm:px-8">
+          <h2 className="text-3xl text-navy">Election dates</h2>
+          <dl className="mt-4 divide-y divide-line border-y border-line text-sm leading-relaxed">
+            <ElectionDates />
           </dl>
         </div>
-        <VolunteerForm />
       </section>
     </SiteShell>
+  );
+}
+
+function ElectionDates() {
+  const rows = [
+    ["Register", `In person or by mail, by ${election.registration}`],
+    ["Early voting", election.earlyVoting],
+    ["Primary", election.primary],
+    ["General, if needed", election.general],
+  ];
+  return (
+    <>
+      {rows.map(([term, detail]) => (
+        <div key={term} className="grid gap-1 py-3 sm:grid-cols-[9rem_1fr]">
+          <dt className="font-semibold text-navy">{term}</dt>
+          <dd>{detail}</dd>
+        </div>
+      ))}
+    </>
   );
 }

@@ -1,6 +1,14 @@
 export const PRIMARY = new Date("2027-04-17T07:00:00-05:00");
 export const GENERAL = new Date("2027-05-29T07:00:00-05:00");
 
+export const SITE_URL = "https://jimmyinmanformayor.com";
+export const SITE_NAME = "Jimmy Inman for Mayor";
+
+/** Page title helper: "About Jimmy · Jimmy Inman for Mayor". */
+export function pageTitle(title?: string) {
+  return title ? `${title} · ${SITE_NAME}` : `${SITE_NAME} · Covington, Louisiana`;
+}
+
 export const election = {
   primary: "Saturday, April 17, 2027",
   general: "Saturday, May 29, 2027",
@@ -8,29 +16,55 @@ export const election = {
   registration: "March 17, 2027",
 } as const;
 
+export const contact = {
+  email: "inmanformayor@gmail.com",
+  phone: "(985) 801-9750",
+  phoneHref: "tel:+19858019750",
+  street: "617 Lakewood Northshore Drive",
+  cityStateZip: "Covington, LA 70433",
+} as const;
+
+/**
+ * Online donation page (ActBlue, WinRed, Anedot, etc.). Leave empty until the
+ * campaign has one: the Donate page then shows the check-by-mail option only.
+ */
+export const DONATE_URL = "";
+
+/** Social profiles. Empty entries are not shown. */
+export const social = {
+  facebook: "",
+  instagram: "",
+} as const;
+
+/**
+ * Form sign-ups are emailed to the campaign through FormSubmit
+ * (https://formsubmit.co). The first submission sends a one-time
+ * activation email to this address; click it once and every sign-up after
+ * that arrives as an email.
+ */
+export const FORM_ENDPOINT = `https://formsubmit.co/ajax/${contact.email}`;
+
 export const nav = [
-  { to: "/", label: "Home" },
   { to: "/about", label: "About" },
   { to: "/priorities", label: "Priorities" },
   { to: "/news", label: "News" },
-  { to: "/support", label: "Support" },
 ] as const;
 
 export const pillars = [
   {
-    kicker: "The past",
     title: "Community",
-    copy: "Community is the past we have inherited. It helps define who we are as a city.",
+    promise: "Covington has been Jimmy’s home since 1973. He will lead it like a neighbor.",
+    proof: "32 years teaching and 25 years coaching at Covington High. Three generations of Covington ties, formed in the pew, on the field, and around kitchen tables.",
   },
   {
-    kicker: "The present",
     title: "Continuity",
-    copy: "Continuity puts long-term relationships to work. Those ties were formed in the pew, on the field, in the classroom, and around kitchen tables.",
+    promise: "Keep what is working and build on it, with no learning curve on day one.",
+    proof: "On the council since 2023, already working with Public Works, the Covington Police and Fire Departments, and St. Tammany Parish.",
   },
   {
-    kicker: "The future",
     title: "Commitment",
-    copy: "A coach’s mindset is process driven. You do not abandon a winning formula. You study it. You embrace it. When something needs to be assessed, you take a diligent, comprehensive approach.",
+    promise: "Follow the work through, the way a coach runs a season: study it, assess it, finish it.",
+    proof: "Helped stop the Mile Branch concrete canal. Shaped the Tyler & Jefferson corridor study so the city can seek funding.",
   },
 ] as const;
 
@@ -54,10 +88,22 @@ export const record = [
 ] as const;
 
 export const highlights = [
-  { title: "Mile Branch", copy: "With the city and residents, kept a scenic waterway from becoming a concrete canal." },
-  { title: "Tyler & Jefferson", copy: "A corridor study shaped so the city can seek Regional Planning Commission funding." },
-  { title: "Drainage", copy: "Mile Branch, Blue Swamp, Simpson, St. Paul, MLK, and Mackie — across departments and agencies." },
-  { title: "Public safety", copy: "Speed, patrols, and the rules of the road, plus a voice for neighbors on noise and school traffic." },
+  {
+    title: "Mile Branch",
+    copy: "Helped stop an Army Corps plan to turn a Scenic Waterway into a concrete canal 80 feet wide and 40 feet deep.",
+  },
+  {
+    title: "Tyler & Jefferson",
+    copy: "A corridor study for the streets that carry our schools, churches and courthouse, shaped so the city can seek Regional Planning Commission funding.",
+  },
+  {
+    title: "Drainage",
+    copy: "Mile Branch, Blue Swamp, Simpson, St. Paul, MLK, and Mackie: city departments and the parish working the same problem.",
+  },
+  {
+    title: "Public safety",
+    copy: "Speed mitigation, more patrols, and a youth lesson on the rules of the road, plus a voice for neighbors on noise and school traffic.",
+  },
 ] as const;
 
 export const priorities = [
@@ -79,34 +125,52 @@ export const priorities = [
   },
 ] as const;
 
+export const helpOptions = [
+  "Walk a neighborhood",
+  "Host a coffee",
+  "Yard sign",
+  "Share with friends",
+  "Just keep me updated",
+] as const;
+
 export const ways = [
   { title: "Walk a block", copy: "A conversation on your block is still how neighbors find their way." },
   { title: "Host a coffee", copy: "A kitchen table is the right size for this campaign." },
   { title: "Yard sign", copy: "A sign with the water tower tells your street you are with Jimmy." },
-  { title: "Stay in touch", copy: "Dates, walks, and simple ways to help, as they come up." },
+  { title: "Tell a neighbor", copy: "If Jimmy was your teacher, your coach, or your councilman, say so." },
 ] as const;
 
 export const photos = [
   {
-    src: "/photos/podium.jpg",
+    src: "/photos/podium.webp",
     alt: "Jimmy Inman speaking at a City of Covington podium",
     caption: "At the city podium",
   },
   {
-    src: "/photos/students.jpg",
+    src: "/photos/students.webp",
     alt: "Jimmy Inman with two medal-winning students in a Covington High gym",
     caption: "With Lions athletes",
   },
   {
-    src: "/photos/family-stadium.jpg",
+    src: "/photos/family-stadium.webp",
     alt: "Jimmy Inman and his wife Gina at a night game",
     caption: "Jimmy and Gina",
   },
 ] as const;
 
 export const stats = [
-  { kind: "count", value: 32, label: "Years teaching" },
-  { kind: "count", value: 25, label: "Years coaching" },
-  { kind: "count", value: 4, label: "Years, District D" },
-  { kind: "navy", label: "USS Comte de Grasse" },
+  { value: "32", label: "Years teaching" },
+  { value: "25", label: "Years coaching" },
+  { value: "2023", label: "On the council since" },
+  { value: "U.S. Navy", label: "USS Comte de Grasse" },
+] as const;
+
+export const posts = [
+  {
+    slug: "announcement",
+    date: "October 2, 2026",
+    title: "Covington Councilman Jimmy Inman announces candidacy for Mayor",
+    summary:
+      "Educator, coach, Navy veteran, and District D representative says the city needs a mayor who will be a steward for our future.",
+  },
 ] as const;

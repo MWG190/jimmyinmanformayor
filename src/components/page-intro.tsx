@@ -5,15 +5,15 @@ export function PageIntro({
   title,
   children,
 }: {
-  kicker: string;
+  kicker?: string;
   title: string;
   children?: ReactNode;
 }) {
   return (
     <header className="border-b border-line">
       <div className="mx-auto max-w-6xl px-5 py-12 sm:px-8 sm:py-16">
-        <p className="text-xs font-semibold tracking-widest text-gold-deep uppercase">{kicker}</p>
-        <h1 className="mt-3 max-w-3xl font-display text-4xl leading-tight text-navy sm:text-5xl">{title}</h1>
+        {kicker ? <p className="kicker">{kicker}</p> : null}
+        <h1 className="mt-2 max-w-3xl text-5xl leading-[0.95] text-navy sm:text-6xl">{title}</h1>
         {children ? <div className="mt-5 max-w-2xl text-lg leading-relaxed">{children}</div> : null}
       </div>
     </header>

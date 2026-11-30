@@ -1,15 +1,19 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteShell } from "@/components/site-shell";
-import { election } from "@/lib/campaign";
+import { election, pageTitle } from "@/lib/campaign";
 
-export const Route = createFileRoute("/news")({ component: News });
+export const Route = createFileRoute("/news/announcement")({
+  head: () => ({ meta: [{ title: pageTitle("Inman announces candidacy for Mayor") }] }),
+  component: News,
+});
 
 function News() {
   return (
     <SiteShell>
       <article className="mx-auto max-w-3xl px-5 py-14 sm:px-8 sm:py-16">
-        <p className="text-xs font-semibold tracking-widest text-gold-deep uppercase">For immediate release</p>
-        <h1 className="mt-3 font-display text-4xl leading-tight text-navy sm:text-5xl">
+        <Link to="/news" className="text-sm font-semibold text-navy underline decoration-gold underline-offset-4">← All news</Link>
+        <p className="kicker mt-6">Press release</p>
+        <h1 className="mt-2 text-5xl leading-[0.95] text-navy sm:text-6xl">
           Covington Councilman Jimmy Inman announces candidacy for Mayor
         </h1>
         <p className="mt-4 text-sm font-semibold tracking-wide text-muted uppercase">
@@ -20,9 +24,11 @@ function News() {
           who will be a steward for our future.
         </p>
         <img
-          src="/photos/headshot.jpg"
-          alt="Jimmy Inman"
-          className="mt-8 aspect-4/5 w-full max-w-xs object-cover object-top"
+          src="/photos/hero-trailhead-960.webp"
+          alt="Jimmy Inman at the Covington Trailhead"
+          width={960}
+          height={542}
+          className="mt-8 w-full object-cover"
         />
         <div className="mt-8 space-y-5 text-lg leading-relaxed">
           <p>
@@ -64,17 +70,19 @@ function News() {
             is {election.general}. Inman said he will spend the coming months walking neighborhoods,
             listening to residents and businesses, and laying out a more detailed platform.
           </p>
-          <p className="font-display text-2xl leading-snug text-navy">
+          <p className="border-l-4 border-gold pl-5 font-serif text-2xl leading-snug text-navy">
             “I am not running against anyone. I am running for Covington and the incredibly important
             position of Mayor.”
           </p>
         </div>
-        <Link
-          to="/support"
-          className="mt-8 inline-flex h-12 items-center bg-gold px-5 font-semibold text-navy hover:bg-navy hover:text-paper"
-        >
-          I’M INMAN
-        </Link>
+        <div className="mt-8 flex flex-wrap gap-3">
+          <Link to="/support" className="btn btn-primary">
+            Volunteer
+          </Link>
+          <Link to="/donate" className="btn btn-outline">
+            Donate
+          </Link>
+        </div>
       </article>
     </SiteShell>
   );
