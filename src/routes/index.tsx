@@ -23,8 +23,8 @@ function Home() {
             </h1>
             <p className="mt-5 text-lg font-semibold text-navy">Teacher. Coach. Navy veteran. Your District&nbsp;D councilman.</p>
             <p className="mt-3 max-w-xl text-lg leading-relaxed">
-              Steady, hands-on leadership to keep Covington working: on drainage, safe streets, and the neighborhoods we
-              call home.
+              Steady, hands-on leadership to keep Covington working on: infrastructure, public safety, and the
+              neighborhoods we call home.
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
               <Link to="/support" className="btn btn-primary">
