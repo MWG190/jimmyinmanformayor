@@ -131,10 +131,10 @@ function Home() {
       </section>
 
       <section aria-label="Photos from the campaign">
-        <div className="mx-auto grid max-w-6xl gap-px bg-line sm:grid-cols-3">
+        <div className="mx-auto grid max-w-6xl gap-px bg-line sm:grid-cols-2 lg:grid-cols-4">
           {photos.map((photo) => (
             <figure key={photo.src} className="bg-paper">
-              <img src={photo.src} alt={photo.alt} loading="lazy" className="aspect-4/3 w-full object-cover" />
+              <img src={photo.src} alt={photo.alt} loading="lazy" className="aspect-4/3 w-full object-cover object-[center_25%]" />
               <figcaption className="px-4 py-3 text-sm font-semibold text-navy">{photo.caption}</figcaption>
             </figure>
           ))}
