@@ -2,17 +2,21 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageIntro } from "@/components/page-intro";
 import { SiteShell } from "@/components/site-shell";
 import { StatStrip } from "@/components/stat-strip";
+import { pageTitle } from "@/lib/campaign";
 
-export const Route = createFileRoute("/about")({ component: About });
+export const Route = createFileRoute("/about")({
+  head: () => ({ meta: [{ title: pageTitle("About Jimmy") }] }),
+  component: About,
+});
 
 function About() {
   return (
     <SiteShell>
-      <PageIntro kicker="About" title="A lifetime in this town">
+      <PageIntro title="A lifetime in this town">
         <p>
-          James “Jimmy” Inman, 57, has represented District D since 2023. He and his wife, Gina, live
-          in Lakewood Northshore. Covington has been home since 1973. The next mayor takes office July 1,
-          2027.
+          Covington has been Jimmy Inman’s home since 1973. He has taught and coached its children for three
+          decades, served his country in the U.S. Navy, and has represented District D on the City Council
+          since 2023.
         </p>
       </PageIntro>
 
@@ -44,27 +48,27 @@ function About() {
             city hall: clearer communication on drainage, traffic, public safety, and neighborhood
             concerns.
           </p>
-          <p className="font-display text-2xl leading-snug text-navy">
+          <p className="border-l-4 border-gold pl-5 font-serif text-2xl leading-snug text-navy">
             “I have been blessed to teach in our community, coach children from our area, and
             represent our residents. This city gave my family a home. I want to ensure that Covington
             continues to be a place that people desire to call home themselves.”
           </p>
           <Link
             to="/priorities"
-            className="inline-flex h-12 items-center bg-navy px-5 text-base font-semibold text-paper hover:bg-gold hover:text-navy"
+            className="btn btn-navy"
           >
             See the priorities
           </Link>
         </div>
         <div className="grid content-start gap-4">
           <img
-            src="/photos/graduation.jpg"
+            src="/photos/graduation.webp"
             alt="Jimmy Inman in academic regalia with a St. Tammany graduate"
             className="w-full object-cover"
           />
           <div className="grid grid-cols-2 gap-4">
-            <img src="/photos/family-stadium.jpg" alt="Jimmy and Gina at a night game" className="aspect-square w-full object-cover" />
-            <img src="/photos/navy-dress.jpg" alt="Jimmy Inman in U.S. Navy dress uniform" className="aspect-square w-full object-cover object-top" />
+            <img src="/photos/family-stadium.webp" alt="Jimmy and Gina at a night game" className="aspect-square w-full object-cover" />
+            <img src="/photos/navy-dress.webp" alt="Jimmy Inman in U.S. Navy dress uniform" className="aspect-square w-full object-cover object-top" />
           </div>
         </div>
       </section>
