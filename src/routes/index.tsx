@@ -59,7 +59,7 @@ function Home() {
         <div className="mx-auto max-w-6xl px-5 py-14 sm:px-8">
           <blockquote className="max-w-3xl border-l-4 border-gold pl-6">
             <p className="font-serif text-3xl leading-snug text-navy sm:text-4xl">
-              “This campaign isn’t about anyone else. It’s about Covington, and the job of Mayor.”
+              “This campaign isn’t about anyone else. It’s about Covington, and the important position of Mayor.”
             </p>
             <footer className="mt-4 text-sm font-semibold text-gold-deep">Jimmy Inman</footer>
           </blockquote>

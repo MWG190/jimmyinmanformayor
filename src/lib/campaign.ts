@@ -79,7 +79,7 @@ export const record = [
   },
   {
     title: "Drainage",
-    copy: "Encouraged city departments to work together on drainage along Mile Branch, Blue Swamp Creek, Simpson Creek, St. Paul Creek, MLK Creek, and Mackie Creek — with Public Works, the Covington Fire Department, Parish Councilman Larry Rolling, and St. Tammany Parish staff.",
+    copy: "Brought multiple city departments and the parish government together on drainage along Mile Branch and Simpson Creek — with Public Works, the Covington Fire Department, Parish Councilman Larry Rolling, and St. Tammany Parish staff.",
   },
   {
     title: "Public safety",
@@ -98,7 +98,7 @@ export const highlights = [
   },
   {
     title: "Drainage",
-    copy: "Mile Branch, Blue Swamp, Simpson, St. Paul, MLK, and Mackie: city departments and the parish working the same problem.",
+    copy: "Mile Branch and Simpson Creek: multiple city departments and the parish government working together. Synergy in action.",
   },
   {
     title: "Public safety",
@@ -113,7 +113,7 @@ export const priorities = [
   },
   {
     title: "Drainage, tended together",
-    copy: "Mile Branch, Blue Swamp, Simpson, St. Paul, MLK, and Mackie. The useful pattern has been departments and agencies working the same problem.",
+    copy: "Mile Branch and Simpson Creek show what works: multiple city departments and the parish government working together.",
   },
   {
     title: "Keep the corridors moving",
