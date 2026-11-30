@@ -15,8 +15,8 @@ function Privacy() {
         <div className="space-y-4">
           <p>
             When you sign up to volunteer or get updates, the details you enter (name, email, phone, neighborhood and
-            any note) are emailed to the campaign through FormSubmit, a form-delivery service. The campaign uses them
-            only to contact you about Jimmy Inman’s campaign.
+            any note) are stored securely in the campaign’s own database. The campaign uses them only to contact you
+            about Jimmy Inman’s campaign.
           </p>
           <p>Your information is never sold or shared with other campaigns or organizations.</p>
           <p>

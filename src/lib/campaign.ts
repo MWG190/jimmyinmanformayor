@@ -37,12 +37,13 @@ export const social = {
 } as const;
 
 /**
- * Form sign-ups are emailed to the campaign through FormSubmit
- * (https://formsubmit.co). The first submission sends a one-time
- * activation email to this address; click it once and every sign-up after
- * that arrives as an email.
+ * Volunteer and "Get updates" sign-ups are saved to the campaign's Supabase
+ * database (project "inman-campaign", table "signups"). The key below is
+ * Supabase's public "publishable" key: it can only add sign-ups, never read,
+ * change or delete them.
  */
-export const FORM_ENDPOINT = `https://formsubmit.co/ajax/${contact.email}`;
+export const SIGNUPS_ENDPOINT = "https://ytrxgdrslnlcdjvzuvhf.supabase.co/rest/v1/signups";
+export const SIGNUPS_KEY = "sb_publishable_aZzFGB9-kcu35273WGD8og_0bq5dX4B";
 
 export const nav = [
   { to: "/about", label: "About" },
