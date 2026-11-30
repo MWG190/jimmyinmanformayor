@@ -167,7 +167,7 @@ export const stats = [
   { value: "32", label: "Years teaching" },
   { value: "25", label: "Years coaching" },
   { value: "2023", label: "On the council since" },
-  { value: "U.S. Navy", label: "USS Comte de Grasse" },
+  { value: "U.S. Navy", label: "Awarded an Armed Forces Expeditionary Service Medal" },
 ] as const;
 
 export const posts = [
