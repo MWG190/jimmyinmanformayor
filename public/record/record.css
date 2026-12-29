@@ -1,0 +1,348 @@
+/* Jimmy's Record ("Rooted in Covington"), carried over from the v3.3 mockup.
+   Scoped to #ji-record. Fonts map to the site's Source Sans 3 and Fraunces. */
+#ji-record{--blue:#001333;--ink:#0b2446;--muted:#475e74;--gold:#edcc91;--brass:#80591e;--paper:#faf7ef;--line:#ded9cd;--serif:"Fraunces Variable",Georgia,serif;--shade:0 6px 22px #40321c09;background:#f7f4eb;color:var(--ink);font:16px/1.5 "Source Sans 3 Variable",Arial,sans-serif;min-height:100vh}
+#ji-record *{box-sizing:border-box}
+#ji-record :is(h1,h2,h3,p,blockquote){margin:0}
+#ji-record :is(button,input,select){color:inherit;background:transparent;border:0;font:inherit;line-height:1.25;cursor:pointer;padding:0;text-align:left}
+#ji-record button{font-weight:700}
+#ji-record :is(button,input,select,a,summary,.viewport):focus-visible{outline:3px solid #c57419;outline-offset:2px;box-shadow:0 0 0 6px #fff}
+#ji-record a{color:#164778;text-underline-offset:4px;font-size:14px;overflow-wrap:anywhere}
+#ji-record a svg{width:14px}
+#ji-record svg{width:19px;height:19px;flex:none;vertical-align:middle;display:inline-block}
+#ji-record .wrap{width:min(1280px,93%);margin:auto}
+#ji-record header{background:var(--blue);border-bottom:3px solid #cea66c;color:#fff}
+#ji-record :is(.flex,.rail,.toolbar,header .wrap,.lightbar,.readertop,.mapnote,footer){display:flex;align-items:center;justify-content:space-between;gap:12px}
+#ji-record :is(.brand,.controls,.compare,.tab,.seg,.choice,nav,.soft,.primary,.chip,.where,.up,.switch,.hintbtn,.filters,.filters label,.tags){display:flex;align-items:center;gap:8px}
+#ji-record header .wrap{min-height:112px;padding-block:10px}
+#ji-record .brand{gap:26px}
+#ji-record .brand img{width:95px;display:block}
+#ji-record .divider{background:#d4b78155;height:58px;width:1px}
+#ji-record :is(h1,h2,h3){font-family:var(--serif);font-weight:400;letter-spacing:-.04em;line-height:1.13}
+#ji-record h1{font-size:clamp(31px,3.15vw,46px)}
+#ji-record h2{font-size:clamp(28px,2.31vw,36px);margin:9px 0 13px}
+#ji-record h3{font-size:26px;padding:12px 0}
+#ji-record .place,#ji-record .eyebrow{font-size:11px;letter-spacing:1.8px;line-height:1.45;font-weight:700;text-transform:uppercase;color:var(--brass)}
+#ji-record .place{color:var(--gold);margin:0 0 5px 2px;letter-spacing:2.4px}
+#ji-record .compare{flex-direction:column;gap:6px;align-items:flex-start}
+#ji-record .compare .eyebrow{font-size:10px;letter-spacing:1.9px;color:#e1c89b;margin-left:3px}
+#ji-record .seg{background:#fff;border:1px solid #dcd8ce;padding:4px;border-radius:11px;gap:3px}
+#ji-record .compare .seg{background:#112846;border-color:#38506c}
+#ji-record .choice{padding:10px 14px;border-radius:7px;font-size:14px;text-transform:capitalize;justify-content:center;transition:background .16s}
+#ji-record .choice[aria-pressed=true]{background:var(--blue);color:white}
+#ji-record .compare .choice[aria-pressed=true]{background:#f1d5a5;color:var(--blue)}
+#ji-record .choice[aria-pressed=false]:hover{background:#879cb239}
+#ji-record .toolbar{margin:0 auto 22px;border-bottom:1px solid #d8d3c7}
+#ji-record nav{gap:clamp(14px,2.6vw,40px)}
+#ji-record .tab{font-size:15px;border-bottom:3px solid transparent;padding:21px 1px 18px;color:#475568}
+#ji-record .tab[aria-pressed=true]{color:var(--blue);border-color:#ae7d37}
+#ji-record .tab[aria-pressed=true] svg{color:#946524}
+#ji-record .tab:hover{color:#855e26}
+#ji-record .soft,#ji-record .up,#ji-record .where{font-size:14px;min-height:40px}
+#ji-record .layout{display:grid;grid-template-columns:minmax(0,1.64fr) minmax(370px,1fr);gap:24px;align-items:start}
+#ji-record #board,#ji-record #reader{border-radius:20px;background:#fffefa;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shade);scroll-margin-top:14px}
+#ji-record #reader{min-width:0}
+#ji-record .rail{padding:12px 22px;min-height:62px;border-bottom:1px solid #899db139;font-size:14px}
+#ji-record .switch,#ji-record .hintbtn{font-size:13px;min-height:36px;border:1px solid #8296aa66;padding:6px 12px;border-radius:22px}
+#ji-record .switch svg{width:17px}
+#ji-record .stage{background:radial-gradient(ellipse at center,#fffef9 4%,#f7f5ed98 55%,#f9f7ef66 80%),#f3f1e8;isolation:isolate;position:relative}
+#ji-record .stage:before{content:"";position:absolute;inset:0;z-index:-1;background:url("/photos/covington.svg") center/cover;opacity:.16;filter:grayscale(1);mix-blend-mode:multiply}
+#ji-record :is(.stage .rail,.hint){background:#fffcf4a8}
+#ji-record .orbit{position:relative;aspect-ratio:1.43;min-height:498px;max-height:605px;width:100%;margin:4px auto}
+#ji-record .lines{position:absolute;width:100%;height:100%;inset:0;pointer-events:none;overflow:visible}
+#ji-record .lines ellipse{fill:none;stroke:#ab9360;stroke-dasharray:2 5;opacity:.77}
+#ji-record .lines .inner{stroke-dasharray:none;opacity:.28}
+#ji-record .lines line{stroke:#9a885f;stroke-width:1.45;opacity:.72;transition:stroke .2s,opacity .2s}
+#ji-record .lines :is(.lit,.traced){stroke:#986112;opacity:1;stroke-width:2.75}
+#ji-record .node,#ji-record .hub{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;gap:7px}
+#ji-record .node{width:22%;min-height:70px;font-size:14px;z-index:2}
+#ji-record .node .caption{border-radius:8px;padding:3px 6px;background:#faf8edeb;box-shadow:0 1px 5px #30250c09;line-height:1.19}
+#ji-record .disk,#ji-record .face{display:grid;place-items:center;position:relative;aspect-ratio:1;border-radius:50%;background:var(--ink);color:#ffe0a5;box-shadow:0 0 0 3px #fffdf5,0 0 0 4px #ba995d,0 5px 14px #0517342b;transition:transform .18s,box-shadow .18s}
+#ji-record .node .disk{width:clamp(62px,5.3vw,78px)}
+#ji-record [data-key="water"] .carto:before{background:linear-gradient(120deg,#197c89ce,#064459df)}
+#ji-record [data-key="safe"] .carto:before{background:linear-gradient(120deg,#a46a28bf,#48351ce6)}
+#ji-record .image{display:grid;place-items:center;position:absolute;inset:0;border-radius:inherit;overflow:hidden}
+#ji-record .carto{color:white}
+#ji-record .carto:before{content:"";background:linear-gradient(130deg,#165971b5,#002249d9);position:absolute;inset:0}
+#ji-record .carto svg{position:relative}
+#ji-record .disk svg{width:30px;height:30px;stroke-width:1.55}
+#ji-record .hub{left:50%;top:50%;width:26%;gap:4px}
+#ji-record .face{width:74%;max-width:165px;border:4px solid #fffdf3;box-shadow:0 0 0 1px #a57e43,0 0 0 5px #f6f0df,0 0 0 6px #ac8344,0 8px 19px #14203638;margin-bottom:9px}
+#ji-record .hub b{font:normal clamp(23px,2.15vw,32px)/1.2 var(--serif);white-space:nowrap;letter-spacing:-.05em;padding:0 7px;background:#faf7ee;border-radius:8px}
+#ji-record .hub small,#ji-record .mini small{font-size:10px;text-transform:uppercase;letter-spacing:1.5px;white-space:nowrap;padding:2px 5px;background:#faf7ee;border-radius:5px}
+#ji-record .marker{position:absolute;top:-5px;right:-5px;color:#061e41;background:#efc57c;border:2px solid white;font-size:12px;width:23px;height:23px;border-radius:50%;display:grid;place-items:center}
+#ji-record :is(.connected,.chosen) .disk{box-shadow:0 0 0 3px #fff6dd,0 0 0 6px #be8b3f,0 0 0 10px #efc88342}
+#ji-record .chosen .caption{background:#f0d19c;color:var(--blue)}
+#ji-record .hint{border-top:1px solid #899db139;min-height:54px;padding:11px 14px;display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;text-align:center;font-size:14px}
+#ji-record .diamond{color:#ad7722}
+#ji-record :is(.primary,.circle,.chip,.switch,.soft,.up,.hintbtn,.where):hover{filter:brightness(.9);text-decoration:underline;text-underline-offset:3px}
+@media(hover:hover){#ji-record .node:hover .disk,#ji-record .hub:hover .face{transform:scale(1.08)}}
+#ji-record.classic .stage,#ji-record.constellation .stage{background:radial-gradient(ellipse at 50% 47%,#173e67,#082345 58%,#001333);color:white}
+#ji-record:is(.classic,.constellation) .stage:before{display:none}
+#ji-record:is(.classic,.constellation) .stage :is(.rail,.hint){background:#00133344}
+#ji-record:is(.classic,.constellation) .stage :is(.eyebrow,.up,.diamond){color:#f6d69c}
+#ji-record:is(.classic,.constellation) .stage line{stroke:#95b1cb;opacity:.63}
+#ji-record:is(.classic,.constellation) .stage :is(.hub b,.hub small,.mini small,.node:not(.chosen) .caption){background:#102c4f}
+#ji-record:is(.classic,.constellation) .stage :is(.hub small,.mini small){color:#fee1a8}
+#ji-record.classic .disk{background:#12345a;box-shadow:0 0 0 4px #001939,0 0 0 5px #e6c38a}
+#ji-record.classic :is(.connected,.chosen) .disk{background:#e6c38a;color:#061d3a}
+#ji-record.classic .lines ellipse{stroke:#e8c38a}
+#ji-record.classic .node .disk{width:63px}
+#ji-record.constellation .stage{background:radial-gradient(circle at 60% 35%,#164361 0%,#0a2949 32%,#01132f 75%)}
+#ji-record.constellation .lines circle{fill:#fff4c5}
+#ji-record.constellation .lines .extra{opacity:.4;stroke:#9fcde2;fill:none;vector-effect:non-scaling-stroke;stroke-width:1.15;stroke-dasharray:4 4}
+#ji-record:is(.classic,.constellation) .stage :is(line,path.extra):is(.lit,.traced){stroke:#ffd78c;opacity:1;stroke-width:2.5;stroke-dasharray:none}
+#ji-record.constellation .disk{width:52px;box-shadow:0 0 0 2px #7ec0d4,0 0 0 7px #42759433,0 0 18px #76d3fc6b;background:#0e3457;color:#d4f7ff}
+#ji-record.constellation .disk svg{width:24px;height:24px}
+#ji-record.constellation :is(.connected,.chosen,.linked) .disk{color:#ffeac6;box-shadow:0 0 0 2px #efc585,0 0 0 7px #efc58533,0 0 27px #efc585a6}
+#ji-record.constellation .hub:before{content:"";position:absolute;width:133%;aspect-ratio:1;border:1px dashed #f1cf8d69;border-radius:50%;pointer-events:none;box-shadow:0 0 0 13px #b5d2dc09,0 0 0 30px #b5d2dc06}
+#ji-record .hub b,#ji-record .hub small{z-index:1}
+#ji-record .mini{display:grid;margin:20px auto;grid-template-columns:68px auto;gap:0 14px;align-items:center}
+#ji-record .mini .face{grid-row:1/3;width:59px;margin:0}
+#ji-record .mini b{font:23px var(--serif)}
+#ji-record .cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:10px 20px 24px}
+#ji-record .tile{display:flex;align-items:center;gap:15px;border:1px solid #8895a266;padding:16px 14px;min-height:94px;border-radius:12px;background:#ffffff12}
+#ji-record .tile .disk{width:44px;flex:none}
+#ji-record .tile .disk svg{width:22px;height:22px}
+#ji-record .tile:is(:hover,.chosen,.connected){border-color:#ce9d54;background:#c0985820}
+#ji-record .tile small{display:block;font-weight:400;margin-top:4px;opacity:.85}
+#ji-record .cover{width:100%;display:block;position:relative;height:clamp(196px,17.8vw,270px);overflow:hidden;background:#e9e0d0}
+#ji-record .cover.shallow{height:150px}
+#ji-record .cover img,#ji-record .snap img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .25s}
+#ji-record .cover:hover img{transform:scale(1.035)}
+#ji-record .enlarge{position:absolute;right:13px;bottom:13px;background:#021837ce;border:1px solid #fff7;border-radius:50%;display:grid;place-items:center;color:white;width:37px;height:37px}
+#ji-record .body{padding:clamp(20px,2vw,30px)}
+#ji-record .counter{font-size:13px;color:var(--muted)}
+#ji-record .body p{font-size:16px;color:#2f455e;margin:12px 0}
+#ji-record .body blockquote{margin:17px 0 14px;padding:4px 0 4px 16px;border-left:3px solid #cba25e;font:normal 21px/1.35 var(--serif);letter-spacing:-.02em}
+#ji-record cite{font:13px "Source Sans 3 Variable",Arial;display:block;margin-top:7px}
+#ji-record cite a{font-size:13px}
+#ji-record :is(.featurefoot,.tags,.source){margin-top:20px}
+#ji-record .primary{background:#061e40;color:#fff;border-radius:9px;padding:14px 19px;gap:14px;font-size:15px;justify-content:center}
+#ji-record .primary svg{color:var(--gold)}
+#ji-record .circle{width:41px;height:41px;border-radius:50%;border:1px solid #bbc2cc;display:grid;place-items:center}
+#ji-record .readertop{padding:7px 20px;border-bottom:1px solid var(--line)}
+#ji-record .tags{flex-wrap:wrap;margin-bottom:10px}
+#ji-record .chip{border:1px solid #dbd5c6;background:#f6f1e5;color:#61491e;padding:9px 11px;border-radius:24px;font-size:13px;gap:5px}
+#ji-record .chip svg{width:16px}
+#ji-record .where{color:#1b4f70;margin:13px 0}
+#ji-record .credit,#ji-record #video small,#ji-record details small,#ji-record #message{font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+#ji-record .credit{padding:10px 20px 0}
+#ji-record details{border-block:1px solid var(--line);margin:20px 0}
+#ji-record summary{cursor:pointer;list-style:none;font-size:15px;font-weight:bold;padding:15px 0;display:flex;justify-content:space-between}
+#ji-record summary::-webkit-details-marker{display:none}
+#ji-record details[open] summary svg{transform:rotate(180deg)}
+#ji-record details a{display:block;margin:9px 0 14px}
+#ji-record #video{margin:15px 0 5px}
+#ji-record #video small{display:block;margin:9px 0}
+#ji-record iframe{width:100%;aspect-ratio:16/9;border:none}
+#ji-record .entry,#ji-record .chapter{display:flex;align-items:center;gap:14px;width:100%;padding:13px 6px;border-bottom:1px solid var(--line);font-size:15px;min-height:50px}
+#ji-record .entry:last-child{border:none}
+#ji-record .entry svg:first-child{color:var(--brass)}
+#ji-record :is(.entry,.chapter) svg:last-child{margin-left:auto;width:15px}
+#ji-record :is(.entry,.chapter) small{display:block;color:var(--muted);font-weight:400;font-size:13px;margin:4px 0}
+#ji-record :is(.entry,.chapter):hover{background:#f7f4ee}
+#ji-record .current{background:#f3e6cd;border-radius:8px}
+#ji-record .chapter{font:21px var(--serif);letter-spacing:-.03em}
+#ji-record .chapter img{width:76px;height:61px;border-radius:6px;object-fit:cover;flex:none}
+#ji-record .chapter small{font:700 11px "Source Sans 3 Variable";letter-spacing:1px;text-transform:uppercase;color:var(--brass)}
+#ji-record .scroller{max-height:607px;overflow:auto;padding:12px 20px}
+#ji-record .filters{padding:20px;flex-wrap:wrap}
+#ji-record .filters label{flex:1;min-width:120px;padding:0 10px}
+#ji-record .filters label,#ji-record select{border:1px solid #cac6b8;background:white;border-radius:10px;min-height:45px}
+#ji-record input{width:100%;min-width:0;cursor:text}
+#ji-record select{padding:8px 14px;font-size:15px}
+#ji-record .viewport{position:relative;overflow:hidden;aspect-ratio:1.25;background:#e1e5d6;touch-action:pan-y}
+#ji-record .viewport.pan{cursor:grab;touch-action:none;user-select:none}
+#ji-record .viewport.moving{cursor:grabbing}
+#ji-record .ground{position:absolute;inset:0;transform-origin:0 0}
+#ji-record .pin,#ji-record .placebtn b{display:grid;place-items:center;background:#092747;color:white;border-radius:50%;width:33px;height:33px;border:2px solid white;flex:none;font-size:14px}
+#ji-record .pin{position:absolute;transform:translate(-50%,-50%);box-shadow:0 2px 4px #0004}
+#ji-record .pin:is(.selected,:hover),#ji-record .placebtn:hover b{background:#f2cc8c;color:#001333;outline:2px solid #001333;z-index:2}
+#ji-record .tip{position:absolute;z-index:3;background:#001933;color:white;border-radius:6px;pointer-events:none;font-size:13px;padding:7px 11px;transform:translateX(-50%);width:max-content;max-width:90%}
+#ji-record .legend{display:grid;grid-template-columns:1fr 1fr;padding:3px 16px 8px}
+#ji-record .legend .placebtn{font-size:13px;border:none;gap:7px;padding:4px}
+#ji-record .placebtn b{width:28px;height:28px;font-size:12px}
+#ji-record .mapnote{font-size:13px;color:var(--muted);padding:13px 20px}
+#ji-record .Map .credit{padding:0 20px 16px}
+#ji-record #gallery{margin:42px auto 30px;border-top:1px solid var(--line);padding-top:28px}
+#ji-record .strip{display:flex;overflow-x:auto;gap:15px;scroll-snap-type:x mandatory;padding:8px 2px 15px}
+#ji-record .snap{flex:none;width:23%;scroll-snap-align:start}
+#ji-record .snap img{border-radius:12px;aspect-ratio:1.42;height:auto;object-fit:cover}
+#ji-record .snap span{display:block;font-size:14px;margin-top:10px}
+#ji-record dialog{background:#061831;border:0;width:min(850px,94vw);border-radius:15px;padding:12px;color:white;overflow:auto}
+#ji-record dialog::backdrop{background:#000c}
+#ji-record dialog img{display:block;width:100%;height:65vh;object-fit:contain}
+#ji-record dialog .eyebrow{color:var(--gold)}
+#ji-record .lightbar{padding:5px 8px}
+#ji-record .lightbar span{text-align:center;font-size:14px}
+#ji-record .lightbar button{flex:none}
+#ji-record footer{border-top:1px solid var(--line);padding:20px 0 30px;color:var(--muted);font-size:13px}
+@media(max-width:1100px){
+#ji-record .wrap{width:95%}
+#ji-record .brand{gap:16px}
+#ji-record .choice{padding:10px;font-size:13px}
+#ji-record .layout{gap:15px}
+#ji-record .node{font-size:13px}
+#ji-record .hub small{font-size:9px;letter-spacing:.8px}
+#ji-record .orbit{min-height:488px}
+#ji-record .compare .choice svg{display:none}
+}
+@media(max-width:960px){
+#ji-record .layout{grid-template-columns:1fr}
+#ji-record .wrap{width:min(94%,760px)}
+#ji-record .galleryjump{display:none}
+#ji-record nav{justify-content:space-between;width:100%}
+#ji-record .brand img{width:70px}
+#ji-record header .wrap{padding-block:12px;min-height:auto;flex-wrap:wrap}
+#ji-record .brand{gap:12px}
+#ji-record h1{font-size:28px}
+#ji-record .place{font-size:10px}
+#ji-record .choice{font-size:12px;padding:10px 8px}
+#ji-record .scroller{max-height:440px}
+#ji-record .cover{height:clamp(210px,47vw,350px)}
+#ji-record .cover.shallow{height:140px}
+#ji-record .snap{width:32%}
+}
+@media(max-width:735px){
+#ji-record header .wrap{justify-content:center;gap:8px}
+#ji-record .brand{width:100%;justify-content:center}
+#ji-record .brand img{width:66px}
+#ji-record .compare{width:100%}
+#ji-record .compare .eyebrow{display:none}
+#ji-record .compare .seg{width:100%;gap:1px}
+#ji-record .compare .choice{flex:1;min-height:36px}
+#ji-record .toolbar{margin-bottom:13px}
+#ji-record .tab{font-size:13px;flex-direction:column;text-align:center;padding:13px 0 10px;gap:5px;justify-content:center;min-height:75px}
+#ji-record .tab svg{height:18px}
+#ji-record nav{gap:3px;align-items:stretch}
+#ji-record nav .tab{width:25%}
+#ji-record .rail{padding:10px 14px;gap:5px;min-height:50px}
+#ji-record .rail,#ji-record .up,#ji-record .hint{font-size:13px}
+#ji-record .switch{font-size:12px;padding:6px 9px;gap:4px}
+#ji-record .hint{padding:12px 9px;gap:5px}
+#ji-record .orbit{min-height:0;height:clamp(430px,92vw,490px);aspect-ratio:auto}
+#ji-record .hub{width:25%}
+#ji-record .face{width:90%;max-width:115px}
+#ji-record .hub b{font-size:clamp(17px,4.6vw,24px);padding:1px}
+#ji-record .hub small{white-space:normal;font-size:9px;line-height:1.3}
+#ji-record .node{width:26%;font-size:12px;gap:5px}
+#ji-record .node .caption{padding:2px}
+#ji-record .node .disk,#ji-record.classic .node .disk{width:clamp(45px,12vw,61px)}
+#ji-record.constellation .node .disk{width:41px}
+#ji-record .node .disk svg{width:22px;height:22px}
+#ji-record .marker{width:18px;height:18px;font-size:10px;right:-4px;top:-3px}
+#ji-record .cards{gap:8px;padding:10px}
+#ji-record .tile{flex-direction:column;align-items:flex-start;font-size:14px;gap:10px;padding:13px}
+#ji-record .tile .disk{width:37px}
+#ji-record .legend{padding:6px}
+#ji-record .legend .entry{font-size:12px;gap:3px}
+#ji-record .pin{width:27px;height:27px;font-size:12px}
+#ji-record .Map .controls{gap:5px}
+#ji-record .Map select{min-width:0}
+#ji-record .circle{width:37px;height:37px}
+#ji-record .mapnote{font-size:12px;padding:10px 14px;flex-wrap:wrap}
+#ji-record .filters{display:grid;grid-template-columns:1fr;padding:12px}
+#ji-record .chapter{font-size:18px}
+#ji-record .scroller{padding:10px 13px}
+#ji-record .Timeline .rail{flex-wrap:wrap}
+#ji-record .snap{width:65%}
+#ji-record footer{flex-wrap:wrap}
+#ji-record .featurefoot{flex-wrap:wrap}
+#ji-record .eyebrow{font-size:10px;letter-spacing:1.3px}
+#ji-record .primary{font-size:14px;padding:13px}
+}
+@media(max-width:375px){
+#ji-record h1{font-size:24px}
+#ji-record .tab{font-size:12px}
+#ji-record .node{font-size:11.5px}
+#ji-record .rail{flex-wrap:wrap}
+#ji-record .rail,#ji-record .up,#ji-record .switch{font-size:11px}
+#ji-record .hub small{letter-spacing:0}
+#ji-record .hint{font-size:12px}
+#ji-record .choice{font-size:11px}
+#ji-record .rail select{max-width:46%;padding:6px}
+#ji-record .legend .placebtn svg{display:none}
+}
+@media(prefers-reduced-motion:reduce){#ji-record *{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+#ji-record .lines .curves{width:100%;height:100%}
+#ji-record .up,#ji-record .hintbtn{justify-content:center}
+#ji-record .node .caption{overflow-wrap:anywhere}
+#ji-record .hub b{pointer-events:none}
+#ji-record .caption small{display:block}
+#ji-record .storytext{padding:1rem;max-width:50rem;margin:auto}
+#ji-record .storytext article{margin:2rem 0}
+#ji-record .storytext p{margin:1rem 0}
+#ji-record .storytext a{display:block}
+
+/* Photographic wheel with shared-story links */
+#ji-record.photo-links .lines .spoke{stroke:#a58a53;opacity:.58;stroke-width:1.4}
+#ji-record.photo-links .lines .extra{fill:none;stroke:#30627d;stroke-width:1.55;stroke-dasharray:3 4;stroke-linecap:round;vector-effect:non-scaling-stroke;opacity:.60;transition:opacity .16s}
+#ji-record.photo-links .orbit:is(.tracing,.has-selection) .lines .extra{opacity:.14}
+#ji-record.photo-links .orbit:is(.tracing,.has-selection) .lines .spoke{opacity:.23}
+#ji-record.photo-links .orbit .lines :is(.extra,.spoke):is(.lit,.traced){stroke:#bb781d;opacity:1;stroke-dasharray:none;stroke-width:3}
+#ji-record.photo-links .orbit .lines .spoke:is(.lit,.traced){stroke:#204d6f;stroke-width:2}
+#ji-record.photo-links .node:is(.origin,.linked) .disk{box-shadow:0 0 0 3px #fffcf0,0 0 0 6px #c08d3b,0 0 0 11px #ddb35330}
+#ji-record.photo-links .node:is(.linked,.connected,.chosen) .caption{background:#f6dfb5;color:#072441}
+#ji-record.photo-links .node.origin .caption{background:#0d2b4f;color:white}
+#ji-record.photo-links .hint:before{content:"";width:29px;border-top:2px dashed #37647d}
+#ji-record.photo-links .stage:has(.has-selection,.grid) .hint:before,#ji-record.photo-links .grid .hint:before,#ji-record.photo-links .stage:not(:has(.extra)) .hint:before{display:none}
+#ji-record.photo-links .reveal{color:#153f63;text-decoration:underline;text-underline-offset:4px}
+#ji-record .compare .choice{white-space:nowrap}
+@media (min-width:961px) and (max-width:1240px){
+#ji-record .compare .choice svg{display:none}
+#ji-record .compare .choice{padding:11px 9px;font-size:13px}
+#ji-record .brand{gap:12px}
+}
+@media(max-width:960px){
+#ji-record .compare .choice{font-size:12px}
+#ji-record header .wrap{justify-content:center}
+}
+@media(max-width:735px){
+#ji-record .compare .seg{display:grid;grid-template-columns:1fr 1fr;gap:3px}
+#ji-record .compare .choice{min-height:39px;font-size:13px;padding:8px 3px}
+#ji-record.photo-links .lines .extra{stroke-width:1.35;stroke-dasharray:2 3}
+#ji-record.photo-links .orbit .lines .extra:is(.lit,.traced){stroke-width:2.4}
+#ji-record.photo-links .hint:before{width:16px}
+}
+@media(max-width:360px){
+#ji-record .compare .choice{font-size:12px}
+}
+
+#ji-record .strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;overflow:visible}
+#ji-record .snap{width:100%;align-self:start}
+#ji-record .snap[hidden]{display:none}
+#ji-record .albumcredit{font-size:13px;color:var(--muted)}
+#ji-record .credit.cap{padding:0;font-size:13px;color:var(--muted)}
+#ji-record .counter,#ji-record #gallery .soft{flex:none}
+#ji-record #reader details{margin:22px 0 0}
+#ji-record .rail b{text-align:center}
+#ji-record .rail .up,#ji-record .rail .switch{flex:none}
+#ji-record .hint{line-height:1.35}
+#ji-record .node .caption{overflow-wrap:normal}
+#ji-record .node{width:24%}
+#ji-record .node[data-key="school"] .caption{max-width:145px}
+#ji-record .node[data-key="water"] .caption{max-width:122px}
+#ji-record .node[data-key="money"] .caption{max-width:108px}
+#ji-record .node[data-key="civic"] .caption{max-width:108px}
+@media(max-width:735px){
+#ji-record .strip{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+#ji-record .node{width:26.5%}
+#ji-record .node .caption{font-size:clamp(10.25px,3vw,12px);padding:2px 1px}
+#ji-record .node[data-key="school"] .caption{max-width:92px}
+#ji-record .node[data-key="water"] .caption{max-width:83px}
+#ji-record #gallery .flex{flex-wrap:wrap;gap:0}
+#ji-record #gallery h2{font-size:24px}
+#ji-record .node .disk{width:clamp(42px,11vw,61px)}
+#ji-record .rail{padding-inline:10px}
+#ji-record .rail b{font-size:12px}
+#ji-record .rail .switch{padding-inline:6px}
+}
+@media(max-width:355px){#ji-record .node[data-key="roads"] .caption{font-size:9.8px}#ji-record .rail b{max-width:108px}}
+
+/* On the live site the site header already shows the logo, so the record's own
+   header shows only the place and title. */
+#ji-record header .brand img,#ji-record header .divider{display:none}
+
+/* Topic introductions on Jimmy's Record */
+#ji-record .body p.intro{font:normal 18px/1.5 var(--serif);color:var(--ink);border-left:3px solid #cba25e;padding-left:14px;margin:4px 0 18px}

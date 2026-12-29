@@ -26,7 +26,16 @@ function Priorities() {
             {record.map((item) => (
               <article key={item.title} className="grid gap-2 py-6 md:grid-cols-[12rem_1fr] md:gap-8">
                 <h3 className="text-2xl text-navy">{item.title}</h3>
-                <p className="leading-relaxed">{item.copy}</p>
+                <p className="leading-relaxed">
+                  {item.copy}
+                  <Link
+                    to="/record"
+                    hash={item.link.hash}
+                    className="mt-2 block w-fit font-bold text-navy underline decoration-gold-deep underline-offset-4"
+                  >
+                    {item.link.label} <span aria-hidden="true">→</span>
+                  </Link>
+                </p>
               </article>
             ))}
           </div>

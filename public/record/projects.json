@@ -1,0 +1,1409 @@
+{
+ "title": "Rooted in Covington",
+ "public": true,
+ "design": "photographic",
+ "topics": {
+  "school": "Education & Coaching",
+  "sea": "U.S. Navy",
+  "civic": "Community Service",
+  "money": "City Government",
+  "safe": "Public Safety",
+  "roads": "Transportation",
+  "water": "Drainage & Flooding",
+  "local": "Neighborhoods"
+ },
+ "places": {
+  "chs": [
+   "Covington High School",
+   30.49536,
+   -90.13262,
+   "Campus"
+  ],
+  "park": [
+   "Hubie Gallagher Park",
+   30.4757,
+   -90.1134,
+   "Park"
+  ],
+  "falaya": [
+   "Bogue Falaya Park",
+   30.47047,
+   -90.09508,
+   "Park"
+  ],
+  "tyler": [
+   "Tyler & West 21st",
+   30.47856,
+   -90.10646,
+   "Intersection"
+  ],
+  "mary": [
+   "West St. Mary Drive",
+   30.48344,
+   -90.11913,
+   "Street area"
+  ],
+  "jeff": [
+   "Jefferson Avenue",
+   30.471,
+   -90.10415,
+   "Corridor"
+  ],
+  "new": [
+   "South New Hampshire Street",
+   30.4723,
+   -90.09585,
+   "Street area"
+  ],
+  "men": [
+   "Menetre Drive",
+   30.47818,
+   -90.12324,
+   "Street area"
+  ],
+  "eleven": [
+   "West 11th Avenue",
+   30.47116,
+   -90.11557,
+   "Street area"
+  ],
+  "fifteen": [
+   "West 15th Avenue",
+   30.4775,
+   -90.1177,
+   "Street area"
+  ],
+  "chambers": [
+   "Council Chambers",
+   30.478897,
+   -90.096221,
+   "222 E. Kirkland St."
+  ]
+ },
+ "records": [
+  {
+   "id": "roundabout",
+   "short": "Roundabout",
+   "title": "A roundabout at LA 21 and Tyler Street",
+   "date": "2024-08-06",
+   "tags": [
+    "roads",
+    "money",
+    "safe"
+   ],
+   "status": "State funding",
+   "role": "Jimmy explained the proposed state funding agreement for planning and building the roundabout. He seconded Councilman Botsford’s motion to approve it.",
+   "result": "The council voted 6–0 to authorize the mayor to sign the agreement.",
+   "sources": [
+    [
+     "Council minutes · Aug 6, 2024 · p. 3",
+     "https://www.covla.com/wp-content/uploads/2024/09/10.-August-06-2024-Meeting-Minutes.pdf#page=3"
+    ],
+    [
+     "Resolution 2024-29",
+     "https://www.covla.com/wp-content/uploads/2024/08/29.-Resolution-2024-29-CEA.pdf"
+    ]
+   ],
+   "place": "tyler",
+   "photo": "",
+   "sourceType": "Council minutes",
+   "video": null,
+   "approved": false
+  },
+  {
+   "id": "path",
+   "short": "LA 21 path",
+   "title": "A walking path along LA 21",
+   "date": "2024-11-12",
+   "tags": [
+    "roads",
+    "safe",
+    "money"
+   ],
+   "status": "State grant",
+   "role": "Covington received a state grant to build a walking path along LA 21. To receive the money, the city needed an agreement with Louisiana’s transportation department.",
+   "result": "Jimmy spoke before the council voted 7–0 to authorize the mayor to sign it.",
+   "sources": [
+    [
+     "Council minutes · Nov 12, 2024 · p. 2",
+     "https://www.covla.com/wp-content/uploads/2024/12/13.-November-12-2024-Meeting-Minutes.pdf#page=2"
+    ],
+    [
+     "Resolution 2024-37",
+     "https://www.covla.com/wp-content/uploads/2024/11/37.-Resolution-2024-37-CEA-Pedestrian-Path.pdf"
+    ]
+   ],
+   "place": "",
+   "photo": "",
+   "sourceType": "Council minutes",
+   "video": null,
+   "approved": false
+  },
+  {
+   "id": "school-officer",
+   "short": "School officer",
+   "title": "A school resource officer at Christ Episcopal",
+   "date": "2023-11-14",
+   "tags": [
+    "safe",
+    "money"
+   ],
+   "status": "Campus safety",
+   "role": "Jimmy spoke as the council considered assigning a school resource officer to Christ Episcopal’s campus on South New Hampshire Street.",
+   "result": "The council voted 6–0 to approve the agreement. City police would supervise the officer, and the school would reimburse the city.",
+   "sources": [
+    [
+     "Council minutes · Nov 14, 2023 · p. 4",
+     "https://www.covla.com/wp-content/uploads/2023/12/12.-November-14-2023-Meeting-Minutes.pdf#page=4"
+    ],
+    [
+     "Resolution 2023-24",
+     "https://www.covla.com/wp-content/uploads/2023/11/Resolution-2023-24-CEA-Christ-Episcopal.pdf"
+    ]
+   ],
+   "place": "new",
+   "photo": "",
+   "sourceType": "Council minutes",
+   "video": {
+    "id": "GGdYqc1A1tk",
+    "start": null,
+    "end": null
+   },
+   "approved": false
+  },
+  {
+   "id": "animals",
+   "short": "Animal safety",
+   "title": "Covington’s rules for dangerous animals",
+   "date": "2023-12-05",
+   "tags": [
+    "safe",
+    "money"
+   ],
+   "status": "City ordinance",
+   "role": "At a public hearing, Jimmy explained proposed changes to the city’s rules for dangerous animals.",
+   "result": "The council voted 7–0 to tighten the rules for identifying and impounding dangerous animals. The new rules also spell out how owners must secure them on their property.",
+   "sources": [
+    [
+     "Council minutes · Dec 5, 2023 · p. 2",
+     "https://www.covla.com/wp-content/uploads/2024/04/13.-December-05-2023-Meeting-Minutes.pdf#page=2"
+    ],
+    [
+     "Ordinance 2023-29",
+     "https://www.covla.com/wp-content/uploads/2023/12/Ordinance2023-29-Animals.pdf"
+    ]
+   ],
+   "place": "",
+   "photo": "",
+   "sourceType": "Council minutes",
+   "video": {
+    "id": "FKVgufKSmnE",
+    "start": null,
+    "end": null
+   },
+   "approved": false
+  },
+  {
+   "id": "mile",
+   "short": "Mile Branch",
+   "title": "The proposed concrete channel at Mile Branch",
+   "date": "2023-12-05",
+   "tags": [
+    "water",
+    "local"
+   ],
+   "status": "Drainage",
+   "role": "Jimmy joined residents and city leaders in opposing a plan to turn part of Mile Branch into a concrete channel.",
+   "result": "In December 2023, he urged the city to keep a close watch on the project.",
+   "sources": [
+    [
+     "Council minutes · Dec 5, 2023 · p. 4",
+     "https://www.covla.com/wp-content/uploads/2024/04/13.-December-05-2023-Meeting-Minutes.pdf#page=4"
+    ],
+    [
+     "Campaign priorities",
+     "https://jimmyinmanformayor.com/priorities"
+    ],
+    [
+     "Council minutes · Oct 3, 2023",
+     "https://www.covla.com/wp-content/uploads/2023/11/11.-October-03-2023-Meeting-Minutes.pdf"
+    ]
+   ],
+   "place": "",
+   "photo": "",
+   "sourceType": "Council minutes",
+   "video": {
+    "id": "FKVgufKSmnE",
+    "start": null,
+    "end": null
+   },
+   "approved": false,
+   "more": [
+    "In October 2023, Jimmy told the council the Mile Branch situation was about 50 yards from his back porch. He thanked the mayor for checking the area right away and thanked Code Enforcement and Public Works for looking into the city’s aging pipes and sewer lines."
+   ]
+  },
+  {
+   "id": "speed",
+   "short": "Speed concerns",
+   "title": "Where should traffic markers go?",
+   "date": "2023-09-12",
+   "tags": [
+    "safe",
+    "local"
+   ],
+   "status": "Neighborhood traffic",
+   "role": "After District D residents raised concerns about speeding, Jimmy said he planned to knock on doors and ask neighbors where traffic markers would help.",
+   "result": "He also talked with the mayor about a possible crosswalk at 17th Avenue.",
+   "sources": [
+    [
+     "Council minutes · Sep 12, 2023 · p. 5",
+     "https://www.covla.com/wp-content/uploads/2023/10/10.-September-12-2023-Meeting-Minutes.pdf#page=5"
+    ],
+    [
+     "Council minutes · Apr 1, 2025",
+     "https://www.covla.com/wp-content/uploads/2025/05/4.-April-01-2025-Meeting-Minutes.pdf"
+    ]
+   ],
+   "place": "",
+   "photo": "",
+   "sourceType": "Council minutes",
+   "video": {
+    "id": "KoaRK7PZRJs",
+    "start": null,
+    "end": null
+   },
+   "approved": false,
+   "more": [
+    "By April 2025, Jimmy reported that speed bump sites requested by District D residents were under review."
+   ]
+  },
+  {
+   "id": "park",
+   "short": "Gallagher Park",
+   "title": "Planning the future of Hubie Gallagher Park",
+   "date": "2024-03-05",
+   "tags": [
+    "local",
+    "civic"
+   ],
+   "status": "Park planning",
+   "role": "Jimmy invited neighbors to a March 7 meeting at the Firehouse Event Center. He and the mayor wanted to hear their ideas for Hubie Gallagher Park.",
+   "result": "Residents worked with the mayor and council on plans for the park and its tennis court.",
+   "sources": [
+    [
+     "Council minutes · Mar 5, 2024 · p. 5",
+     "https://www.covla.com/wp-content/uploads/2024/04/4.-March-05-2024-Meeting-Minutes.pdf#page=5"
+    ],
+    [
+     "City financial report · 2024",
+     "https://www.covla.com/wp-content/uploads/2025/07/City-of-Covington-AFS-12-31-2024-FINAL.pdf"
+    ],
+    [
+     "Council minutes · Apr 9, 2024",
+     "https://www.covla.com/wp-content/uploads/2024/05/5.-April-09-2024-Meeting-Minutes.pdf"
+    ],
+    [
+     "Council minutes · Jan 13, 2026",
+     "https://www.covla.com/wp-content/uploads/2026/02/1.-January-13-2026-Meeting-Minutes.pdf"
+    ]
+   ],
+   "place": "park",
+   "photo": "",
+   "sourceType": "Council minutes",
+   "video": null,
+   "approved": false,
+   "more": [
+    "After the March 2024 meeting, Jimmy told the council a lot of residents had come out to share ideas for Gallagher Park. By January 2026 he reported that the park’s tennis courts were complete and thanked the administration for making them a priority."
+   ]
+  },
+  {
+   "id": "oaks",
+   "short": "Park trees",
+   "title": "New oak trees at Gallagher Park",
+   "date": "2025-12-09",
+   "tags": [
+    "local",
+    "civic"
+   ],
+   "status": "Parks",
+   "role": "When Jimmy thanked city staff for the new oaks at Hubie Gallagher Park, he told the council the trees were already nearly 20 feet tall.",
+   "result": "",
+   "sources": [
+    [
+     "Council minutes · Dec 9, 2025 · p. 3",
+     "https://www.covla.com/wp-content/uploads/2026/01/12.-December-09-2025-Meeting-Minutes.pdf#page=3"
+    ]
+   ],
+   "place": "park",
+   "photo": "",
+   "sourceType": "Council minutes",
+   "video": null,
+   "approved": false
+  },
+  {
+   "id": "sparks",
+   "short": "Sparks in the Park",
+   "title": "An invitation to Sparks in the Park",
+   "date": "2024-06-24",
+   "tags": [
+    "civic"
+   ],
+   "status": "NOLA Now",
+   "role": "Jimmy joined NOLA Now to invite families to Bogue Falaya Park for a free evening of food, entertainment and fireworks.",
+   "result": "The City of Covington sponsored the segment.",
+   "sources": [
+    [
+     "NOLA Now · original segment",
+     "https://www.nolanow.com/2024/06/24/sparks-park/"
+    ]
+   ],
+   "place": "falaya",
+   "photo": "",
+   "sourceType": "Regional media",
+   "video": null,
+   "approved": false
+  },
+  {
+   "id": "culvert",
+   "short": "West 18th",
+   "title": "A culvert for West 18th Avenue",
+   "date": "2024-11-12",
+   "tags": [
+    "water",
+    "roads",
+    "money"
+   ],
+   "status": "Drainage",
+   "role": "Jimmy spoke about a request to use an unbuilt section of Grant Street and a nearby alley. The city engineer, Public Works director and assistant fire chief supported the request.",
+   "result": "The council voted 7–0 to approve the request and require a metal culvert for drainage on West 18th Avenue.",
+   "sources": [
+    [
+     "Council minutes · Nov 12, 2024 · p. 3",
+     "https://www.covla.com/wp-content/uploads/2024/12/13.-November-12-2024-Meeting-Minutes.pdf#page=3"
+    ],
+    [
+     "Resolution 2024-43",
+     "https://www.covla.com/wp-content/uploads/2024/11/43.-Resolution-2024-43-Wercholuk.pdf"
+    ]
+   ],
+   "place": "",
+   "photo": "",
+   "sourceType": "Council minutes",
+   "video": null,
+   "approved": false
+  },
+  {
+   "id": "fifteenth",
+   "short": "15th Avenue",
+   "title": "A new speed bump on 15th Avenue",
+   "date": "2025-01-14",
+   "tags": [
+    "roads"
+   ],
+   "status": "School traffic",
+   "role": "Jimmy reminded drivers to slow down near the new speed bump on 15th Avenue.",
+   "result": "He also called attention to speeding near schools on Jefferson Avenue and potholes affecting families at pickup time.",
+   "sources": [
+    [
+     "Council minutes · Jan 14, 2025 · p. 3",
+     "https://www.covla.com/wp-content/uploads/2025/02/1.-January-14-2025-Meeting-Minutes.pdf#page=3"
+    ],
+    [
+     "Council minutes · Apr 9, 2024",
+     "https://www.covla.com/wp-content/uploads/2024/05/5.-April-09-2024-Meeting-Minutes.pdf"
+    ]
+   ],
+   "place": "fifteen",
+   "photo": "",
+   "sourceType": "Council minutes",
+   "video": null,
+   "approved": false,
+   "more": [
+    "A year earlier, in April 2024, he had asked drivers to slow down on what he called the “15th Ave. freeway” and to be aware of their neighbors."
+   ]
+  },
+  {
+   "id": "patrols",
+   "short": "Tyler traffic",
+   "title": "More patrols on streets off Tyler",
+   "date": "2025-05-06",
+   "tags": [
+    "safe",
+    "roads",
+    "local"
+   ],
+   "status": "Traffic safety",
+   "role": "Neighbors reported speeding on side streets near Tyler Street and 21st Avenue. Jimmy raised their concerns at a council meeting and thanked Covington police for increasing patrols.",
+   "result": "He said the mayor was considering a speed study to help decide what to do next.",
+   "sources": [
+    [
+     "Council minutes · May 6, 2025 · p. 3",
+     "https://www.covla.com/wp-content/uploads/2025/06/5.-May-06-2025-Meeting-Minutes.pdf#page=3"
+    ],
+    [
+     "Council minutes · Feb 4, 2025",
+     "https://www.covla.com/wp-content/uploads/2025/03/2.-February-04-2025-Meeting-Minutes.pdf"
+    ]
+   ],
+   "place": "tyler",
+   "photo": "",
+   "sourceType": "Council minutes",
+   "video": {
+    "id": "48HlhocHGaI",
+    "start": null,
+    "end": null
+   },
+   "approved": false,
+   "more": [
+    "In February 2025, after car break-ins in District D, he urged residents to lock their cars at night and not make it easy on a criminal."
+   ]
+  },
+  {
+   "id": "menetre",
+   "short": "Menetre Drive",
+   "title": "Slowing traffic near Menetre Drive",
+   "date": "2025-07-01",
+   "tags": [
+    "roads"
+   ],
+   "status": "Neighborhood traffic",
+   "role": "Jimmy told neighbors about new speed bumps between Tyler Street and Menetre Drive, near 11th and 12th avenues.",
+   "result": "He said a separate speed hump was planned for Menetre Drive.",
+   "sources": [
+    [
+     "Council minutes · Jul 1, 2025 · p. 4",
+     "https://www.covla.com/wp-content/uploads/2025/08/7.-July-01-2025-Meeting-Minutes.pdf#page=4"
+    ]
+   ],
+   "place": "men",
+   "photo": "",
+   "sourceType": "Council minutes",
+   "video": null,
+   "approved": false
+  },
+  {
+   "id": "village",
+   "short": "The Village",
+   "title": "Clearing a clogged drain in the Village",
+   "date": "2025-09-09",
+   "tags": [
+    "water",
+    "local"
+   ],
+   "status": "Neighborhood drainage",
+   "role": "Neighbors in the Village reported a clogged drainage line that stretched nearly 50 yards. Public Works crews cleared it by hand.",
+   "result": "Jimmy credited the crew when he shared the neighbors’ story with the council.",
+   "sources": [
+    [
+     "Council minutes · Sep 9, 2025 · p. 4",
+     "https://www.covla.com/wp-content/uploads/2025/10/8.-September-09-2025-Meeting-Minutes.pdf#page=4"
+    ]
+   ],
+   "place": "",
+   "photo": "",
+   "sourceType": "Council minutes",
+   "video": {
+    "id": "WKZq3GkA7RA",
+    "start": null,
+    "end": null
+   },
+   "approved": false
+  },
+  {
+   "id": "jefferson",
+   "short": "Jefferson Ave.",
+   "title": "Pothole repairs on Jefferson Avenue",
+   "date": "2025-12-09",
+   "tags": [
+    "roads",
+    "local"
+   ],
+   "status": "Street repairs",
+   "role": "In November, Jimmy told the council he was working with Public Works to identify streets that needed repairs.",
+   "result": "A month later, he reported that crews had fixed potholes and ruts along Jefferson Avenue.",
+   "sources": [
+    [
+     "Council minutes · Dec 9, 2025 · p. 3",
+     "https://www.covla.com/wp-content/uploads/2026/01/12.-December-09-2025-Meeting-Minutes.pdf#page=3"
+    ],
+    [
+     "Council minutes · Nov 4, 2025 · p. 4",
+     "https://www.covla.com/wp-content/uploads/2025/12/11.-November-04-2025-Meeting-Minutes.pdf#page=4"
+    ],
+    [
+     "Council minutes · Mar 3, 2026",
+     "https://www.covla.com/wp-content/uploads/2026/07/5.-March-03-2026-Meeting-Minutes.pdf"
+    ]
+   ],
+   "place": "jeff",
+   "photo": "",
+   "sourceType": "Council minutes",
+   "video": null,
+   "approved": false,
+   "more": [
+    "In March 2026, Jimmy reported new sidewalks on Jefferson Avenue. He told the council he notes potholes as he drives his district and passes them to Public Works, which gets right on them."
+   ]
+  },
+  {
+   "id": "ffa",
+   "short": "Student leaders",
+   "title": "Covington High students take the floor",
+   "date": "2025-12-09",
+   "tags": [
+    "school",
+    "civic"
+   ],
+   "status": "Council Chambers",
+   "role": "Jimmy introduced Covington High’s ninth-grade FFA team to the City Council.",
+   "result": "The students explained how they use Robert’s Rules of Order in competitions and why those rules help a meeting run smoothly.",
+   "sources": [
+    [
+     "Council minutes · Dec 9, 2025 · p. 1",
+     "https://www.covla.com/wp-content/uploads/2026/01/12.-December-09-2025-Meeting-Minutes.pdf#page=1"
+    ],
+    [
+     "Meeting location · Dec 9, 2025",
+     "https://www.covla.com/wp-content/uploads/2025/12/13.-December-09-2025-AGENDA-CITY-OF-COVINGTON-COUNCIL-MEETING.pdf#page=1"
+    ]
+   ],
+   "place": "chambers",
+   "photo": "",
+   "sourceType": "Council minutes",
+   "video": null,
+   "approved": false
+  },
+  {
+   "id": "study",
+   "short": "Traffic study",
+   "title": "Counting cars on Tyler and Jefferson",
+   "date": "2026-05-05",
+   "tags": [
+    "roads",
+    "money"
+   ],
+   "status": "Traffic study",
+   "role": "Jimmy explained why crews were counting cars on Tyler Street and Jefferson Avenue.",
+   "result": "The city could use those counts to apply for funding to improve both streets.",
+   "sources": [
+    [
+     "Council minutes · May 5, 2026 · p. 4",
+     "https://www.covla.com/wp-content/uploads/2026/07/7.-May-05-2026-Meeting-Minutes.pdf#page=4"
+    ],
+    [
+     "Campaign priorities",
+     "https://jimmyinmanformayor.com/priorities"
+    ],
+    [
+     "Council minutes · Mar 3, 2026",
+     "https://www.covla.com/wp-content/uploads/2026/07/5.-March-03-2026-Meeting-Minutes.pdf"
+    ]
+   ],
+   "place": "jeff",
+   "photo": "",
+   "sourceType": "Council minutes",
+   "video": {
+    "id": "2J9_hIn8o64",
+    "start": null,
+    "end": null
+   },
+   "approved": false,
+   "more": [
+    "In March 2026 he called the Tyler Street corridor study incredibly important to the district, pointing to the side streets on both sides of Tyler and Jefferson that depend on it."
+   ]
+  },
+  {
+   "id": "mary",
+   "short": "West St. Mary",
+   "title": "Keeping water moving on West St. Mary Drive",
+   "date": "2026-06-02",
+   "tags": [
+    "water",
+    "local"
+   ],
+   "status": "Drainage",
+   "role": "On West St. Mary Drive, the ground is nearly level. Jimmy explained how crews worked to keep water flowing instead of collecting in pools.",
+   "result": "He singled out Nathaniel Sutton of Public Works for his drainage work around the district.",
+   "sources": [
+    [
+     "Council minutes · Jun 2, 2026 · p. 2",
+     "https://www.covla.com/wp-content/uploads/2026/07/8.-June-02-2026-Meeting-Minutes-1.pdf#page=2"
+    ]
+   ],
+   "place": "mary",
+   "photo": "",
+   "sourceType": "Council minutes",
+   "video": {
+    "id": "YGaRz3ek1Ps",
+    "start": null,
+    "end": null
+   },
+   "approved": false
+  },
+  {
+   "id": "ebikes",
+   "short": "E-bike safety",
+   "title": "Helping young riders use e-bikes safely",
+   "date": "2026-08-11",
+   "tags": [
+    "safe",
+    "school"
+   ],
+   "status": "Public safety",
+   "role": "Jimmy and Councilman Bushnell took part in an e-bike safety course suggested by Police Chief Collins.",
+   "result": "Jimmy told the council he was concerned about young riders without helmets and supported teaching them the rules of the road.",
+   "sources": [
+    [
+     "Council minutes · Aug 11, 2026 · p. 4",
+     "https://www.covla.com/wp-content/uploads/2026/09/11-August-11-2026-Meeting-Minutes.pdf#page=4"
+    ]
+   ],
+   "place": "",
+   "photo": "",
+   "sourceType": "Council minutes",
+   "video": {
+    "id": "HVWj9W4KEYs",
+    "start": null,
+    "end": null
+   },
+   "approved": false
+  },
+  {
+   "id": "eleventh",
+   "short": "School traffic",
+   "title": "School traffic on 11th Avenue",
+   "date": "2026-08-11",
+   "tags": [
+    "safe"
+   ],
+   "status": "Back to school",
+   "role": "As schools reopened, Jimmy asked drivers to allow extra time on 11th Avenue near the hospital.",
+   "result": "",
+   "sources": [
+    [
+     "Council minutes · Aug 11, 2026 · p. 4",
+     "https://www.covla.com/wp-content/uploads/2026/09/11-August-11-2026-Meeting-Minutes.pdf#page=4"
+    ]
+   ],
+   "place": "eleven",
+   "photo": "",
+   "sourceType": "Council minutes",
+   "video": {
+    "id": "HVWj9W4KEYs",
+    "start": null,
+    "end": null
+   },
+   "approved": false
+  },
+  {
+   "id": "graduate",
+   "short": "CHS alumnus",
+   "title": "From student to teacher",
+   "date": "1987",
+   "tags": [
+    "school"
+   ],
+   "status": "Covington High School",
+   "role": "Jimmy graduated from Covington High in 1987. Years later, he returned to the same school to teach and coach.",
+   "result": "",
+   "sources": [
+    [
+     "City Council biography",
+     "https://www.covla.com/covington-city-council/council-members/"
+    ],
+    [
+     "Campaign biography",
+     "https://jimmyinmanformayor.com/about"
+    ]
+   ],
+   "place": "chs",
+   "photo": "commencement",
+   "sourceType": "Biography",
+   "video": null,
+   "approved": false,
+   "quote": {
+    "text": "I am a proud alumnus, as are both of my sons.",
+    "credit": "Jimmy Inman, City Council biography",
+    "url": "https://www.covla.com/covington-city-council/council-members/",
+    "verified": true
+   }
+  },
+  {
+   "id": "navy",
+   "short": "U.S. Navy",
+   "title": "Serving aboard USS Comte de Grasse",
+   "date": "",
+   "tags": [
+    "sea"
+   ],
+   "status": "U.S. Navy",
+   "role": "After graduating from Covington High in 1987, Jimmy served two years on active duty in the U.S. Navy, including time aboard the destroyer USS Comte de Grasse (DD-974).",
+   "result": "His tour took him to the Mediterranean, the Indian Ocean and the Persian Gulf.",
+   "sources": [
+    [
+     "Campaign biography",
+     "https://jimmyinmanformayor.com/about"
+    ],
+    [
+     "City Council biography",
+     "https://www.covla.com/covington-city-council/council-members/"
+    ],
+    [
+     "Jimmy Inman, in his own words to the campaign · Dec 2026",
+     ""
+    ]
+   ],
+   "place": "",
+   "photo": "navy-dress",
+   "sourceType": "Biography and Jimmy’s own account",
+   "video": null,
+   "approved": false,
+   "more": [
+    "He went on to earn his degree at Southeastern Louisiana University in Hammond and came home to teach."
+   ]
+  },
+  {
+   "id": "classroom",
+   "short": "Teaching",
+   "title": "Back in the classroom at Covington High",
+   "date": "",
+   "tags": [
+    "school"
+   ],
+   "status": "Teaching",
+   "role": "After college, Jimmy returned to Covington High as a teacher. His classes have included Civics, Free Enterprise, World Geography and AP Human Geography, along with driver’s education.",
+   "result": "Every one of those subjects is about how communities govern themselves, how systems work and how people deal with one another: the same questions a mayor faces every day.",
+   "sources": [
+    [
+     "Campaign biography",
+     "https://jimmyinmanformayor.com/about"
+    ],
+    [
+     "City Council biography",
+     "https://www.covla.com/covington-city-council/council-members/"
+    ],
+    [
+     "Jimmy Inman, in his own words to the campaign · Dec 2026",
+     ""
+    ]
+   ],
+   "place": "chs",
+   "photo": "students",
+   "sourceType": "Campaign biography and Jimmy’s own account",
+   "video": null,
+   "approved": false
+  },
+  {
+   "id": "teacher",
+   "short": "Teacher award",
+   "title": "Covington High’s Teacher of the Year",
+   "date": "2015–16",
+   "tags": [
+    "school"
+   ],
+   "status": "Education",
+   "role": "Covington High named Jimmy its Teacher of the Year for 2015–16, nearly three decades after he graduated from the school.",
+   "result": "",
+   "sources": [
+    [
+     "CHS award recipients",
+     "https://covingtonhigh.stpsb.org/our-school/faculty-and-staff/faculty-achievements"
+    ],
+    [
+     "City Council biography",
+     "https://www.covla.com/covington-city-council/council-members/"
+    ]
+   ],
+   "place": "chs",
+   "photo": "graduation",
+   "sourceType": "School record",
+   "video": null,
+   "approved": false
+  },
+  {
+   "id": "soccer",
+   "short": "Boys’ soccer",
+   "title": "25 years coaching boys’ soccer",
+   "date": "",
+   "tags": [
+    "school",
+    "civic"
+   ],
+   "status": "Covington High School",
+   "role": "Jimmy coached Covington High’s boys’ soccer team for 25 years. He credits Jack Salter with giving him the chance to coach.",
+   "result": "He also learned from fellow coaches Allie Smith, Darryl Graham and Donald Mathies.",
+   "sources": [
+    [
+     "City Council biography",
+     "https://www.covla.com/covington-city-council/council-members/"
+    ],
+    [
+     "Campaign biography",
+     "https://jimmyinmanformayor.com/about"
+    ]
+   ],
+   "place": "chs",
+   "photo": "family-stadium",
+   "sourceType": "Biography",
+   "video": null,
+   "approved": false
+  },
+  {
+   "id": "cysa",
+   "short": "Youth soccer",
+   "title": "Coaching youth soccer across Covington",
+   "date": "",
+   "tags": [
+    "civic",
+    "school"
+   ],
+   "status": "Volunteer coaching",
+   "role": "Jimmy coached youth teams as a volunteer with the Covington Youth Soccer Association.",
+   "result": "His family remembers how players from schools across Covington came together on the same teams.",
+   "sources": [
+    [
+     "City Council biography",
+     "https://www.covla.com/covington-city-council/council-members/"
+    ],
+    [
+     "Campaign biography",
+     "https://jimmyinmanformayor.com/about"
+    ]
+   ],
+   "place": "",
+   "photo": "",
+   "sourceType": "Biography & family",
+   "video": null,
+   "approved": false
+  },
+  {
+   "id": "travel",
+   "short": "Student trips",
+   "title": "Taking lessons beyond the classroom",
+   "date": "",
+   "tags": [
+    "school",
+    "sea"
+   ],
+   "status": "Student travel",
+   "role": "Jimmy led student trips to Europe and the South Pacific through EF Educational Tours, according to his family.",
+   "result": "His son Austin recalls how Jimmy’s travels with the Navy helped inspire him to take students overseas.",
+   "sources": [
+    [
+     "City Council biography",
+     "https://www.covla.com/covington-city-council/council-members/"
+    ]
+   ],
+   "place": "",
+   "photo": "",
+   "sourceType": "Biography & family",
+   "video": null,
+   "approved": false
+  },
+  {
+   "id": "ef2009",
+   "short": "Europe · 2009",
+   "title": "A first trip to Europe with classmates",
+   "date": "2009",
+   "tags": [
+    "school"
+   ],
+   "status": "Family memory",
+   "role": "In 2009, Jimmy’s son Austin joined his dad and classmates on a school trip to Europe. It was Austin’s first time on another continent.",
+   "result": "He remembers local guides explaining the history of the places the class visited.",
+   "sources": [
+    [
+     "City Council biography",
+     "https://www.covla.com/covington-city-council/council-members/"
+    ]
+   ],
+   "place": "",
+   "photo": "",
+   "sourceType": "Family recollection",
+   "video": null,
+   "approved": false
+  },
+  {
+   "id": "ef2011",
+   "short": "Pacific · 2011",
+   "title": "Across the Pacific with classmates",
+   "date": "2011",
+   "tags": [
+    "school"
+   ],
+   "status": "Family memory",
+   "role": "In 2011, Jimmy’s son Austin traveled with his dad and classmates to Australia, New Zealand, Fiji and Hawaii.",
+   "result": "Austin remembers how much it meant to explore each place with friends from school.",
+   "sources": [
+    [
+     "City Council biography",
+     "https://www.covla.com/covington-city-council/council-members/"
+    ]
+   ],
+   "place": "",
+   "photo": "",
+   "sourceType": "Family recollection",
+   "video": null,
+   "approved": false
+  },
+  {
+   "id": "pantry",
+   "short": "Food pantry",
+   "title": "Summers at the food pantry",
+   "date": "",
+   "tags": [
+    "civic"
+   ],
+   "status": "Community service",
+   "role": "Jimmy spent summers volunteering with St. Vincent de Paul and the food pantry at St. Peter Church.",
+   "result": "He gives credit to the neighbors who volunteered alongside him.",
+   "sources": [
+    [
+     "City Council biography",
+     "https://www.covla.com/covington-city-council/council-members/"
+    ],
+    [
+     "Council minutes · May 7, 2024",
+     "https://www.covla.com/wp-content/uploads/2024/06/6.-May-07-2024-Meeting-Minutes.pdf"
+    ],
+    [
+     "City of Covington · Council member biography",
+     "https://www.covla.com/covington-city-council/council-members/"
+    ]
+   ],
+   "place": "",
+   "photo": "",
+   "sourceType": "City biography",
+   "video": null,
+   "approved": false,
+   "more": [
+    "In May 2024, Jimmy told the council the St. Peter’s Food Pantry had brought food to Slidell after the tornado there. His city biography also lists his volunteer work with the St. Vincent de Paul Society."
+   ]
+  },
+  {
+   "id": "elected",
+   "short": "District D",
+   "title": "Representing District D",
+   "date": "2023",
+   "tags": [
+    "money",
+    "civic"
+   ],
+   "status": "Covington City Council",
+   "role": "In 2023, voters elected Jimmy to represent District D on the Covington City Council.",
+   "result": "",
+   "sources": [
+    [
+     "FOX 8 · runoff coverage",
+     "https://www.fox8live.com/2023/04/30/proposed-tax-hike-measures-fail-orleans-st-tammany-parishes/"
+    ],
+    [
+     "Council minutes · Jul 11, 2023 · p. 1",
+     "https://www.covla.com/wp-content/uploads/2023/09/8.-July-11-2023-Meeting-Minutes.pdf#page=1"
+    ],
+    [
+     "City Council biography",
+     "https://www.covla.com/covington-city-council/council-members/"
+    ]
+   ],
+   "place": "",
+   "photo": "podium",
+   "sourceType": "Election coverage and city records",
+   "video": null,
+   "approved": false
+  },
+  {
+   "id": "storm",
+   "short": "Storm prep",
+   "title": "Getting ready for a storm in District D",
+   "date": "2024-09-10",
+   "tags": [
+    "water"
+   ],
+   "status": "Storm preparation",
+   "role": "As a storm approached, Jimmy asked neighbors to check on older residents. He raised concerns about debris in the four creeks that run through District D.",
+   "result": "He also thanked first responders for their work.",
+   "sources": [
+    [
+     "Council minutes · Sep 10, 2024 · p. 3",
+     "https://www.covla.com/wp-content/uploads/2024/10/11.-September-10-2024-Meeting-Minutes-1.pdf#page=3"
+    ],
+    [
+     "Council minutes · Jun 4, 2024",
+     "https://www.covla.com/wp-content/uploads/2024/07/7.-June-04-2024-Meeting-Minutes.pdf"
+    ],
+    [
+     "Council minutes · Dec 10, 2024",
+     "https://www.covla.com/wp-content/uploads/2025/01/14.-December-10-2024-Meeting-Minutes.pdf"
+    ]
+   ],
+   "place": "",
+   "photo": "",
+   "sourceType": "Council minutes",
+   "video": null,
+   "approved": false,
+   "more": [
+    "Jimmy regularly credits Public Works for prepping ditches, clearing culverts and removing debris before severe weather. In December 2024 he told the council crews had the excavator and Spyder machine out getting drainage in top shape."
+   ]
+  },
+  {
+   "photo": "",
+   "place": "",
+   "video": null,
+   "approved": false,
+   "sourceType": "Council minutes",
+   "result": "Jimmy moved to deny the request. The council voted 5–0 to deny it.",
+   "id": "radio-tower",
+   "short": "Radio tower",
+   "title": "Saying no to a radio tower near 21st Avenue",
+   "date": "2026-01-13",
+   "tags": [
+    "local",
+    "money"
+   ],
+   "status": "Rezoning denied",
+   "role": "A property owner asked the council to rezone two lots near the CVS off 21st Avenue from neighborhood commercial to regional commercial so a radio tower could go there. Jimmy led the discussion. He said his biggest concern was the location, so close to homes, and noted that the Planning and Zoning Commission had already voted the idea down.",
+   "sources": [
+    [
+     "Council minutes · Jan 13, 2026",
+     "https://www.covla.com/wp-content/uploads/2026/02/1.-January-13-2026-Meeting-Minutes.pdf"
+    ],
+    [
+     "Citizen Portal meeting summary · Jan 2026",
+     "https://cpo.soar.com/articles/7286104/Covington/St-Tammany-Parish/Louisiana/Covington-council-denies-rezoning-request-for-proposed-radio-tower-near-21st-Avenue"
+    ]
+   ]
+  },
+  {
+   "photo": "",
+   "place": "",
+   "video": null,
+   "approved": false,
+   "sourceType": "Council minutes",
+   "result": "The amendment passed 7–0. Jimmy told the council he hoped another traffic officer would give speeding drivers second thoughts.",
+   "id": "traffic-officer",
+   "short": "Traffic officer",
+   "title": "Another officer for traffic",
+   "date": "2025-06-03",
+   "tags": [
+    "safe",
+    "money",
+    "roads"
+   ],
+   "status": "Budget amendment",
+   "role": "In June 2025 the council amended the city budget to pay for half a year of salary for an additional police officer assigned to traffic.",
+   "sources": [
+    [
+     "Council minutes · Jun 3, 2025",
+     "https://www.covla.com/wp-content/uploads/2025/06/6.-June-03-2025-Meeting-Minutes-2.pdf"
+    ],
+    [
+     "Citizen Portal meeting summary · Jun 2025",
+     "https://cpo.soar.com/articles/6203736/Covington/St-Tammany-Parish/Louisiana/Covington-council-adopts-budget-amendment-adding-traffic-officer-adjusting-capital-funds"
+    ]
+   ]
+  },
+  {
+   "photo": "",
+   "place": "tyler",
+   "video": null,
+   "approved": false,
+   "sourceType": "Council minutes",
+   "result": "It passed 6–0. In his district report that night, Jimmy called the work at 21st and Tyler a wonderful thing for the community.",
+   "id": "tyler-21st",
+   "short": "21st & Tyler",
+   "title": "The next step for 21st Avenue and Tyler Street",
+   "date": "2025-06-03",
+   "tags": [
+    "roads",
+    "money"
+   ],
+   "status": "State agreement",
+   "role": "The council considered an agreement with the state to modify the intersection of US 190 Business and LA 21. Jimmy seconded the motion to approve it.",
+   "sources": [
+    [
+     "Council minutes · Jun 3, 2025",
+     "https://www.covla.com/wp-content/uploads/2025/06/6.-June-03-2025-Meeting-Minutes-2.pdf"
+    ]
+   ]
+  },
+  {
+   "photo": "",
+   "place": "",
+   "video": null,
+   "approved": false,
+   "sourceType": "Council minutes",
+   "result": "It is one of several District D drainage problems he has brought to the council and followed with Public Works.",
+   "id": "lakewood",
+   "short": "Lakewood ditch",
+   "title": "A backed-up ditch pond behind Lakewood Northshore",
+   "date": "2025-06-03",
+   "tags": [
+    "water",
+    "local"
+   ],
+   "status": "District report",
+   "role": "Jimmy reported to the council that crews were making a lot of progress on the ditch pond that had backed up behind the Lakewood Northshore neighborhood.",
+   "sources": [
+    [
+     "Council minutes · Jun 3, 2025",
+     "https://www.covla.com/wp-content/uploads/2025/06/6.-June-03-2025-Meeting-Minutes-2.pdf"
+    ]
+   ]
+  },
+  {
+   "photo": "",
+   "place": "",
+   "video": null,
+   "approved": false,
+   "sourceType": "Council minutes",
+   "result": "A month earlier he praised the department’s response time, communication and organization during a fugitive incident near Covington High, and thanked the mayor for hiring excellent people.",
+   "id": "police",
+   "short": "Police response",
+   "title": "About 60 seconds from the call",
+   "date": "2026-02-03",
+   "tags": [
+    "safe"
+   ],
+   "status": "District report",
+   "role": "Jimmy told the council he could speak firsthand to how quickly Covington police responded to a recent call: about 60 seconds.",
+   "more": [
+    "In October 2024 he also complimented the professionalism police showed when they responded to an incident at a local school."
+   ],
+   "sources": [
+    [
+     "Council minutes · Feb 3, 2026",
+     "https://www.covla.com/wp-content/uploads/2026/03/2.-February-03-2026-Meeting-Minutes.pdf"
+    ],
+    [
+     "Council minutes · Jan 13, 2026",
+     "https://www.covla.com/wp-content/uploads/2026/02/1.-January-13-2026-Meeting-Minutes.pdf"
+    ],
+    [
+     "Council minutes · Oct 8, 2024",
+     "https://www.covla.com/wp-content/uploads/2024/11/12.-October-08-2024-Meeting-Minutes.pdf"
+    ]
+   ]
+  },
+  {
+   "photo": "",
+   "place": "",
+   "video": null,
+   "approved": false,
+   "sourceType": "Council minutes",
+   "result": "The council approved it 6–0. Jimmy has told the council that Covington has the best sewer and water in St. Tammany Parish, and has thanked the city’s utility billing staff by name.",
+   "id": "sewer",
+   "short": "Sewer report",
+   "title": "Keeping the sewer plant on track",
+   "date": "2026-03-03",
+   "tags": [
+    "water",
+    "money"
+   ],
+   "status": "Resolution 2026-05",
+   "role": "Jimmy moved to adopt a resolution approving the city’s report to the Louisiana Department of Environmental Quality on its sewerage treatment facility.",
+   "sources": [
+    [
+     "Council minutes · Mar 3, 2026",
+     "https://www.covla.com/wp-content/uploads/2026/07/5.-March-03-2026-Meeting-Minutes.pdf"
+    ],
+    [
+     "Council minutes · May 7, 2024",
+     "https://www.covla.com/wp-content/uploads/2024/06/6.-May-07-2024-Meeting-Minutes.pdf"
+    ]
+   ]
+  },
+  {
+   "photo": "",
+   "place": "",
+   "video": null,
+   "approved": false,
+   "sourceType": "Council minutes",
+   "result": "He credits the work behind each event to Public Works, the Covington Police and Fire Departments, and the city’s Cultural Arts and Events team, and reminds residents to shop local.",
+   "id": "events",
+   "short": "Event city",
+   "title": "Covington, the event city",
+   "date": "2024-04-09",
+   "tags": [
+    "civic",
+    "money"
+   ],
+   "status": "District report",
+   "role": "In his first months on the council, Jimmy called Covington’s events a catalyst for economic development. In April 2024 he told the council Covington is turning into the event city.",
+   "sources": [
+    [
+     "Council minutes · Aug 1, 2023",
+     "https://www.covla.com/wp-content/uploads/2023/09/9.-August-01-2023-Meeting-Minutes.pdf"
+    ],
+    [
+     "Council minutes · Apr 9, 2024",
+     "https://www.covla.com/wp-content/uploads/2024/05/5.-April-09-2024-Meeting-Minutes.pdf"
+    ],
+    [
+     "Council minutes · Oct 8, 2024",
+     "https://www.covla.com/wp-content/uploads/2024/11/12.-October-08-2024-Meeting-Minutes.pdf"
+    ]
+   ]
+  },
+  {
+   "photo": "",
+   "place": "",
+   "video": null,
+   "approved": false,
+   "sourceType": "Council minutes",
+   "result": "That same night he thanked Karen Bowman for her years leading St. Vincent de Paul in Covington as she retired.",
+   "id": "veteran",
+   "short": "A veteran at 100",
+   "title": "Honoring a veteran at 100",
+   "date": "2025-03-11",
+   "tags": [
+    "sea",
+    "civic"
+   ],
+   "status": "District report",
+   "role": "From the council dais, Jimmy wished Covington resident Leroy James a happy 100th birthday and told the story of Mr. James’ life in the military.",
+   "sources": [
+    [
+     "Council minutes · Mar 11, 2025",
+     "https://www.covla.com/wp-content/uploads/2025/04/3.-March-11-2025-Meeting-Minutes.pdf"
+    ]
+   ]
+  },
+  {
+   "photo": "",
+   "place": "",
+   "video": null,
+   "approved": false,
+   "sourceType": "Council minutes",
+   "result": "In March 2026 he told the council that sports play a very positive role in developing future leaders, and encouraged every student to take part.",
+   "id": "athletes",
+   "short": "Student athletes",
+   "title": "Still a coach at heart",
+   "date": "2026-03-31",
+   "tags": [
+    "school",
+    "civic"
+   ],
+   "status": "District report",
+   "role": "Jimmy often uses his council report to congratulate local teams and coaches. In February 2026 he noted that Covington High’s boys soccer team had made the playoffs for the first time since 2018.",
+   "sources": [
+    [
+     "Council minutes · Feb 3, 2026",
+     "https://www.covla.com/wp-content/uploads/2026/03/2.-February-03-2026-Meeting-Minutes.pdf"
+    ],
+    [
+     "Council minutes · Mar 31, 2026",
+     "https://www.covla.com/wp-content/uploads/2026/07/6.-March-31-2026-Meeting-Minutes.pdf"
+    ]
+   ]
+  },
+  {
+   "date": "",
+   "place": "",
+   "video": null,
+   "approved": false,
+   "sourceType": "Jimmy’s own account",
+   "sources": [
+    [
+     "Jimmy Inman, in his own words to the campaign · Dec 2026",
+     ""
+    ]
+   ],
+   "id": "interdiction",
+   "short": "Caribbean patrol",
+   "title": "A drug interdiction operation in the Caribbean",
+   "tags": [
+    "sea",
+    "safe"
+   ],
+   "status": "U.S. Navy",
+   "photo": "navy-sn",
+   "role": "During his active duty, Jimmy took part in a Navy drug interdiction operation in the Caribbean Sea.",
+   "result": "It was early experience in the kind of coordinated work between agencies that public safety still depends on."
+  },
+  {
+   "date": "",
+   "place": "",
+   "video": null,
+   "approved": false,
+   "sourceType": "Jimmy’s own account",
+   "sources": [
+    [
+     "Jimmy Inman, in his own words to the campaign · Dec 2026",
+     ""
+    ]
+   ],
+   "id": "reserves",
+   "short": "Navy Reserve",
+   "title": "Special Boat Unit 22",
+   "tags": [
+    "sea"
+   ],
+   "status": "Navy Reserve",
+   "photo": "",
+   "role": "After two years of active duty, Jimmy served four years in the Navy Reserve with Special Boat Unit 22, then two more years in the inactive reserve.",
+   "result": "In all, he gave eight years to Navy service before his teaching career took off."
+  }
+ ],
+ "photos": {
+  "commencement": [
+   "Jimmy at commencement with a graduate",
+   "A moment after graduation",
+   "50% 6%"
+  ],
+  "podium": [
+   "Jimmy speaking at a City of Covington podium",
+   "At the City of Covington podium",
+   "50% 3%"
+  ],
+  "family-austin": [
+   "Jimmy with Gina and Austin",
+   "Jimmy, Gina and Austin",
+   "50% 42%"
+  ],
+  "navy-dress": [
+   "Jimmy Inman in his Navy dress uniform",
+   "Serving in the U.S. Navy",
+   "50% 25%"
+  ],
+  "students": [
+   "Jimmy with two students in the Covington High gym",
+   "With Covington High students",
+   "50% 48%"
+  ],
+  "graduation": [
+   "Jimmy in academic regalia next to a graduate",
+   "Celebrating graduation",
+   "50% 37%"
+  ],
+  "kickoff": [
+   "Jimmy at the campaign kickoff",
+   "The campaign kickoff",
+   "50% 35%"
+  ],
+  "navy-sn": [
+   "Jimmy’s U.S. Navy cruise book portrait",
+   "From the Navy cruise book",
+   "50% 25%"
+  ],
+  "family-stadium": [
+   "Jimmy and Gina in the stands at a night game",
+   "Game night with Gina",
+   "50% 72%"
+  ],
+  "hero-trailhead-1800": [
+   "Jimmy Inman at the Covington Trailhead",
+   "At the Covington Trailhead",
+   "50% 30%"
+  ]
+ },
+ "intros": {
+  "school": "Jimmy has spent more than three decades at Covington High, first as a student, then as a teacher and coach. In the classroom he taught Civics, Free Enterprise, World Geography and AP Human Geography, all subjects about how government works, how systems run and how people get along. On the field he learned to study what works and finish the season strong. He brings both to City Hall.",
+  "sea": "Before he ever stood in front of a classroom, Jimmy served his country in the U.S. Navy: two years on active duty, with a tour through the Mediterranean, the Indian Ocean and the Persian Gulf, then four years in the reserve with Special Boat Unit 22 and two in the inactive reserve. He was awarded the Armed Forces Expeditionary Service Medal. Service came first, and it still shapes how he works.",
+  "civic": "Long before he held office, Jimmy was showing up for Covington: at the St. Peter food pantry, on the youth soccer fields and through the St. Vincent de Paul Society. For the Inman family, service is not a campaign theme. It is how they have lived in Covington for generations.",
+  "money": "On the council since 2023, Jimmy has done the steady work that keeps a city running: reading the ordinances, asking the questions and working with the mayor, city staff and fellow council members to get results. He takes what residents raise straight to Public Works and follows up. As mayor, there would be no learning curve on day one.",
+  "safe": "Jimmy believes safety starts close to home: slower streets near schools, patrols where neighbors ask for them and a police department that answers fast. He has spoken up for adding a traffic officer, followed District D’s speed bump requests through review and thanked Covington police for showing up within about a minute of a call.",
+  "roads": "Tyler Street and Jefferson Avenue carry our schools, churches and courthouse, and Jimmy has told the council the Tyler Street corridor study is incredibly important to his district. He drives his district, notes potholes and ruts and reports them to Public Works. From LA 21 and Tyler to new sidewalks on Jefferson, his focus is the streets Covington uses every day.",
+  "water": "Mile Branch runs about 50 yards from Jimmy’s back porch, so drainage is personal. He stood with residents against a concrete channel on Mile Branch, has pushed to clear clogged drains, ditches and culverts, and tells neighbors plainly when work is still in progress. In a city shaped by its rivers and creeks, drainage work is never finished, and he treats it that way.",
+  "local": "Jimmy has called Covington home since 1973, from Covington Point to River Forest to Lakewood Northshore. He knocks on doors to ask where traffic markers should go, invites neighbors to plan their parks and stood with residents against a radio tower near 21st Avenue. Neighborhoods are where city government either works or doesn’t, and that is where Jimmy puts his attention."
+ }
+}

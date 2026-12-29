@@ -1,7 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { StatStrip } from "@/components/stat-strip";
 import { SiteShell } from "@/components/site-shell";
-import { highlights, pageTitle, photos, pillars } from "@/lib/campaign";
+import { RecordTeaser } from "@/components/record-teaser";
+import { highlights, homeQuote, pageTitle, photos, pillars } from "@/lib/campaign";
 
 export const Route = createFileRoute("/")({
   head: () => ({ meta: [{ title: pageTitle() }] }),
@@ -23,7 +24,7 @@ function Home() {
             </h1>
             <p className="mt-5 text-lg font-semibold text-navy">Teacher. Coach. Navy veteran. Your District&nbsp;D councilman.</p>
             <p className="mt-3 max-w-xl text-lg leading-relaxed">
-              Steady, hands-on leadership to keep Covington working on: infrastructure, public safety, and the
+              Steady, hands-on leadership to keep Covington working on infrastructure, public safety, and the
               neighborhoods we call home.
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
@@ -59,7 +60,7 @@ function Home() {
         <div className="mx-auto max-w-6xl px-5 py-14 sm:px-8">
           <blockquote className="max-w-3xl border-l-4 border-gold pl-6">
             <p className="font-serif text-3xl leading-snug text-navy sm:text-4xl">
-              “This campaign isn’t about anyone else. It’s about Covington, and the important position of Mayor.”
+              “{homeQuote}”
             </p>
             <footer className="mt-4 text-sm font-semibold text-gold-deep">Jimmy Inman</footer>
           </blockquote>
@@ -89,7 +90,7 @@ function Home() {
               <h2 className="mt-1 text-4xl text-navy sm:text-5xl">Work already underway</h2>
             </div>
             <Link to="/priorities" className="font-semibold text-navy underline decoration-gold decoration-2 underline-offset-4">
-              See the full record and priorities
+              See all priorities
             </Link>
           </div>
           <div className="mt-8 grid gap-x-10 gap-y-8 sm:grid-cols-2">
@@ -103,6 +104,7 @@ function Home() {
               </article>
             ))}
           </div>
+          <RecordTeaser className="mt-9" />
         </div>
       </section>
 
