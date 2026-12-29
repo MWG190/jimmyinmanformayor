@@ -13,6 +13,8 @@
   /* One brand gold. gold-deep is the same hue darkened for small text on light backgrounds (5.3:1+). */
   --color-gold: #c5a46e;
   --color-gold-deep: #7a5f22;
+  /* Light gold for small text on navy, as in the Jimmy's Record header. */
+  --color-gold-light: #edcb92;
   --color-cream: #f6f1e7;
   --color-paper: #fffcf7;
   --color-muted: #5c6573;
@@ -80,6 +82,7 @@
   /* Buttons: one primary, one secondary, one for dark backgrounds. */
   .btn {
     display: inline-flex;
+    border-radius: 0.5rem;
     height: 3rem;
     align-items: center;
     justify-content: center;
@@ -123,6 +126,11 @@
     background: var(--color-paper);
     color: var(--color-navy);
   }
+  /* Drawn icon tile for an issue without a photo, in the Record's colors. */
+  .issue-tile {
+    background: radial-gradient(circle at 50% 45%, #1d5a6e, #0c2a47);
+    color: #f6db9e;
+  }
   .kicker {
     font-size: 0.8125rem;
     font-weight: 700;
@@ -132,6 +140,7 @@
   }
   .field {
     height: 3rem;
+    border-radius: 0.5rem;
     border: 1px solid var(--color-line);
     background: var(--color-paper);
     padding-inline: 0.75rem;

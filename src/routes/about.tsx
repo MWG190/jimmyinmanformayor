@@ -12,7 +12,7 @@ export const Route = createFileRoute("/about")({
 function About() {
   return (
     <SiteShell>
-      <PageIntro title="A lifetime in this town">
+      <PageIntro kicker="About Jimmy" title="A lifetime in this town">
         <p>
           Covington has been Jimmy Inman’s home since 1973. He has taught and coached its children for three
           decades, served his country in the U.S. Navy, and has represented District D on the City Council
@@ -67,7 +67,7 @@ function About() {
               alt="Jimmy Inman with his wife Gina and son Austin"
               width={857}
               height={427}
-              className="w-full object-cover"
+              className="w-full rounded-2xl object-cover"
             />
             <figcaption className="mt-2 text-sm font-semibold text-navy">Jimmy, Gina and Austin</figcaption>
           </figure>
@@ -76,13 +76,31 @@ function About() {
               src="/photos/graduation.webp"
               alt="Jimmy Inman in academic regalia with a St. Tammany graduate"
               loading="lazy"
-              className="aspect-square w-full object-cover"
+              className="aspect-square w-full rounded-2xl object-cover"
             />
             <img
               src="/photos/navy-sn.webp"
               alt="Seaman Jimmy Inman's U.S. Navy cruise book photo"
               loading="lazy"
-              className="aspect-square w-full object-cover object-top"
+              className="aspect-square w-full rounded-2xl object-cover object-top"
+            />
+          </div>
+          <div className="grid grid-cols-2 gap-4">
+            <img
+              src="/photos/corner-flag.webp"
+              alt="Jimmy Inman holding a corner flag on a soccer field"
+              width={900}
+              height={1191}
+              loading="lazy"
+              className="aspect-[4/5] w-full rounded-2xl object-cover object-[50%_30%]"
+            />
+            <img
+              src="/photos/brick-arch.webp"
+              alt="Jimmy Inman under a brick arch, with an American flag behind him"
+              width={900}
+              height={1189}
+              loading="lazy"
+              className="aspect-[4/5] w-full rounded-2xl object-cover object-[50%_45%]"
             />
           </div>
         </div>

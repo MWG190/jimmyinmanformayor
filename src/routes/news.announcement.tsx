@@ -13,7 +13,7 @@ function News() {
       <article className="mx-auto max-w-3xl px-5 py-14 sm:px-8 sm:py-16">
         <Link to="/news" className="text-sm font-semibold text-navy underline decoration-gold underline-offset-4">← All news</Link>
         <p className="kicker mt-6">Press release</p>
-        <h1 className="mt-2 text-5xl leading-[0.95] text-navy sm:text-6xl">
+        <h1 className="mt-2 font-serif text-4xl leading-[1.08] font-normal tracking-tight text-navy sm:text-5xl">
           Covington Councilman Jimmy Inman announces candidacy for Mayor
         </h1>
         <p className="mt-4 text-sm font-semibold tracking-wide text-muted uppercase">
@@ -29,7 +29,7 @@ function News() {
             alt="Jimmy Inman at the campaign kickoff"
             width={960}
             height={617}
-            className="w-full object-cover"
+            className="w-full rounded-2xl object-cover"
           />
           <figcaption className="mt-2 text-sm font-semibold text-navy">At the campaign kickoff</figcaption>
         </figure>

@@ -41,7 +41,7 @@ function Support() {
 
       <section className="border-b border-line bg-cream">
         <div className="mx-auto max-w-6xl px-5 py-12 sm:px-8">
-          <h2 className="text-4xl text-navy">Ways to help</h2>
+          <h2 className="font-serif text-4xl font-normal tracking-tight text-navy">Ways to help</h2>
           <div className="mt-6 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
             {ways.map((item) => (
               <article key={item.title} className="border-t-2 border-gold pt-3">
@@ -62,7 +62,7 @@ function Support() {
 
       <section className="lg:hidden">
         <div className="mx-auto max-w-6xl px-5 py-10 sm:px-8">
-          <h2 className="text-3xl text-navy">Election dates</h2>
+          <h2 className="font-serif text-3xl font-normal tracking-tight text-navy">Election dates</h2>
           <dl className="mt-4 divide-y divide-line border-y border-line text-sm leading-relaxed">
             <ElectionDates />
           </dl>

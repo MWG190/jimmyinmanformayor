@@ -33,7 +33,7 @@ export function VolunteerForm() {
 
   if (state === "sent") {
     return (
-      <div className="border border-line bg-cream p-6" role="status">
+      <div className="rounded-2xl border border-line bg-cream p-6" role="status">
         <h3 className="text-3xl text-navy">Thank you{name ? `, ${name}` : ""}.</h3>
         <p className="mt-3 leading-relaxed">
           You’re on the campaign’s list. Someone will reach out soon. Questions before then? Call{" "}
@@ -54,7 +54,7 @@ export function VolunteerForm() {
   }
 
   return (
-    <form onSubmit={onSubmit} className="grid gap-4 border border-line bg-cream p-6" aria-label="Volunteer sign-up">
+    <form onSubmit={onSubmit} className="grid gap-4 rounded-2xl border border-line bg-cream p-6" aria-label="Volunteer sign-up">
       <h2 className="text-3xl text-navy">Volunteer with Jimmy</h2>
       <input type="text" name="_honey" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
       <label className={label}>
@@ -83,7 +83,7 @@ export function VolunteerForm() {
           {helpOptions.map((item) => (
             <label
               key={item}
-              className="flex cursor-pointer items-center gap-2 border border-line bg-paper px-3 py-2 text-sm font-semibold text-navy has-checked:border-navy has-checked:bg-navy has-checked:text-paper has-focus-visible:outline-2 has-focus-visible:outline-gold"
+              className="flex cursor-pointer items-center gap-2 rounded-full border border-line bg-paper px-4 py-2 text-sm font-semibold text-navy has-checked:border-navy has-checked:bg-navy has-checked:text-paper has-focus-visible:outline-2 has-focus-visible:outline-gold"
             >
               <input type="checkbox" name="help" value={item} className="sr-only" />
               {item}
