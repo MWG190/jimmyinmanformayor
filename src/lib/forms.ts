@@ -42,10 +42,10 @@ export async function saveSignup(signup: Signup) {
 
 /**
  * Add one row to a campaign table that the website may only add to
- * (yard_sign_requests). Empty fields are left out. Throws when
- * the row was not saved, and gives up after 15 seconds.
+ * (yard_sign_requests, issue_votes, supporters). Empty fields are left out.
+ * Throws a SaveError when the row was not saved, and gives up after 15 seconds.
  */
-export async function addRow(table: "yard_sign_requests", row: Record<string, unknown>) {
+export async function addRow(table: "yard_sign_requests" | "issue_votes" | "supporters", row: Record<string, unknown>) {
   const clean = Object.fromEntries(Object.entries(row).filter(([, value]) => value !== "" && value != null));
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), 15_000);
@@ -56,7 +56,37 @@ export async function addRow(table: "yard_sign_requests", row: Record<string, un
       headers: { apikey: SIGNUPS_KEY, "Content-Type": "application/json", Prefer: "return=minimal" },
       body: JSON.stringify(clean),
     });
-    if (!response.ok) throw new Error(`Not saved (${response.status}).`);
+    if (!response.ok) throw new SaveError(response.status);
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+/** A row the database refused. `status` 409 means it was already there (a repeat vote). */
+export class SaveError extends Error {
+  status: number;
+  constructor(status: number) {
+    super(`Not saved (${status}).`);
+    this.status = status;
+  }
+}
+
+/**
+ * Call one of the two read-only database functions the website may use
+ * (issue_poll_results, supporter_wall). They return totals and approved names only.
+ */
+export async function readPublic<T>(fn: "issue_poll_results" | "supporter_wall"): Promise<T> {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 15_000);
+  try {
+    const response = await fetch(`${SUPABASE_REST}/rpc/${fn}`, {
+      method: "POST",
+      signal: controller.signal,
+      headers: { apikey: SIGNUPS_KEY, "Content-Type": "application/json" },
+      body: "{}",
+    });
+    if (!response.ok) throw new Error(`Could not load (${response.status}).`);
+    return (await response.json()) as T;
   } finally {
     clearTimeout(timer);
   }

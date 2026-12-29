@@ -31,6 +31,15 @@ function Privacy() {
             only to deliver your sign, and it is never shown on this website.
           </p>
           <p>
+            The “What matters most to you?” poll is anonymous. It saves your pick with a random code that your browser
+            keeps, so each browser votes once, and the site shows only the overall percentages. If you add your email
+            after voting, it is saved with your sign-ups and the issue you picked.
+          </p>
+          <p>
+            The I’m Inman wall shows only the first name and neighborhood you choose to share, and only after the
+            campaign has checked them. To take your name off the wall, email {contact.email}.
+          </p>
+          <p>
             The “What’s Jimmy done near you” lookup doesn’t save your address. To place a typed street on the map, it is
             looked up with the U.S. Census Bureau’s and OpenStreetMap’s free address search services. “Use my location”
             stays on your device.

@@ -4,6 +4,8 @@ import { StatStrip } from "@/components/stat-strip";
 import { SiteShell } from "@/components/site-shell";
 import { IssueTabs } from "@/components/issue-tabs";
 import { RecordTeaser } from "@/components/record-teaser";
+import { IssuePoll } from "@/components/issue-poll";
+import { SupporterWallTeaser } from "@/components/supporter-wall";
 import { homeQuote, pageTitle, photos, pillars } from "@/lib/campaign";
 
 export const Route = createFileRoute("/")({
@@ -129,6 +131,8 @@ function Home() {
         </div>
       </section>
 
+      <IssuePoll />
+
       <section className="border-b border-line" aria-labelledby="take-part">
         <div className="mx-auto max-w-6xl px-5 py-14 sm:px-8">
           <p className="kicker">Your neighborhood, your vote</p>
@@ -182,6 +186,8 @@ function Home() {
           ))}
         </div>
       </section>
+
+      <SupporterWallTeaser />
 
       <section className="bg-navy text-paper">
         <div className="mx-auto flex max-w-6xl flex-col items-start gap-6 px-5 py-14 sm:px-8 md:flex-row md:items-center md:justify-between">

@@ -17,6 +17,7 @@ import { Route as PrioritiesRouteImport } from './routes/priorities'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as RecordRouteImport } from './routes/record'
 import { Route as SupportRouteImport } from './routes/support'
+import { Route as SupportersRouteImport } from './routes/supporters'
 import { Route as VoteRouteImport } from './routes/vote'
 import { Route as YardSignsRouteImport } from './routes/yard-signs'
 import { Route as NewsIndexRouteImport } from './routes/news.index'
@@ -62,6 +63,11 @@ const SupportRoute = SupportRouteImport.update({
   path: '/support',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SupportersRoute = SupportersRouteImport.update({
+  id: '/supporters',
+  path: '/supporters',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const VoteRoute = VoteRouteImport.update({
   id: '/vote',
   path: '/vote',
@@ -92,6 +98,7 @@ export interface FileRoutesByFullPath {
   '/privacy': typeof PrivacyRoute
   '/record': typeof RecordRoute
   '/support': typeof SupportRoute
+  '/supporters': typeof SupportersRoute
   '/vote': typeof VoteRoute
   '/yard-signs': typeof YardSignsRoute
   '/news/announcement': typeof NewsAnnouncementRoute
@@ -106,6 +113,7 @@ export interface FileRoutesByTo {
   '/privacy': typeof PrivacyRoute
   '/record': typeof RecordRoute
   '/support': typeof SupportRoute
+  '/supporters': typeof SupportersRoute
   '/vote': typeof VoteRoute
   '/yard-signs': typeof YardSignsRoute
   '/news/announcement': typeof NewsAnnouncementRoute
@@ -121,6 +129,7 @@ export interface FileRoutesById {
   '/privacy': typeof PrivacyRoute
   '/record': typeof RecordRoute
   '/support': typeof SupportRoute
+  '/supporters': typeof SupportersRoute
   '/vote': typeof VoteRoute
   '/yard-signs': typeof YardSignsRoute
   '/news/announcement': typeof NewsAnnouncementRoute
@@ -137,6 +146,7 @@ export interface FileRouteTypes {
     | '/privacy'
     | '/record'
     | '/support'
+    | '/supporters'
     | '/vote'
     | '/yard-signs'
     | '/news/announcement'
@@ -151,6 +161,7 @@ export interface FileRouteTypes {
     | '/privacy'
     | '/record'
     | '/support'
+    | '/supporters'
     | '/vote'
     | '/yard-signs'
     | '/news/announcement'
@@ -165,6 +176,7 @@ export interface FileRouteTypes {
     | '/privacy'
     | '/record'
     | '/support'
+    | '/supporters'
     | '/vote'
     | '/yard-signs'
     | '/news/announcement'
@@ -180,6 +192,7 @@ export interface RootRouteChildren {
   PrivacyRoute: typeof PrivacyRoute
   RecordRoute: typeof RecordRoute
   SupportRoute: typeof SupportRoute
+  SupportersRoute: typeof SupportersRoute
   VoteRoute: typeof VoteRoute
   YardSignsRoute: typeof YardSignsRoute
   NewsAnnouncementRoute: typeof NewsAnnouncementRoute
@@ -244,6 +257,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SupportRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/supporters': {
+      id: '/supporters'
+      path: '/supporters'
+      fullPath: '/supporters'
+      preLoaderRoute: typeof SupportersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/vote': {
       id: '/vote'
       path: '/vote'
@@ -284,6 +304,7 @@ const rootRouteChildren: RootRouteChildren = {
   PrivacyRoute: PrivacyRoute,
   RecordRoute: RecordRoute,
   SupportRoute: SupportRoute,
+  SupportersRoute: SupportersRoute,
   VoteRoute: VoteRoute,
   YardSignsRoute: YardSignsRoute,
   NewsAnnouncementRoute: NewsAnnouncementRoute,
