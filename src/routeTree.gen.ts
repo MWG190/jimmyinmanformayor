@@ -16,6 +16,10 @@ import { Route as PrioritiesRouteImport } from './routes/priorities'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as RecordRouteImport } from './routes/record'
 import { Route as SupportRouteImport } from './routes/support'
+import { Route as EventsRouteImport } from './routes/events'
+import { Route as NearYouRouteImport } from './routes/near-you'
+import { Route as VoteRouteImport } from './routes/vote'
+import { Route as YardSignsRouteImport } from './routes/yard-signs'
 import { Route as NewsIndexRouteImport } from './routes/news.index'
 import { Route as NewsAnnouncementRouteImport } from './routes/news.announcement'
 
@@ -54,6 +58,26 @@ const SupportRoute = SupportRouteImport.update({
   path: '/support',
   getParentRoute: () => rootRouteImport,
 } as any)
+const EventsRoute = EventsRouteImport.update({
+  id: '/events',
+  path: '/events',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NearYouRoute = NearYouRouteImport.update({
+  id: '/near-you',
+  path: '/near-you',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VoteRoute = VoteRouteImport.update({
+  id: '/vote',
+  path: '/vote',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const YardSignsRoute = YardSignsRouteImport.update({
+  id: '/yard-signs',
+  path: '/yard-signs',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const NewsIndexRoute = NewsIndexRouteImport.update({
   id: '/news/',
   path: '/news/',
@@ -72,6 +96,10 @@ export interface FileRoutesByFullPath {
   '/priorities': typeof PrioritiesRoute
   '/privacy': typeof PrivacyRoute
   '/record': typeof RecordRoute
+  '/events': typeof EventsRoute
+  '/near-you': typeof NearYouRoute
+  '/vote': typeof VoteRoute
+  '/yard-signs': typeof YardSignsRoute
   '/support': typeof SupportRoute
   '/news/announcement': typeof NewsAnnouncementRoute
   '/news/': typeof NewsIndexRoute
@@ -83,6 +111,10 @@ export interface FileRoutesByTo {
   '/priorities': typeof PrioritiesRoute
   '/privacy': typeof PrivacyRoute
   '/record': typeof RecordRoute
+  '/events': typeof EventsRoute
+  '/near-you': typeof NearYouRoute
+  '/vote': typeof VoteRoute
+  '/yard-signs': typeof YardSignsRoute
   '/support': typeof SupportRoute
   '/news/announcement': typeof NewsAnnouncementRoute
   '/news': typeof NewsIndexRoute
@@ -95,6 +127,10 @@ export interface FileRoutesById {
   '/priorities': typeof PrioritiesRoute
   '/privacy': typeof PrivacyRoute
   '/record': typeof RecordRoute
+  '/events': typeof EventsRoute
+  '/near-you': typeof NearYouRoute
+  '/vote': typeof VoteRoute
+  '/yard-signs': typeof YardSignsRoute
   '/support': typeof SupportRoute
   '/news/announcement': typeof NewsAnnouncementRoute
   '/news/': typeof NewsIndexRoute
@@ -108,6 +144,10 @@ export interface FileRouteTypes {
     | '/priorities'
     | '/privacy'
     | '/record'
+    | '/events'
+    | '/near-you'
+    | '/vote'
+    | '/yard-signs'
     | '/support'
     | '/news/announcement'
     | '/news/'
@@ -119,6 +159,10 @@ export interface FileRouteTypes {
     | '/priorities'
     | '/privacy'
     | '/record'
+    | '/events'
+    | '/near-you'
+    | '/vote'
+    | '/yard-signs'
     | '/support'
     | '/news/announcement'
     | '/news'
@@ -130,6 +174,10 @@ export interface FileRouteTypes {
     | '/priorities'
     | '/privacy'
     | '/record'
+    | '/events'
+    | '/near-you'
+    | '/vote'
+    | '/yard-signs'
     | '/support'
     | '/news/announcement'
     | '/news/'
@@ -142,6 +190,10 @@ export interface RootRouteChildren {
   PrioritiesRoute: typeof PrioritiesRoute
   PrivacyRoute: typeof PrivacyRoute
   RecordRoute: typeof RecordRoute
+  EventsRoute: typeof EventsRoute
+  NearYouRoute: typeof NearYouRoute
+  VoteRoute: typeof VoteRoute
+  YardSignsRoute: typeof YardSignsRoute
   SupportRoute: typeof SupportRoute
   NewsAnnouncementRoute: typeof NewsAnnouncementRoute
   NewsIndexRoute: typeof NewsIndexRoute
@@ -191,6 +243,34 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof RecordRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/events': {
+      id: '/events'
+      path: '/events'
+      fullPath: '/events'
+      preLoaderRoute: typeof EventsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/near-you': {
+      id: '/near-you'
+      path: '/near-you'
+      fullPath: '/near-you'
+      preLoaderRoute: typeof NearYouRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/vote': {
+      id: '/vote'
+      path: '/vote'
+      fullPath: '/vote'
+      preLoaderRoute: typeof VoteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/yard-signs': {
+      id: '/yard-signs'
+      path: '/yard-signs'
+      fullPath: '/yard-signs'
+      preLoaderRoute: typeof YardSignsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/support': {
       id: '/support'
       path: '/support'
@@ -222,6 +302,10 @@ const rootRouteChildren: RootRouteChildren = {
   PrioritiesRoute: PrioritiesRoute,
   PrivacyRoute: PrivacyRoute,
   RecordRoute: RecordRoute,
+  EventsRoute: EventsRoute,
+  NearYouRoute: NearYouRoute,
+  VoteRoute: VoteRoute,
+  YardSignsRoute: YardSignsRoute,
   SupportRoute: SupportRoute,
   NewsAnnouncementRoute: NewsAnnouncementRoute,
   NewsIndexRoute: NewsIndexRoute,

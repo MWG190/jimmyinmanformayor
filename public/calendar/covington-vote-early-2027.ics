@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Jimmy Inman for Mayor//Vote plan//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:early-voting-2027@jimmyinmanformayor.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270411
+SUMMARY:Early voting: Covington municipal primary
+DESCRIPTION:Early voting runs April 3 to 10\, 2027\, 8:30 AM to 6 PM\, at 
+ your parish registrar of voters' early voting locations. Closed Sunday\, 
+ April 4. Vote Jimmy Inman for Mayor. Check your polling place and registr
+ ation: https://voterportal.sos.la.gov/
+URL:https://jimmyinmanformayor.com/vote
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Early voting: Covington municipal primary
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:election-day-2027@jimmyinmanformayor.com
+DTSTAMP:20261229T000000Z
+DTSTART;TZID=America/Chicago:20270417T070000
+DTEND;TZID=America/Chicago:20270417T200000
+SUMMARY:Election Day: vote Jimmy Inman for Mayor
+DESCRIPTION:Covington municipal primary. Polls are open 7 AM to 8 PM. Brin
+ g a photo ID. Check your polling place and registration: https://voterpor
+ tal.sos.la.gov/
+URL:https://jimmyinmanformayor.com/vote
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Election Day: vote Jimmy Inman for Mayor
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

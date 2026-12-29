@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { ArrowRight } from "lucide-react";
 import { StatStrip } from "@/components/stat-strip";
 import { SiteShell } from "@/components/site-shell";
 import { RecordTeaser } from "@/components/record-teaser";
@@ -8,6 +9,37 @@ export const Route = createFileRoute("/")({
   head: () => ({ meta: [{ title: pageTitle() }] }),
   component: Home,
 });
+
+const takePart = [
+  {
+    to: "/near-you",
+    kicker: "Near you",
+    title: "What’s Jimmy done on your street?",
+    copy: "Type your street and see Jimmy’s work closest to home.",
+    cta: "Look it up",
+  },
+  {
+    to: "/vote",
+    kicker: "April 17",
+    title: "Make your plan to vote",
+    copy: "Find your polling place, pick a day and add it to your calendar.",
+    cta: "Make my plan",
+  },
+  {
+    to: "/yard-signs",
+    kicker: "Show support",
+    title: "Get a yard sign",
+    copy: "Tell us where, and a volunteer will bring one by.",
+    cta: "Request a sign",
+  },
+  {
+    to: "/events",
+    kicker: "Meet Jimmy",
+    title: "Come to an event",
+    copy: "Block walks, forums and meet-and-greets. RSVP in one step.",
+    cta: "See events",
+  },
+] as const;
 
 function Home() {
   return (
@@ -105,6 +137,25 @@ function Home() {
             ))}
           </div>
           <RecordTeaser className="mt-9" />
+        </div>
+      </section>
+
+      <section className="border-b border-line" aria-labelledby="take-part">
+        <div className="mx-auto max-w-6xl px-5 py-14 sm:px-8">
+          <p className="kicker">Your neighborhood, your vote</p>
+          <h2 id="take-part" className="mt-1 text-4xl text-navy sm:text-5xl">Take part</h2>
+          <div className="mt-8 grid gap-px bg-line sm:grid-cols-2 lg:grid-cols-4">
+            {takePart.map((item) => (
+              <Link key={item.to} to={item.to} className="group flex flex-col bg-paper p-6 hover:bg-cream">
+                <span className="text-sm font-bold tracking-wider text-gold-deep uppercase">{item.kicker}</span>
+                <span className="mt-2 font-display text-2xl font-bold text-navy">{item.title}</span>
+                <span className="mt-2 flex-1 leading-relaxed">{item.copy}</span>
+                <span className="mt-4 inline-flex items-center gap-2 font-semibold text-navy group-hover:underline">
+                  {item.cta} <ArrowRight className="size-4" aria-hidden="true" />
+                </span>
+              </Link>
+            ))}
+          </div>
         </div>
       </section>
 

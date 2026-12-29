@@ -42,7 +42,8 @@ export const social = {
  * Supabase's public "publishable" key: it can only add sign-ups, never read,
  * change or delete them.
  */
-export const SIGNUPS_ENDPOINT = "https://ytrxgdrslnlcdjvzuvhf.supabase.co/rest/v1/signups";
+export const SUPABASE_REST = "https://ytrxgdrslnlcdjvzuvhf.supabase.co/rest/v1";
+export const SIGNUPS_ENDPOINT = `${SUPABASE_REST}/signups`;
 export const SIGNUPS_KEY = "sb_publishable_aZzFGB9-kcu35273WGD8og_0bq5dX4B";
 
 export const nav = [
@@ -50,6 +51,8 @@ export const nav = [
   { to: "/record", label: "Jimmy’s Record" },
   { to: "/priorities", label: "Priorities" },
   { to: "/news", label: "News" },
+  { to: "/events", label: "Events" },
+  { to: "/vote", label: "Vote" },
 ] as const;
 
 export const pillars = [

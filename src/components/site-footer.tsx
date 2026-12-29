@@ -34,6 +34,9 @@ export function SiteFooter() {
             >
               Check registration and polling place
             </a>
+            <Link to="/vote" className="mt-1 block font-semibold text-gold underline underline-offset-4 hover:text-paper">
+              Make your plan to vote
+            </Link>
           </div>
           <div>
             <h3 className="font-sans text-xs font-bold tracking-widest text-gold uppercase">Campaign</h3>
@@ -42,6 +45,9 @@ export function SiteFooter() {
               <li><Link to="/record" className={link}>Jimmy’s Record</Link></li>
               <li><Link to="/priorities" className={link}>Priorities</Link></li>
               <li><Link to="/news" className={link}>News</Link></li>
+              <li><Link to="/near-you" className={link}>Jimmy’s work near you</Link></li>
+              <li><Link to="/events" className={link}>Events</Link></li>
+              <li><Link to="/yard-signs" className={link}>Get a yard sign</Link></li>
               <li><Link to="/support" className={link}>Volunteer</Link></li>
               <li><Link to="/donate" className={link}>Donate</Link></li>
               <li><Link to="/privacy" className={link}>Privacy</Link></li>
