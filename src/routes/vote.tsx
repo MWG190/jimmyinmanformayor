@@ -246,9 +246,6 @@ function VotePage() {
                   <Link to="/yard-signs" className="underline decoration-gold underline-offset-4">Ask for a yard sign</Link>
                 </li>
                 <li>
-                  <Link to="/events" className="underline decoration-gold underline-offset-4">Come to an event</Link>
-                </li>
-                <li>
                   <Link to="/support" className="underline decoration-gold underline-offset-4">Volunteer with the campaign</Link>
                 </li>
               </ul>

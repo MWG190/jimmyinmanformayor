@@ -46,7 +46,6 @@ export function SiteFooter() {
               <li><Link to="/priorities" className={link}>Priorities</Link></li>
               <li><Link to="/news" className={link}>News</Link></li>
               <li><Link to="/near-you" className={link}>Jimmy’s work near you</Link></li>
-              <li><Link to="/events" className={link}>Events</Link></li>
               <li><Link to="/yard-signs" className={link}>Get a yard sign</Link></li>
               <li><Link to="/support" className={link}>Volunteer</Link></li>
               <li><Link to="/donate" className={link}>Donate</Link></li>

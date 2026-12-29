@@ -19,7 +19,7 @@ function Privacy() {
             about Jimmy Inman’s campaign.
           </p>
           <p>
-            Yard sign requests and event RSVPs are stored the same way. The address you give for a yard sign is used
+            Yard sign requests are stored the same way. The address you give for a yard sign is used
             only to deliver your sign, and it is never shown on this website.
           </p>
           <p>

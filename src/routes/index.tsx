@@ -32,13 +32,6 @@ const takePart = [
     copy: "Tell us where, and a volunteer will bring one by.",
     cta: "Request a sign",
   },
-  {
-    to: "/events",
-    kicker: "Meet Jimmy",
-    title: "Come to an event",
-    copy: "Block walks, forums and meet-and-greets. RSVP in one step.",
-    cta: "See events",
-  },
 ] as const;
 
 function Home() {
@@ -144,7 +137,7 @@ function Home() {
         <div className="mx-auto max-w-6xl px-5 py-14 sm:px-8">
           <p className="kicker">Your neighborhood, your vote</p>
           <h2 id="take-part" className="mt-1 text-4xl text-navy sm:text-5xl">Take part</h2>
-          <div className="mt-8 grid gap-px bg-line sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-8 grid gap-px bg-line sm:grid-cols-3">
             {takePart.map((item) => (
               <Link key={item.to} to={item.to} className="group flex flex-col bg-paper p-6 hover:bg-cream">
                 <span className="text-sm font-bold tracking-wider text-gold-deep uppercase">{item.kicker}</span>

@@ -51,7 +51,6 @@ export const nav = [
   { to: "/record", label: "Jimmy’s Record" },
   { to: "/priorities", label: "Priorities" },
   { to: "/news", label: "News" },
-  { to: "/events", label: "Events" },
   { to: "/vote", label: "Vote" },
 ] as const;
 
