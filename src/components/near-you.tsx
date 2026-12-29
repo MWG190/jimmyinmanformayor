@@ -233,9 +233,9 @@ export function NearYou() {
                 type="button"
                 onClick={() => pickSpot(spot.key)}
                 title={spot.name}
-                aria-label={`${spot.name}: ${spot.stories.length} ${spot.stories.length === 1 ? "story" : "stories"}`}
+                aria-label={`${rank >= 0 ? `Number ${rank + 1} closest: ` : ""}${spot.name}, ${spot.stories.length} ${spot.stories.length === 1 ? "story" : "stories"}`}
                 style={{ left: `${at.x}%`, top: `${at.y}%` }}
-                className={`absolute flex -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-2 border-paper text-xs font-bold shadow ${
+                className={`absolute flex -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-2 border-paper text-xs font-bold shadow before:absolute before:-inset-2.5 before:content-[''] ${
                   rank >= 0 ? "z-10 size-8 bg-navy text-paper" : "size-6 bg-gold text-navy"
                 }`}
               >
@@ -254,12 +254,13 @@ export function NearYou() {
           ) : null}
         </div>
         <p className="mt-2 text-xs text-muted">
-          Gold pins show how many stories are at each spot. Tap one to see them. Locations are approximate. Base map: U.S.
+          Gold pins show how many stories are at each spot. After a search, navy pins number the closest spots, as in
+          the list. Tap a pin to see its stories. Locations are approximate. Base map: U.S.
           Census Bureau, TIGER/Line 2024. Address search © OpenStreetMap contributors.
         </p>
 
         <div className="mt-6">
-          <h3 className="text-sm font-bold tracking-widest text-gold-deep uppercase">Or pick a spot</h3>
+          <h2 className="text-sm font-bold tracking-widest text-gold-deep uppercase">Or pick a spot</h2>
           <div className="mt-3 flex flex-wrap gap-2">
             {spots.map((spot) => (
               <button

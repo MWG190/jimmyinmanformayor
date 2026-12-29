@@ -53,15 +53,18 @@ function Home() {
               Steady, hands-on leadership to keep Covington working on infrastructure, public safety, and the
               neighborhoods we call home.
             </p>
-            <div className="mt-7 flex flex-wrap gap-3">
+            <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-3">
               <Link to="/support" className="btn btn-primary">
                 Volunteer
               </Link>
               <Link to="/donate" className="btn btn-navy">
                 Donate
               </Link>
-              <a href="#updates" className="btn btn-outline">
-                Get updates
+              <a
+                href="#updates"
+                className="inline-flex min-h-11 items-center font-semibold text-navy underline decoration-gold decoration-2 underline-offset-4"
+              >
+                Get updates by email
               </a>
             </div>
           </div>

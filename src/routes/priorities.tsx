@@ -6,7 +6,12 @@ import { SiteShell } from "@/components/site-shell";
 import { issues, pageTitle } from "@/lib/campaign";
 
 export const Route = createFileRoute("/priorities")({
-  head: () => ({ meta: [{ title: pageTitle("Priorities") }] }),
+  head: () => ({
+    meta: [
+      { title: pageTitle("Priorities") },
+      { name: "description", content: "Drainage, the Tyler and Jefferson corridors, public safety and the city services that already work: what Jimmy Inman has done on the council and what he’ll do as mayor." },
+    ],
+  }),
   component: Priorities,
 });
 
@@ -65,7 +70,10 @@ function Priorities() {
               >
                 <summary className="flex min-h-16 cursor-pointer list-none items-center gap-4 px-5 py-4 hover:bg-cream sm:px-6 [&::-webkit-details-marker]:hidden">
                   <span className="font-display text-2xl font-bold text-gold-deep">{String(index + 1).padStart(2, "0")}</span>
-                  <h2 className="flex-1 text-2xl leading-tight text-navy sm:text-3xl">{issue.title}</h2>
+                  <div className="flex-1">
+                    <p className="kicker">{issue.tab}</p>
+                    <h2 className="mt-0.5 text-2xl leading-tight text-navy sm:text-3xl">{issue.title}</h2>
+                  </div>
                   <span
                     aria-hidden="true"
                     className="grid h-9 w-9 shrink-0 place-items-center rounded-full border border-line text-xl text-navy transition-transform group-open:rotate-45"

@@ -19,6 +19,8 @@
   --color-paper: #fffcf7;
   --color-muted: #5c6573;
   --color-line: #e4dccb;
+  /* Borders that mark something you can use (form fields, chips): 3.5:1+ on paper and cream, per WCAG 1.4.11. */
+  --color-field: #857f71;
   --font-display: "Barlow Condensed", "Arial Narrow", "Helvetica Neue", sans-serif;
   --font-serif: "Fraunces Variable", "Iowan Old Style", "Palatino Linotype", serif;
   --font-sans: "Source Sans 3 Variable", "Segoe UI", sans-serif;
@@ -61,9 +63,13 @@
     cursor: pointer;
   }
 
+  /* Focus: navy on light backgrounds (17:1), gold inside navy areas (7.8:1). Gold on cream is only 2.3:1. */
   :focus-visible {
-    outline: 2px solid var(--color-gold);
+    outline: 2px solid var(--color-navy);
     outline-offset: 2px;
+  }
+  :where(.bg-navy, .bg-navy-deep) :focus-visible {
+    outline-color: var(--color-gold);
   }
 
   ::selection {
@@ -128,8 +134,20 @@
   }
   /* Drawn icon tile for an issue without a photo, in the Record's colors. */
   .issue-tile {
+    position: relative;
+    isolation: isolate;
     background: radial-gradient(circle at 50% 45%, #1d5a6e, #0c2a47);
     color: #f6db9e;
+  }
+  /* Faint Covington street map behind the icon, so the panel reads as a place, not a placeholder. */
+  .issue-tile::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: url("/photos/covington.svg") center / cover no-repeat;
+    opacity: 0.16;
+    mix-blend-mode: luminosity;
   }
   .kicker {
     font-size: 0.8125rem;
@@ -141,14 +159,14 @@
   .field {
     height: 3rem;
     border-radius: 0.5rem;
-    border: 1px solid var(--color-line);
+    border: 1px solid var(--color-field);
     background: var(--color-paper);
     padding-inline: 0.75rem;
     font-weight: 400;
     color: var(--color-ink);
   }
   .field:focus {
-    border-color: var(--color-gold-deep);
+    border-color: var(--color-navy);
   }
 }
 

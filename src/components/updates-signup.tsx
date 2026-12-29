@@ -31,7 +31,7 @@ export function UpdatesSignup({ tone = "light", id = "updates" }: { tone?: "ligh
     );
   }
 
-  const fieldTone = dark ? "border-gold/40 bg-navy-deep text-paper placeholder:text-cream/60" : "";
+  const fieldTone = dark ? "border-gold/70 bg-navy-deep text-paper placeholder:text-cream/60" : "";
 
   return (
     <form onSubmit={onSubmit} aria-label="Get campaign updates" className="grid gap-3">
@@ -43,12 +43,23 @@ export function UpdatesSignup({ tone = "light", id = "updates" }: { tone?: "ligh
         </label>
         <label className="grid">
           <span className="sr-only">Mobile phone (optional)</span>
-          <input type="tel" name="phone" autoComplete="tel" placeholder="Mobile (optional)" className={`field ${fieldTone}`} />
+          <input
+            type="tel"
+            name="phone"
+            autoComplete="tel"
+            placeholder="Mobile (optional)"
+            aria-describedby={`${id}-sms`}
+            className={`field ${fieldTone}`}
+          />
         </label>
         <button type="submit" disabled={state === "sending"} className="btn btn-primary disabled:opacity-60">
           {state === "sending" ? "Sending…" : "Get updates"}
         </button>
       </div>
+      <p id={`${id}-sms`} className={`text-xs leading-relaxed ${dark ? "text-cream/80" : "text-muted"}`}>
+        If you add a mobile number, the campaign may text you updates. Reply STOP to opt out. Message and data rates may
+        apply.
+      </p>
       {state === "error" ? (
         <p role="alert" className={`text-sm font-semibold ${dark ? "text-gold" : "text-red-800"}`}>
           That didn’t go through. Please try again in a moment.

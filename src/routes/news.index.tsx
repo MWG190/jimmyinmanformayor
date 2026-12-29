@@ -4,7 +4,12 @@ import { SiteShell } from "@/components/site-shell";
 import { pageTitle, posts } from "@/lib/campaign";
 
 export const Route = createFileRoute("/news/")({
-  head: () => ({ meta: [{ title: pageTitle("News") }] }),
+  head: () => ({
+    meta: [
+      { title: pageTitle("News") },
+      { name: "description", content: "Announcements, events and updates from Jimmy Inman’s campaign for Mayor of Covington." },
+    ],
+  }),
   component: NewsIndex,
 });
 
@@ -22,17 +27,14 @@ function NewsIndex() {
                 <p className="text-sm font-semibold text-muted">{post.date}</p>
                 <div>
                   <h2 className="text-3xl leading-tight text-navy">
-                    <Link to={`/news/${post.slug}`} className="hover:text-gold-deep">
+                    <Link
+                      to={post.to ?? `/news/${post.slug}`}
+                      className="underline decoration-gold decoration-2 underline-offset-[6px] hover:text-gold-deep"
+                    >
                       {post.title}
                     </Link>
                   </h2>
                   <p className="mt-2 max-w-2xl leading-relaxed">{post.summary}</p>
-                  <Link
-                    to={`/news/${post.slug}`}
-                    className="mt-3 inline-block font-semibold text-navy underline decoration-gold underline-offset-4"
-                  >
-                    Read more
-                  </Link>
                 </div>
               </li>
             ))}
