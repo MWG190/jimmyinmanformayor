@@ -41,7 +41,7 @@ export function YardSignForm() {
 
   if (state === "sent") {
     return (
-      <div className="border border-line bg-cream p-6" role="status">
+      <div className="self-start border border-line bg-cream p-6" role="status">
         <h2 className="text-3xl text-navy">Thank you{name ? `, ${name}` : ""}.</h2>
         <p className="mt-3 leading-relaxed">
           Your sign request is in. A volunteer will reach out to set up a drop-off. Questions? Call{" "}
@@ -72,11 +72,11 @@ export function YardSignForm() {
       <div className="grid gap-4 sm:grid-cols-[1fr_8rem]">
         <label className={label}>
           Street address for the sign
-          <input required name="street" autoComplete="street-address" minLength={3} maxLength={300} className="field" />
+          <input required name="street" autoComplete="street-address" minLength={3} maxLength={300} className="field w-full min-w-0" />
         </label>
         <label className={label}>
           ZIP
-          <input name="zip" inputMode="numeric" autoComplete="postal-code" maxLength={10} placeholder="70433" className="field" />
+          <input name="zip" inputMode="numeric" autoComplete="postal-code" maxLength={10} placeholder="70433" className="field w-full min-w-0" />
         </label>
       </div>
       <label className={label}>
@@ -100,7 +100,7 @@ export function YardSignForm() {
           name="notes"
           rows={3}
           maxLength={2000}
-          placeholder="Corner lot, gate code, best time to drop off…"
+          placeholder="Corner lot, where you’d like the sign, best time to drop off…"
           className="field h-auto py-2"
         />
       </label>

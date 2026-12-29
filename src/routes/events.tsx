@@ -103,7 +103,7 @@ function EventCard({ event }: { event: CampaignEvent }) {
   const start = new Date(event.starts_at);
   return (
     <li className="grid gap-5 border border-line bg-paper p-5 sm:grid-cols-[5.5rem_1fr] sm:p-6">
-      <div className="flex w-20 flex-col items-center justify-center bg-navy py-3 text-paper" aria-hidden="true">
+      <div className="flex w-20 flex-col items-center self-start justify-center bg-navy py-3 text-paper" aria-hidden="true">
         <span className="text-sm font-bold tracking-widest text-gold uppercase">{monthFormat.format(start)}</span>
         <span className="font-display text-4xl leading-none font-bold">{dateFormat.format(start)}</span>
       </div>

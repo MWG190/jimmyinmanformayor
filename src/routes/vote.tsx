@@ -161,7 +161,7 @@ function VotePage() {
                         role="radio"
                         aria-checked={picked}
                         onClick={() => setWhen(choice.id)}
-                        className={`relative border p-5 text-left transition-colors ${
+                        className={`relative flex flex-col items-start border p-5 text-left transition-colors ${
                           picked ? "border-navy bg-navy text-paper" : "border-line bg-cream hover:border-navy"
                         }`}
                       >
