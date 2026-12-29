@@ -187,7 +187,7 @@ function choices(){
  if(view==='Network'&&!t)return homePanel();
  if(view==='Network'){
   const rows=group(t),image=tiles[t],others=keylist.filter(k=>k!==t&&rows.some(r=>r.tags.includes(k)));
-  return (F[image]?photoButton(image,'cover shallow'):'')+`<div class="body"><div class="eyebrow">Choose a story</div><h2>${esc(heads[t]||T[t])}</h2>${cards?'<p>Select a card to read more.</p><div class="eyebrow">Connected topics</div><div class="tags">'+others.map(tag).join('')+'</div>':rows.map(entry).join('')}</div>`
+  return (F[image]?photoButton(image,'cover shallow'):'')+`<div class="body"><div class="eyebrow">Choose a story</div><h2>${esc(heads[t]||T[t])}</h2>${db.intros?.[t]?'<p class="intro">'+esc(db.intros[t])+'</p>':''}${cards?'<p>Select a card to read more.</p><div class="eyebrow">Connected topics</div><div class="tags">'+others.map(tag).join('')+'</div>':rows.map(entry).join('')}</div>`
  }
  if(view==='Timeline'&&mode==='dates'){
   const first=dated()[0];
@@ -210,7 +210,7 @@ function reader(){
  const maplink=r.place==='chambers'&&view==='Map'?'<p><strong>Covington Council Chambers</strong><br>222 East Kirkland Street</p>':place&&view!=='Map'?button('locate',icon('pin')+'View on map · '+esc(place[0]),'where'):'';
  const links=(r.sources||[]).map(([a,b])=>urlLink(a,b)).join('');
  el.innerHTML=bar+(r.photo?photoButton(r.photo,'cover')+'<div class="credit">'+esc(F[r.photo][1])+' · Campaign photo'+'</div>':'')+`<div class="body"><div id="message" role="status"></div><div class="eyebrow">${esc([niceDate(r.date),r.status].filter(Boolean).join(' · '))}</div><h2>${esc(r.title)}</h2>
- <p>${esc(r.role)}</p>${r.result?'<p>'+esc(r.result)+'</p>':''}${r.quote?.verified?quoted(r):''}
+ <p>${esc(r.role)}</p>${r.result?'<p>'+esc(r.result)+'</p>':''}${(r.more||[]).map(x=>'<p>'+esc(x)+'</p>').join('')}${r.quote?.verified?quoted(r):''}
  ${view==='Network'&&(t||cards)&&r.tags.length>1?button('home',icon('Network')+'Show connections','where reveal'):''}${maplink}${r.id==='sparks'&&r.sources?.length?'<div class="source">'+urlLink('Watch the NOLA Now segment',r.sources[0][1])+'</div>':''}
  ${video}
 

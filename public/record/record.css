@@ -343,3 +343,6 @@
 /* On the live site the site header already shows the logo, so the record's own
    header shows only the place and title. */
 #ji-record header .brand img,#ji-record header .divider{display:none}
+
+/* Topic introductions on Jimmy's Record */
+#ji-record .body p.intro{font:normal 18px/1.5 var(--serif);color:var(--ink);border-left:3px solid #cba25e;padding-left:14px;margin:4px 0 18px}
