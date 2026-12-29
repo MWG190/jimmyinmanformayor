@@ -163,7 +163,7 @@ export function IssuePoll() {
                     <label
                       key={option.id}
                       className={`flex min-h-16 cursor-pointer items-center gap-4 rounded-2xl border px-5 py-3 transition-colors ${
-                        selected ? "border-navy bg-cream" : "border-muted/70 bg-paper hover:border-navy"
+                        selected ? "border-navy bg-cream" : "border-field bg-paper hover:border-navy"
                       }`}
                     >
                       <input
