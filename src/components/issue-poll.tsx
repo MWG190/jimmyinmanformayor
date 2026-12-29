@@ -1,4 +1,4 @@
-import { useEffect, useId, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import { addRow, readPublic, saveSignup, SaveError, type SubmitState } from "@/lib/forms";
@@ -80,6 +80,8 @@ export function IssuePoll() {
   const [state, setState] = useState<"idle" | "sending" | "error">("idle");
   const [results, setResults] = useState<Result[] | null>(null);
   const [resultsError, setResultsError] = useState(false);
+  // Move focus to the results only after the visitor votes or asks to see them, not on page load.
+  const [acted, setActed] = useState(false);
   const headingId = useId();
 
   // A visitor who already voted on this browser sees the results straight away.
@@ -111,12 +113,14 @@ export function IssuePoll() {
       await addRow("issue_votes", { issue: choice, voter_token: token });
       const saved = { token, issue: choice };
       writeSaved(saved);
+      setActed(true);
       setVoted(saved);
       setState("idle");
     } catch (error) {
       if (error instanceof SaveError && error.status === 409) {
         // This browser voted before. Show the results without claiming a pick.
         writeSaved({ token });
+        setActed(true);
         setVoted({ token });
         setState("idle");
       } else {
@@ -138,7 +142,7 @@ export function IssuePoll() {
           </p>
         </div>
 
-        <div aria-live="polite">
+        <div>
           {showResults ? (
             <PollResults
               results={results}
@@ -146,6 +150,7 @@ export function IssuePoll() {
               pick={voted?.issue}
               repeat={Boolean(voted && !voted.issue)}
               peeking={!voted}
+              focusOnShow={acted}
               onBack={() => setPeeking(false)}
             />
           ) : (
@@ -158,7 +163,7 @@ export function IssuePoll() {
                     <label
                       key={option.id}
                       className={`flex min-h-16 cursor-pointer items-center gap-4 rounded-2xl border px-5 py-3 transition-colors ${
-                        selected ? "border-navy bg-cream" : "border-muted/50 bg-paper hover:border-navy"
+                        selected ? "border-navy bg-cream" : "border-muted/70 bg-paper hover:border-navy"
                       }`}
                     >
                       <input
@@ -183,7 +188,10 @@ export function IssuePoll() {
                 </button>
                 <button
                   type="button"
-                  onClick={() => setPeeking(true)}
+                  onClick={() => {
+                    setActed(true);
+                    setPeeking(true);
+                  }}
                   className="inline-flex min-h-11 items-center font-semibold text-navy underline decoration-gold decoration-2 underline-offset-4"
                 >
                   See results first
@@ -210,6 +218,7 @@ function PollResults({
   pick,
   repeat,
   peeking,
+  focusOnShow,
   onBack,
 }: {
   results: Result[] | null;
@@ -217,8 +226,13 @@ function PollResults({
   pick?: OptionId;
   repeat: boolean;
   peeking: boolean;
+  focusOnShow: boolean;
   onBack: () => void;
 }) {
+  const headingRef = useRef<HTMLHeadingElement>(null);
+  useEffect(() => {
+    if (focusOnShow) headingRef.current?.focus();
+  }, [focusOnShow]);
   const picked = options.find((option) => option.id === pick);
   const empty = results?.every((row) => row.percent === 0);
   const sorted = results
@@ -228,7 +242,7 @@ function PollResults({
   return (
     <div className="grid gap-6">
       <div>
-        <h3 className="text-3xl text-navy">
+        <h3 ref={headingRef} tabIndex={-1} className="text-3xl text-navy focus:outline-none">
           {picked ? "Thanks for voting. Here’s how your neighbors answered." : "How your neighbors answered"}
         </h3>
         {repeat ? <p className="mt-1 text-muted">This browser has already voted, so we kept your first answer.</p> : null}
@@ -239,7 +253,9 @@ function PollResults({
           The results didn’t load. Please refresh the page to try again.
         </p>
       ) : !results ? (
-        <p className="text-muted">Loading the results…</p>
+        <p role="status" className="text-muted">
+          Loading the results…
+        </p>
       ) : empty ? (
         <p className="leading-relaxed">No votes yet. Be the first to say what matters most to you.</p>
       ) : (
