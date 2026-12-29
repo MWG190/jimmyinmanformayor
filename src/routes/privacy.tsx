@@ -11,7 +11,7 @@ export const Route = createFileRoute("/privacy")({
 function Privacy() {
   return (
     <SiteShell>
-      <PageIntro title="Your privacy">
+      <PageIntro kicker="Privacy" title="Your privacy">
         <div className="space-y-4">
           <p>
             When you sign up to volunteer or get updates, the details you enter (name, email, phone, neighborhood and

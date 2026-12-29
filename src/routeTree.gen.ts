@@ -12,11 +12,11 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as DonateRouteImport } from './routes/donate'
+import { Route as NearYouRouteImport } from './routes/near-you'
 import { Route as PrioritiesRouteImport } from './routes/priorities'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as RecordRouteImport } from './routes/record'
 import { Route as SupportRouteImport } from './routes/support'
-import { Route as NearYouRouteImport } from './routes/near-you'
 import { Route as VoteRouteImport } from './routes/vote'
 import { Route as YardSignsRouteImport } from './routes/yard-signs'
 import { Route as NewsIndexRouteImport } from './routes/news.index'
@@ -37,6 +37,11 @@ const DonateRoute = DonateRouteImport.update({
   path: '/donate',
   getParentRoute: () => rootRouteImport,
 } as any)
+const NearYouRoute = NearYouRouteImport.update({
+  id: '/near-you',
+  path: '/near-you',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PrioritiesRoute = PrioritiesRouteImport.update({
   id: '/priorities',
   path: '/priorities',
@@ -55,11 +60,6 @@ const RecordRoute = RecordRouteImport.update({
 const SupportRoute = SupportRouteImport.update({
   id: '/support',
   path: '/support',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const NearYouRoute = NearYouRouteImport.update({
-  id: '/near-you',
-  path: '/near-you',
   getParentRoute: () => rootRouteImport,
 } as any)
 const VoteRoute = VoteRouteImport.update({
@@ -87,13 +87,13 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/donate': typeof DonateRoute
+  '/near-you': typeof NearYouRoute
   '/priorities': typeof PrioritiesRoute
   '/privacy': typeof PrivacyRoute
   '/record': typeof RecordRoute
-  '/near-you': typeof NearYouRoute
+  '/support': typeof SupportRoute
   '/vote': typeof VoteRoute
   '/yard-signs': typeof YardSignsRoute
-  '/support': typeof SupportRoute
   '/news/announcement': typeof NewsAnnouncementRoute
   '/news/': typeof NewsIndexRoute
 }
@@ -101,13 +101,13 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/donate': typeof DonateRoute
+  '/near-you': typeof NearYouRoute
   '/priorities': typeof PrioritiesRoute
   '/privacy': typeof PrivacyRoute
   '/record': typeof RecordRoute
-  '/near-you': typeof NearYouRoute
+  '/support': typeof SupportRoute
   '/vote': typeof VoteRoute
   '/yard-signs': typeof YardSignsRoute
-  '/support': typeof SupportRoute
   '/news/announcement': typeof NewsAnnouncementRoute
   '/news': typeof NewsIndexRoute
 }
@@ -116,13 +116,13 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/donate': typeof DonateRoute
+  '/near-you': typeof NearYouRoute
   '/priorities': typeof PrioritiesRoute
   '/privacy': typeof PrivacyRoute
   '/record': typeof RecordRoute
-  '/near-you': typeof NearYouRoute
+  '/support': typeof SupportRoute
   '/vote': typeof VoteRoute
   '/yard-signs': typeof YardSignsRoute
-  '/support': typeof SupportRoute
   '/news/announcement': typeof NewsAnnouncementRoute
   '/news/': typeof NewsIndexRoute
 }
@@ -132,13 +132,13 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/donate'
+    | '/near-you'
     | '/priorities'
     | '/privacy'
     | '/record'
-    | '/near-you'
+    | '/support'
     | '/vote'
     | '/yard-signs'
-    | '/support'
     | '/news/announcement'
     | '/news/'
   fileRoutesByTo: FileRoutesByTo
@@ -146,13 +146,13 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/donate'
+    | '/near-you'
     | '/priorities'
     | '/privacy'
     | '/record'
-    | '/near-you'
+    | '/support'
     | '/vote'
     | '/yard-signs'
-    | '/support'
     | '/news/announcement'
     | '/news'
   id:
@@ -160,13 +160,13 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/donate'
+    | '/near-you'
     | '/priorities'
     | '/privacy'
     | '/record'
-    | '/near-you'
+    | '/support'
     | '/vote'
     | '/yard-signs'
-    | '/support'
     | '/news/announcement'
     | '/news/'
   fileRoutesById: FileRoutesById
@@ -175,13 +175,13 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
   DonateRoute: typeof DonateRoute
+  NearYouRoute: typeof NearYouRoute
   PrioritiesRoute: typeof PrioritiesRoute
   PrivacyRoute: typeof PrivacyRoute
   RecordRoute: typeof RecordRoute
-  NearYouRoute: typeof NearYouRoute
+  SupportRoute: typeof SupportRoute
   VoteRoute: typeof VoteRoute
   YardSignsRoute: typeof YardSignsRoute
-  SupportRoute: typeof SupportRoute
   NewsAnnouncementRoute: typeof NewsAnnouncementRoute
   NewsIndexRoute: typeof NewsIndexRoute
 }
@@ -209,6 +209,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DonateRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/near-you': {
+      id: '/near-you'
+      path: '/near-you'
+      fullPath: '/near-you'
+      preLoaderRoute: typeof NearYouRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/priorities': {
       id: '/priorities'
       path: '/priorities'
@@ -230,11 +237,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof RecordRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/near-you': {
-      id: '/near-you'
-      path: '/near-you'
-      fullPath: '/near-you'
-      preLoaderRoute: typeof NearYouRouteImport
+    '/support': {
+      id: '/support'
+      path: '/support'
+      fullPath: '/support'
+      preLoaderRoute: typeof SupportRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/vote': {
@@ -249,13 +256,6 @@ declare module '@tanstack/react-router' {
       path: '/yard-signs'
       fullPath: '/yard-signs'
       preLoaderRoute: typeof YardSignsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/support': {
-      id: '/support'
-      path: '/support'
-      fullPath: '/support'
-      preLoaderRoute: typeof SupportRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/news/': {
@@ -279,13 +279,13 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
   DonateRoute: DonateRoute,
+  NearYouRoute: NearYouRoute,
   PrioritiesRoute: PrioritiesRoute,
   PrivacyRoute: PrivacyRoute,
   RecordRoute: RecordRoute,
-  NearYouRoute: NearYouRoute,
+  SupportRoute: SupportRoute,
   VoteRoute: VoteRoute,
   YardSignsRoute: YardSignsRoute,
-  SupportRoute: SupportRoute,
   NewsAnnouncementRoute: NewsAnnouncementRoute,
   NewsIndexRoute: NewsIndexRoute,
 }

@@ -11,7 +11,7 @@ export const Route = createFileRoute("/donate")({
 function Donate() {
   return (
     <SiteShell>
-      <PageIntro title="Help keep Covington working">
+      <PageIntro kicker="Donate" title="Help keep Covington working">
         <p>
           This is a neighbor-to-neighbor campaign. Every contribution pays for yard signs, mailers and the shoe leather
           of walking Covington’s neighborhoods before April 17.
@@ -21,7 +21,7 @@ function Donate() {
       <section className="border-b border-line">
         <div className="mx-auto grid max-w-6xl gap-8 px-5 py-12 sm:px-8 md:grid-cols-2">
           {DONATE_URL ? (
-            <div className="border border-line bg-cream p-6">
+            <div className="rounded-2xl border border-line bg-cream p-6">
               <h2 className="text-3xl text-navy">Give online</h2>
               <p className="mt-2 leading-relaxed">Secure online giving takes about a minute.</p>
               <a href={DONATE_URL} className="btn btn-primary mt-5">
@@ -29,7 +29,7 @@ function Donate() {
               </a>
             </div>
           ) : null}
-          <div className="border border-line bg-cream p-6">
+          <div className="rounded-2xl border border-line bg-cream p-6">
             <h2 className="text-3xl text-navy">Give by check</h2>
             <p className="mt-2 leading-relaxed">Make checks payable to <strong>Jimmy Inman for Mayor</strong> and mail to:</p>
             <address className="mt-3 text-lg leading-relaxed font-semibold text-navy not-italic">

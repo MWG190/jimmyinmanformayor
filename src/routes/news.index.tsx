@@ -11,7 +11,7 @@ export const Route = createFileRoute("/news/")({
 function NewsIndex() {
   return (
     <SiteShell>
-      <PageIntro title="Campaign news">
+      <PageIntro kicker="News" title="Campaign news">
         <p>Announcements, events and updates from the Inman campaign.</p>
       </PageIntro>
       <section>

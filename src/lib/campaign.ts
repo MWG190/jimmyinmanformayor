@@ -191,3 +191,103 @@ export const posts = [
       "Educator, coach, Navy veteran, and District D representative says the city needs a mayor who will be a steward for our future.",
   },
 ] as const;
+
+/**
+ * The four issues, as one source for the homepage tabs and the Priorities cards.
+ * "done" and "asMayor" reuse the approved copy above (record, priorities, pillars).
+ * Each step links to its story in Jimmy's Record (/record#topic=…&record=…);
+ * the topic must be one of that story's tags in public/record/projects.json.
+ */
+export type IssueStep = { when: string; text: string; topic: string; story: string };
+export type Issue = {
+  id: string;
+  tab: string;
+  title: string;
+  done: string;
+  asMayor: string;
+  topic: string;
+  storiesLabel: string;
+  photo?: { src: string; alt: string; position?: string };
+  icon?: string;
+  steps: IssueStep[];
+};
+
+export const issueIcons = {
+  water: "M12 2C8 8 5 10 5 15a7 7 0 0 0 14 0c0-5-3-7-7-13ZM9 15q0 3 3 3",
+  roads: "M3 21 8 3m13 18L16 3M12 4v3m0 4v3m0 4v3",
+} as const;
+
+export const issues: Issue[] = [
+  {
+    id: "drainage",
+    tab: "Drainage",
+    title: priorities[1].title,
+    done: `${record[0].copy} ${record[2].copy}`,
+    asMayor: priorities[1].copy,
+    topic: "water",
+    storiesLabel: "Read the drainage stories",
+    icon: issueIcons.water,
+    steps: [
+      { when: "Dec 2023", text: "Joined residents and city leaders in opposing a concrete channel at Mile Branch.", topic: "water", story: "mile" },
+      { when: "Jun 2025", text: "Reported progress on the drainage pond behind Lakewood Northshore.", topic: "water", story: "lakewood" },
+      { when: "Sep 2025", text: "Credited the Public Works crew that cleared a clogged drain line in the Village by hand.", topic: "water", story: "village" },
+      { when: "Jun 2026", text: "Explained how crews keep water moving on nearly level West St. Mary Drive.", topic: "water", story: "mary" },
+    ],
+  },
+  {
+    id: "corridors",
+    tab: "Tyler & Jefferson",
+    title: priorities[2].title,
+    done: record[1].copy,
+    asMayor: priorities[2].copy,
+    topic: "roads",
+    storiesLabel: "Read the transportation stories",
+    icon: issueIcons.roads,
+    steps: [
+      { when: "Aug 2024", text: "Explained the state funding agreement for a roundabout at LA 21 and Tyler Street. Approved 6–0.", topic: "roads", story: "roundabout" },
+      { when: "Jun 2025", text: "Seconded the state agreement for the 21st Avenue and Tyler Street intersection. Approved 6–0.", topic: "roads", story: "tyler-21st" },
+      { when: "Dec 2025", text: "Reported pothole and rut repairs along Jefferson Avenue.", topic: "roads", story: "jefferson" },
+      { when: "May 2026", text: "Explained the car counts on Tyler and Jefferson that can support a funding request.", topic: "roads", story: "study" },
+    ],
+  },
+  {
+    id: "safety",
+    tab: "Public safety",
+    title: priorities[3].title,
+    done: record[3].copy,
+    asMayor: priorities[3].copy,
+    topic: "safe",
+    storiesLabel: "Read the public safety stories",
+    photo: {
+      src: "/photos/storm-response.webp",
+      alt: "Police and fire crews close a road after a storm",
+      position: "62% 55%",
+    },
+    steps: [
+      { when: "May 2025", text: "Raised neighbors’ speeding concerns off Tyler Street and thanked police for more patrols.", topic: "safe", story: "patrols" },
+      { when: "Jun 2025", text: "Said another traffic officer could give speeding drivers second thoughts. The budget amendment passed 7–0.", topic: "safe", story: "traffic-officer" },
+      { when: "Feb 2026", text: "Told the council police reached a recent call in about 60 seconds.", topic: "safe", story: "police" },
+      { when: "Aug 2026", text: "Took an e-bike safety course and backed teaching young riders the rules of the road.", topic: "safe", story: "ebikes" },
+    ],
+  },
+  {
+    id: "leading",
+    tab: "Leading what works",
+    title: priorities[0].title,
+    done: pillars[1].proof,
+    asMayor: priorities[0].copy,
+    topic: "money",
+    storiesLabel: "Read the city government stories",
+    photo: {
+      src: "/photos/city-of-covington.webp",
+      alt: "Jimmy Inman under the Welcome to the City of Covington sign",
+      position: "50% 35%",
+    },
+    steps: [
+      { when: "Mar 2024", text: "Invited neighbors to help plan the future of Hubie Gallagher Park.", topic: "local", story: "park" },
+      { when: "Apr 2024", text: "Told the council Covington is turning into the event city.", topic: "money", story: "events" },
+      { when: "Jan 2026", text: "Moved to deny a radio tower rezoning near homes off 21st Avenue. Denied 5–0.", topic: "money", story: "radio-tower" },
+      { when: "Mar 2026", text: "Moved to adopt the city’s sewer plant report to the state. Approved 6–0.", topic: "money", story: "sewer" },
+    ],
+  },
+];

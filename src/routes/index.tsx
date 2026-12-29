@@ -2,8 +2,9 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import { StatStrip } from "@/components/stat-strip";
 import { SiteShell } from "@/components/site-shell";
+import { IssueTabs } from "@/components/issue-tabs";
 import { RecordTeaser } from "@/components/record-teaser";
-import { highlights, homeQuote, pageTitle, photos, pillars } from "@/lib/campaign";
+import { homeQuote, pageTitle, photos, pillars } from "@/lib/campaign";
 
 export const Route = createFileRoute("/")({
   head: () => ({ meta: [{ title: pageTitle() }] }),
@@ -73,7 +74,7 @@ function Home() {
               height={1016}
               alt="Jimmy Inman at the Covington Trailhead, with the trailhead water tower behind him"
               fetchPriority="high"
-              className="aspect-[4/3] w-full object-cover object-[45%_center] sm:aspect-[16/10]"
+              className="aspect-[4/3] w-full rounded-2xl object-cover object-[45%_center] sm:aspect-[16/10]"
             />
           </figure>
         </div>
@@ -94,7 +95,7 @@ function Home() {
 
       <section className="border-b border-line">
         <div className="mx-auto max-w-6xl px-5 py-14 sm:px-8">
-          <h2 className="text-4xl text-navy sm:text-5xl">Community. Continuity. Commitment.</h2>
+          <h2 className="font-serif text-4xl font-normal tracking-tight text-navy sm:text-5xl">Community. Continuity. Commitment.</h2>
           <div className="mt-8 grid gap-10 md:grid-cols-3 md:gap-8">
             {pillars.map((item) => (
               <article key={item.title} className="border-t-2 border-gold pt-4">
@@ -112,22 +113,14 @@ function Home() {
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
               <p className="kicker">On the council</p>
-              <h2 className="mt-1 text-4xl text-navy sm:text-5xl">Work already underway</h2>
+              <h2 className="mt-1 font-serif text-4xl font-normal tracking-tight text-navy sm:text-5xl">Pick an issue. See the work.</h2>
             </div>
             <Link to="/priorities" className="font-semibold text-navy underline decoration-gold decoration-2 underline-offset-4">
               See all priorities
             </Link>
           </div>
-          <div className="mt-8 grid gap-x-10 gap-y-8 sm:grid-cols-2">
-            {highlights.map((item, index) => (
-              <article key={item.title} className="grid grid-cols-[auto_1fr] gap-4">
-                <p className="font-display text-2xl font-bold text-gold-deep">{String(index + 1).padStart(2, "0")}</p>
-                <div>
-                  <h3 className="text-2xl text-navy">{item.title}</h3>
-                  <p className="mt-1 leading-relaxed">{item.copy}</p>
-                </div>
-              </article>
-            ))}
+          <div className="mt-8">
+            <IssueTabs />
           </div>
           <RecordTeaser className="mt-9" />
         </div>
@@ -136,7 +129,7 @@ function Home() {
       <section className="border-b border-line" aria-labelledby="take-part">
         <div className="mx-auto max-w-6xl px-5 py-14 sm:px-8">
           <p className="kicker">Your neighborhood, your vote</p>
-          <h2 id="take-part" className="mt-1 text-4xl text-navy sm:text-5xl">Take part</h2>
+          <h2 id="take-part" className="mt-1 font-serif text-4xl font-normal tracking-tight text-navy sm:text-5xl">Take part</h2>
           <div className="mt-8 grid gap-px bg-line sm:grid-cols-3">
             {takePart.map((item) => (
               <Link key={item.to} to={item.to} className="group flex flex-col bg-paper p-6 hover:bg-cream">
@@ -160,10 +153,10 @@ function Home() {
             width={900}
             height={1184}
             loading="lazy"
-            className="aspect-4/5 w-full max-w-sm object-cover object-top"
+            className="aspect-4/5 w-full max-w-sm rounded-2xl object-cover object-top"
           />
           <div>
-            <h2 className="text-4xl text-navy sm:text-5xl">Served his country first</h2>
+            <h2 className="font-serif text-4xl font-normal tracking-tight text-navy sm:text-5xl">Served his country first</h2>
             <p className="mt-4 max-w-xl text-lg leading-relaxed">
               After graduating from Covington High in 1987, Jimmy served on active duty in the U.S. Navy aboard the USS
               Comte de Grasse. After his honorable discharge he earned his degree at Southeastern Louisiana University and
@@ -190,7 +183,7 @@ function Home() {
       <section className="bg-navy text-paper">
         <div className="mx-auto flex max-w-6xl flex-col items-start gap-6 px-5 py-14 sm:px-8 md:flex-row md:items-center md:justify-between">
           <div>
-            <h2 className="text-4xl sm:text-5xl">Every kitchen table counts.</h2>
+            <h2 className="font-serif text-4xl font-normal tracking-tight sm:text-5xl">Every kitchen table counts.</h2>
             <p className="mt-3 max-w-xl text-lg leading-relaxed text-cream">
               If Jimmy has been your teacher, your coach, or your councilman, tell a neighbor. That is how this campaign
               grows.
