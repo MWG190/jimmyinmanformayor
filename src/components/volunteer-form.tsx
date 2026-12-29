@@ -74,7 +74,9 @@ export function VolunteerForm() {
         </label>
       </div>
       <label className={label}>
-        Neighborhood
+        <span>
+          Neighborhood <span className="font-normal text-muted">(optional)</span>
+        </span>
         <input name="neighborhood" placeholder="River Forest, Division of St. John, downtown…" className="field" />
       </label>
       <fieldset>
@@ -83,7 +85,7 @@ export function VolunteerForm() {
           {helpOptions.map((item) => (
             <label
               key={item}
-              className="flex cursor-pointer items-center gap-2 rounded-full border border-line bg-paper px-4 py-2 text-sm font-semibold text-navy has-checked:border-navy has-checked:bg-navy has-checked:text-paper has-focus-visible:outline-2 has-focus-visible:outline-gold"
+              className="flex cursor-pointer items-center gap-2 rounded-full border border-field bg-paper px-4 py-2 text-sm font-semibold text-navy has-checked:border-navy has-checked:bg-navy has-checked:text-paper has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-navy"
             >
               <input type="checkbox" name="help" value={item} className="sr-only" />
               {item}
@@ -92,7 +94,9 @@ export function VolunteerForm() {
         </div>
       </fieldset>
       <label className={label}>
-        Anything Jimmy should hear
+        <span>
+          Anything Jimmy should hear <span className="font-normal text-muted">(optional)</span>
+        </span>
         <textarea name="message" rows={4} className="field h-auto py-2" />
       </label>
       <button type="submit" disabled={state === "sending"} className="btn btn-primary text-base disabled:opacity-60">

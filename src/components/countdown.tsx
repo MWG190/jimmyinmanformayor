@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { election, PRIMARY } from "@/lib/campaign";
 
 function daysUntil(now: number) {
-  return Math.max(0, Math.ceil((PRIMARY.getTime() - now) / 86_400_000));
+  return Math.max(0, Math.floor((PRIMARY.getTime() - now) / 86_400_000));
 }
 
 /** A slim election bar: days to the primary plus early-voting dates. Scrolls away with the page. */

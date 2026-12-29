@@ -3,7 +3,12 @@ import { SiteShell } from "@/components/site-shell";
 import { election, pageTitle } from "@/lib/campaign";
 
 export const Route = createFileRoute("/news/announcement")({
-  head: () => ({ meta: [{ title: pageTitle("Inman announces candidacy for Mayor") }] }),
+  head: () => ({
+    meta: [
+      { title: pageTitle("Inman announces candidacy for Mayor") },
+      { name: "description", content: "Covington Councilman Jimmy Inman, an educator, coach and Navy veteran, announces his candidacy for Mayor of Covington." },
+    ],
+  }),
   component: News,
 });
 

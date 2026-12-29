@@ -9,7 +9,7 @@
 #ji-record a{color:#164778;text-underline-offset:4px;font-size:14px;overflow-wrap:anywhere}
 #ji-record a svg{width:14px}
 #ji-record svg{width:19px;height:19px;flex:none;vertical-align:middle;display:inline-block}
-#ji-record .wrap{width:min(1280px,93%);margin:auto}
+#ji-record .wrap{width:min(1088px,93%);margin:auto}
 #ji-record header{background:var(--blue);border-bottom:3px solid #cea66c;color:#fff}
 #ji-record :is(.flex,.rail,.toolbar,header .wrap,.lightbar,.readertop,.mapnote,footer){display:flex;align-items:center;justify-content:space-between;gap:12px}
 #ji-record :is(.brand,.controls,.compare,.tab,.seg,.choice,nav,.soft,.primary,.chip,.where,.up,.switch,.hintbtn,.filters,.filters label,.tags){display:flex;align-items:center;gap:8px}

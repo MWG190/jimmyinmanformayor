@@ -7,6 +7,34 @@
       "title": "Jimmy’s Record · Interactive · Jimmy Inman for Mayor",
       "description": "From the classroom to the council chambers, explore Jimmy Inman’s work for Covington by topic, place or year.",
       "image": "/og/record.png"
+    },
+    "/about": {
+      "title": "About Jimmy · Jimmy Inman for Mayor",
+      "description": "Covington has been Jimmy Inman’s home since 1973. Teacher and coach at Covington High, U.S. Navy veteran, and District D councilman since 2023."
+    },
+    "/priorities": {
+      "title": "Priorities · Jimmy Inman for Mayor",
+      "description": "Drainage, the Tyler and Jefferson corridors, public safety and the city services that already work: what Jimmy Inman has done on the council and what he’ll do as mayor."
+    },
+    "/news": {
+      "title": "News · Jimmy Inman for Mayor",
+      "description": "Announcements, events and updates from Jimmy Inman’s campaign for Mayor of Covington."
+    },
+    "/donate": {
+      "title": "Donate · Jimmy Inman for Mayor",
+      "description": "Support Jimmy Inman’s neighbor-to-neighbor campaign for Mayor of Covington. Give by check or host a fundraiser."
+    },
+    "/support": {
+      "title": "Volunteer · Jimmy Inman for Mayor",
+      "description": "Walk a block, host a coffee or put up a yard sign. Sign up to volunteer with Jimmy Inman’s campaign for Mayor of Covington."
+    },
+    "/privacy": {
+      "title": "Privacy · Jimmy Inman for Mayor",
+      "description": "How Jimmy Inman’s campaign uses the details you share on this site. Your information is never sold or shared."
+    },
+    "/news/announcement": {
+      "title": "Inman announces candidacy for Mayor · Jimmy Inman for Mayor",
+      "description": "Covington Councilman Jimmy Inman, an educator, coach and Navy veteran, announces his candidacy for Mayor of Covington."
     }
   }
 }

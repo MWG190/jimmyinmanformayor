@@ -4,7 +4,12 @@ import { VolunteerForm } from "@/components/volunteer-form";
 import { contact, election, pageTitle, ways } from "@/lib/campaign";
 
 export const Route = createFileRoute("/support")({
-  head: () => ({ meta: [{ title: pageTitle("Volunteer") }] }),
+  head: () => ({
+    meta: [
+      { title: pageTitle("Volunteer") },
+      { name: "description", content: "Walk a block, host a coffee or put up a yard sign. Sign up to volunteer with Jimmy Inman’s campaign for Mayor of Covington." },
+    ],
+  }),
   component: Support,
 });
 
@@ -15,7 +20,7 @@ function Support() {
         <div className="mx-auto grid max-w-6xl gap-10 px-5 py-10 sm:px-8 lg:grid-cols-2 lg:py-16">
           <div>
             <p className="kicker">Join the team</p>
-            <h1 className="mt-2 text-6xl leading-[0.9] font-extrabold text-navy uppercase italic sm:text-7xl">I’m Inman</h1>
+            <h1 className="mt-2 font-serif text-5xl leading-[1.05] font-normal tracking-tight text-navy sm:text-6xl">I’m Inman</h1>
             <p className="mt-5 max-w-xl text-lg leading-relaxed">
               Tell a neighbor. Host a coffee. Walk a block. Jimmy will spend the coming months walking neighborhoods and
               listening to residents and businesses. Sign up and the campaign will be in touch.
