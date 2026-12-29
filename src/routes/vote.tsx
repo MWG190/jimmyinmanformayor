@@ -161,7 +161,7 @@ function VotePage() {
                         role="radio"
                         aria-checked={picked}
                         onClick={() => setWhen(choice.id)}
-                        className={`relative flex flex-col items-start border p-5 text-left transition-colors ${
+                        className={`relative flex flex-col items-start rounded-2xl border p-5 text-left transition-colors ${
                           picked ? "border-navy bg-navy text-paper" : "border-line bg-cream hover:border-navy"
                         }`}
                       >
@@ -260,7 +260,7 @@ function VotePage() {
 function Step({ n }: { n: number }) {
   return (
     <span
-      className="flex size-12 items-center justify-center bg-gold font-display text-2xl font-bold text-navy"
+      className="flex size-12 items-center justify-center rounded-full bg-gold font-display text-2xl font-bold text-navy"
       aria-hidden="true"
     >
       {n}
