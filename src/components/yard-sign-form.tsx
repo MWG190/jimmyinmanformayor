@@ -108,8 +108,15 @@ export function YardSignForm() {
         <input required type="checkbox" name="permission" value="yes" className="mt-1 size-4 accent-navy" />
         <span>I own this property or have the owner’s permission to put a sign there.</span>
       </label>
-      <button type="submit" disabled={state === "sending"} className="btn btn-primary text-base disabled:opacity-60">
-        {state === "sending" ? "Sending…" : "Request my sign"}
+      <button type="submit" disabled={state === "sending"} className="btn btn-primary h-auto min-h-12 py-2 text-base disabled:opacity-60">
+        {state === "sending" ? (
+          "Sending…"
+        ) : (
+          <span className="flex flex-wrap items-center justify-center gap-x-2 text-center">
+            <span className="font-extrabold tracking-wide whitespace-nowrap">I’M INMAN –</span>
+            <span className="whitespace-nowrap">Send my sign</span>
+          </span>
+        )}
       </button>
       {problem ? (
         <p className="text-sm font-semibold text-red-800" role="alert">
