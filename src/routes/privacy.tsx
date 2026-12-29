@@ -24,7 +24,8 @@ function Privacy() {
           </p>
           <p>
             The “What’s Jimmy done near you” lookup doesn’t save your address. To place a typed street on the map, it is
-            looked up with OpenStreetMap’s free search service. “Use my location” stays on your device.
+            looked up with the U.S. Census Bureau’s and OpenStreetMap’s free address search services. “Use my location”
+            stays on your device.
           </p>
           <p>Your information is never sold or shared with other campaigns or organizations.</p>
           <p>

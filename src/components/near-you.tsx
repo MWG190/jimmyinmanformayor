@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { LocateFixed, MapPin, Search } from "lucide-react";
+import { findStreet } from "@/lib/find-street";
 
 type Place = [name: string, lat: number, lon: number, kind: string];
 type Story = { id: string; short: string; title: string; date: string; role: string; place: string; tags: string[] };
@@ -10,8 +11,6 @@ type Point = { lat: number; lon: number; label: string };
 /** Bounds of /photos/covington.svg, the same base map Jimmy's Record uses. */
 const MAP = { west: -90.141, east: -90.085, north: 30.502, south: 30.4634 };
 const CITY_CENTER = { lat: 30.4755, lon: -90.1009 };
-/** Search box for the address lookup: Covington and the area around it. */
-const VIEWBOX = "-90.20,30.55,-90.02,30.42";
 
 function miles(a: { lat: number; lon: number }, b: { lat: number; lon: number }) {
   const rad = Math.PI / 180;
@@ -34,29 +33,9 @@ function distanceLabel(d: number) {
 
 const year = (date: string) => date.slice(0, 4);
 
-/**
- * Look up a typed street or address with OpenStreetMap's free search (no key).
- * The campaign never sees or saves what the visitor types.
- */
 async function lookUp(text: string): Promise<Point | null> {
-  const queries = /covington|louisiana|\bla\b|704\d\d/i.test(text) ? [text] : [`${text}, Covington, Louisiana`, text];
-  for (const q of queries) {
-    const params = new URLSearchParams({
-      format: "jsonv2",
-      limit: "1",
-      countrycodes: "us",
-      viewbox: VIEWBOX,
-      bounded: "1",
-      q,
-    });
-    const response = await fetch(`https://nominatim.openstreetmap.org/search?${params}`, {
-      headers: { Accept: "application/json" },
-    });
-    if (!response.ok) throw new Error(`lookup failed (${response.status})`);
-    const [hit] = (await response.json()) as { lat: string; lon: string }[];
-    if (hit) return { lat: Number(hit.lat), lon: Number(hit.lon), label: text };
-  }
-  return null;
+  const hit = await findStreet({ data: { text } });
+  return hit ? { ...hit, label: text } : null;
 }
 
 export function NearYou() {
@@ -106,7 +85,7 @@ export function NearYou() {
     try {
       const hit = await lookUp(value);
       if (hit) setPoint(hit);
-      else setProblem("We couldn’t find that street. Try adding a house number, or pick a spot from the list below.");
+      else setProblem("We couldn’t find that street in Covington. Try adding a house number, or pick a spot from the list below.");
     } catch {
       setProblem("The address lookup isn’t answering right now. Try “Use my location,” or pick a spot from the list below.");
     } finally {
@@ -178,8 +157,8 @@ export function NearYou() {
             {busy === "locate" ? "Finding you…" : "Use my location"}
           </button>
           <p className="text-xs leading-relaxed text-muted">
-            The campaign doesn’t see or save your address. To place it on the map, the street you type is looked up with
-            OpenStreetMap’s free search. “Use my location” stays on your device.
+            Your address isn’t saved. To place it on the map, the street you type is looked up with the U.S. Census
+            Bureau’s and OpenStreetMap’s free address search. “Use my location” stays on your device.
           </p>
         </form>
 
