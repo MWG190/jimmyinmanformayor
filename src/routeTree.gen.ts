@@ -14,6 +14,7 @@ import { Route as AboutRouteImport } from './routes/about'
 import { Route as DonateRouteImport } from './routes/donate'
 import { Route as PrioritiesRouteImport } from './routes/priorities'
 import { Route as PrivacyRouteImport } from './routes/privacy'
+import { Route as RecordRouteImport } from './routes/record'
 import { Route as SupportRouteImport } from './routes/support'
 import { Route as NewsIndexRouteImport } from './routes/news.index'
 import { Route as NewsAnnouncementRouteImport } from './routes/news.announcement'
@@ -43,6 +44,11 @@ const PrivacyRoute = PrivacyRouteImport.update({
   path: '/privacy',
   getParentRoute: () => rootRouteImport,
 } as any)
+const RecordRoute = RecordRouteImport.update({
+  id: '/record',
+  path: '/record',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SupportRoute = SupportRouteImport.update({
   id: '/support',
   path: '/support',
@@ -65,6 +71,7 @@ export interface FileRoutesByFullPath {
   '/donate': typeof DonateRoute
   '/priorities': typeof PrioritiesRoute
   '/privacy': typeof PrivacyRoute
+  '/record': typeof RecordRoute
   '/support': typeof SupportRoute
   '/news/announcement': typeof NewsAnnouncementRoute
   '/news/': typeof NewsIndexRoute
@@ -75,6 +82,7 @@ export interface FileRoutesByTo {
   '/donate': typeof DonateRoute
   '/priorities': typeof PrioritiesRoute
   '/privacy': typeof PrivacyRoute
+  '/record': typeof RecordRoute
   '/support': typeof SupportRoute
   '/news/announcement': typeof NewsAnnouncementRoute
   '/news': typeof NewsIndexRoute
@@ -86,6 +94,7 @@ export interface FileRoutesById {
   '/donate': typeof DonateRoute
   '/priorities': typeof PrioritiesRoute
   '/privacy': typeof PrivacyRoute
+  '/record': typeof RecordRoute
   '/support': typeof SupportRoute
   '/news/announcement': typeof NewsAnnouncementRoute
   '/news/': typeof NewsIndexRoute
@@ -98,6 +107,7 @@ export interface FileRouteTypes {
     | '/donate'
     | '/priorities'
     | '/privacy'
+    | '/record'
     | '/support'
     | '/news/announcement'
     | '/news/'
@@ -108,6 +118,7 @@ export interface FileRouteTypes {
     | '/donate'
     | '/priorities'
     | '/privacy'
+    | '/record'
     | '/support'
     | '/news/announcement'
     | '/news'
@@ -118,6 +129,7 @@ export interface FileRouteTypes {
     | '/donate'
     | '/priorities'
     | '/privacy'
+    | '/record'
     | '/support'
     | '/news/announcement'
     | '/news/'
@@ -129,6 +141,7 @@ export interface RootRouteChildren {
   DonateRoute: typeof DonateRoute
   PrioritiesRoute: typeof PrioritiesRoute
   PrivacyRoute: typeof PrivacyRoute
+  RecordRoute: typeof RecordRoute
   SupportRoute: typeof SupportRoute
   NewsAnnouncementRoute: typeof NewsAnnouncementRoute
   NewsIndexRoute: typeof NewsIndexRoute
@@ -171,6 +184,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PrivacyRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/record': {
+      id: '/record'
+      path: '/record'
+      fullPath: '/record'
+      preLoaderRoute: typeof RecordRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/support': {
       id: '/support'
       path: '/support'
@@ -201,6 +221,7 @@ const rootRouteChildren: RootRouteChildren = {
   DonateRoute: DonateRoute,
   PrioritiesRoute: PrioritiesRoute,
   PrivacyRoute: PrivacyRoute,
+  RecordRoute: RecordRoute,
   SupportRoute: SupportRoute,
   NewsAnnouncementRoute: NewsAnnouncementRoute,
   NewsIndexRoute: NewsIndexRoute,

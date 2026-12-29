@@ -39,6 +39,7 @@ export function SiteFooter() {
             <h3 className="font-sans text-xs font-bold tracking-widest text-gold uppercase">Campaign</h3>
             <ul className="mt-3 space-y-1.5">
               <li><Link to="/about" className={link}>About Jimmy</Link></li>
+              <li><Link to="/record" className={link}>Jimmy’s Record</Link></li>
               <li><Link to="/priorities" className={link}>Priorities</Link></li>
               <li><Link to="/news" className={link}>News</Link></li>
               <li><Link to="/support" className={link}>Volunteer</Link></li>

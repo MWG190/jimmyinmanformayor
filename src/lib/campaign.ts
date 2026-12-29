@@ -47,6 +47,7 @@ export const SIGNUPS_KEY = "sb_publishable_aZzFGB9-kcu35273WGD8og_0bq5dX4B";
 
 export const nav = [
   { to: "/about", label: "About" },
+  { to: "/record", label: "Jimmy’s Record" },
   { to: "/priorities", label: "Priorities" },
   { to: "/news", label: "News" },
 ] as const;
@@ -72,26 +73,34 @@ export const pillars = [
 export const record = [
   {
     title: "Mile Branch",
-    copy: "Joined the city’s effort to stop an Army Corps of Engineers plan that would have turned Mile Branch into a linear concrete canal, 80 feet wide and 40 feet deep. The project had nearly cleared five of seven steps. With city leaders and ordinary residents, Covington prevailed. Mile Branch remains a home for wildlife and a Scenic Waterway.",
+    copy: "Jimmy joined residents and city leaders in opposing a proposed concrete channel along Mile Branch.",
+    link: { hash: "topic=water&record=mile", label: "Read the Mile Branch update" },
   },
   {
     title: "Tyler & Jefferson",
     copy: "Worked with the administration on a corridor study of Tyler Street and Jefferson Avenue, two thoroughfares that serve schools, churches, and administrative and judicial offices. The study was scoped so the city can seek Regional Planning Commission funding if eligible.",
+    link: { hash: "topic=roads&record=study", label: "See the traffic study" },
   },
   {
     title: "Drainage",
     copy: "Brought multiple city departments and the parish government together on drainage along Mile Branch and Simpson Creek — with Public Works, the Covington Fire Department, Parish Councilman Larry Rolling, and St. Tammany Parish staff.",
+    link: { hash: "topic=water", label: "Explore drainage stories" },
   },
   {
     title: "Public safety",
     copy: "Worked with the Covington Police Department on speed mitigation, increased patrols, and a youth education program on the rules of the road. As a councilman, he has been a neighborhood liaison on noise and school traffic.",
+    link: { hash: "topic=safe", label: "Explore public safety stories" },
   },
 ] as const;
+
+/** Homepage quote (option 2, "Accountability", from the v3.3 mockup). */
+export const homeQuote =
+  "When you call City Hall with a concern, you deserve someone who listens, someone who follows through, and someone who calls you back. That’s the responsibility I believe comes with being your mayor.";
 
 export const highlights = [
   {
     title: "Mile Branch",
-    copy: "Helped stop an Army Corps plan to turn a Scenic Waterway into a concrete canal 80 feet wide and 40 feet deep.",
+    copy: "Jimmy joined residents and city leaders in opposing a proposed concrete channel along Mile Branch.",
   },
   {
     title: "Tyler & Jefferson",
