@@ -31,6 +31,10 @@ export type OgSite = {
   image?: string;
   banner?: string;
   color?: string;
+  /** Per-page share cards keyed by path, e.g. "/record". */
+  pages?: Record<string, { title?: string; description?: string; image?: string }>;
+  pageImage?: string;
+  pageUrlPath?: string;
 };
 
 export type GrokHeadContext = {
@@ -39,6 +43,8 @@ export type GrokHeadContext = {
   creator?: string;
   creatorId?: string;
   host?: string | null;
+  /** Request path, used to pick a per-page share card from `site.pages`. */
+  path?: string;
   cwd?: string;
   site?: OgSite;
 };
@@ -71,9 +77,11 @@ export declare function normalizeHeadContext(ctx?: GrokHeadContext): {
   creator: string;
   creatorId: string;
   host: string;
+  path: string;
   cwd: string;
   site: OgSite;
 };
+export declare function siteForPath(site?: OgSite, path?: string): OgSite;
 export declare function injectGrokPwaHead(html: string, ctx?: GrokHeadContext): string;
 export declare function createHeadInjector(ctx?: GrokHeadContext): {
   push(chunk: Uint8Array | string): Uint8Array[];
