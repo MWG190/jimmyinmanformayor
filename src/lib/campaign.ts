@@ -263,7 +263,7 @@ export const issues: Issue[] = [
     },
     steps: [
       { when: "May 2025", text: "Raised neighbors’ speeding concerns off Tyler Street and thanked police for more patrols.", topic: "safe", story: "patrols" },
-      { when: "Jun 2025", text: "Backed a budget amendment for another traffic officer. Approved 7–0.", topic: "safe", story: "traffic-officer" },
+      { when: "Jun 2025", text: "Said another traffic officer could give speeding drivers second thoughts. The budget amendment passed 7–0.", topic: "safe", story: "traffic-officer" },
       { when: "Feb 2026", text: "Told the council police reached a recent call in about 60 seconds.", topic: "safe", story: "police" },
       { when: "Aug 2026", text: "Took an e-bike safety course and backed teaching young riders the rules of the road.", topic: "safe", story: "ebikes" },
     ],
