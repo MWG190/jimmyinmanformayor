@@ -74,7 +74,7 @@ function Priorities() {
                   </span>
                 </summary>
                 <div className="grid border-t border-line md:grid-cols-[4fr_8fr]">
-                  <div className="relative aspect-[16/9] md:aspect-auto md:min-h-72">
+                  <div className={`relative md:aspect-auto md:min-h-72 ${issue.photo ? "aspect-[4/3]" : "aspect-[16/9]"}`}>
                     <div className="absolute inset-0">
                       <IssueArt issue={issue} />
                     </div>

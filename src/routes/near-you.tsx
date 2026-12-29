@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { NearYou } from "@/components/near-you";
+import { PageIntro } from "@/components/page-intro";
 import { SiteShell } from "@/components/site-shell";
 import { pageTitle } from "@/lib/campaign";
 
@@ -19,16 +20,12 @@ export const Route = createFileRoute("/near-you")({
 function NearYouPage() {
   return (
     <SiteShell>
+      <PageIntro kicker="Jimmy’s Record" title="What’s Jimmy done near you?">
+        <p>Type your street and see the work closest to home, from traffic and sidewalks to parks and Covington High.</p>
+      </PageIntro>
       <section className="border-b border-line">
-        <div className="mx-auto max-w-6xl px-5 py-10 sm:px-8 sm:py-14">
-          <p className="kicker">Jimmy’s Record</p>
-          <h1 className="mt-2 max-w-3xl text-5xl leading-[0.95] text-navy sm:text-6xl">What’s Jimmy done near you?</h1>
-          <p className="mt-4 max-w-2xl text-lg leading-relaxed">
-            Type your street and see the work closest to home, from traffic and sidewalks to parks and Covington High.
-          </p>
-          <div className="mt-8">
-            <NearYou />
-          </div>
+        <div className="mx-auto max-w-6xl px-5 py-10 sm:px-8 sm:py-12">
+          <NearYou />
         </div>
       </section>
     </SiteShell>

@@ -281,7 +281,7 @@ export const issues: Issue[] = [
     photo: {
       src: "/photos/city-of-covington.webp",
       alt: "Jimmy Inman under the Welcome to the City of Covington sign",
-      position: "50% 35%",
+      position: "50% 15%",
     },
     steps: [
       { when: "Mar 2024", text: "Invited neighbors to help plan the future of Hubie Gallagher Park.", topic: "local", story: "park" },

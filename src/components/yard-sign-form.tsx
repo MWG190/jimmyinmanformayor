@@ -41,7 +41,7 @@ export function YardSignForm() {
 
   if (state === "sent") {
     return (
-      <div className="self-start border border-line bg-cream p-6" role="status">
+      <div className="self-start rounded-2xl border border-line bg-cream p-6" role="status">
         <h2 className="text-3xl text-navy">Thank you{name ? `, ${name}` : ""}.</h2>
         <p className="mt-3 leading-relaxed">
           Your sign request is in. A volunteer will reach out to set up a drop-off. Questions? Call{" "}
@@ -62,7 +62,7 @@ export function YardSignForm() {
   }
 
   return (
-    <form onSubmit={onSubmit} className="grid gap-4 border border-line bg-cream p-6" aria-label="Yard sign request">
+    <form onSubmit={onSubmit} className="grid gap-4 rounded-2xl border border-line bg-cream p-6" aria-label="Yard sign request">
       <h2 className="text-3xl text-navy">Get a yard sign</h2>
       <input type="text" name="_honey" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
       <label className={label}>
