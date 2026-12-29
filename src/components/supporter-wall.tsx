@@ -156,9 +156,7 @@ export function SupporterForm() {
       <h2 className="text-3xl text-navy">Add your name</h2>
       <input type="text" name="_honey" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
       <label className={label}>
-        <span>
-          First name <span className="font-normal text-muted">(first name only)</span>
-        </span>
+        First name
         <input required name="first_name" autoComplete="given-name" maxLength={40} className="field" />
       </label>
       <label className={label}>

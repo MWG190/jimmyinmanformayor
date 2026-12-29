@@ -284,7 +284,9 @@ function PollResults({
         </ol>
       )}
 
-      <p className="text-sm text-muted">Results so far, rounded to the nearest percent. This is not a scientific survey.</p>
+      {results && !empty ? (
+        <p className="text-sm text-muted">Results so far, rounded to the nearest percent. This is not a scientific survey.</p>
+      ) : null}
 
       {peeking ? (
         <button
