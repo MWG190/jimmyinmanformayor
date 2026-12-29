@@ -18,6 +18,15 @@ function Privacy() {
             any note) are stored securely in the campaign’s own database. The campaign uses them only to contact you
             about Jimmy Inman’s campaign.
           </p>
+          <p>
+            Yard sign requests are stored the same way. The address you give for a yard sign is used
+            only to deliver your sign, and it is never shown on this website.
+          </p>
+          <p>
+            The “What’s Jimmy done near you” lookup doesn’t save your address. To place a typed street on the map, it is
+            looked up with the U.S. Census Bureau’s and OpenStreetMap’s free address search services. “Use my location”
+            stays on your device.
+          </p>
           <p>Your information is never sold or shared with other campaigns or organizations.</p>
           <p>
             To be removed from the campaign’s list, email {contact.email} or call {contact.phone}.

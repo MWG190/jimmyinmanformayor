@@ -51,7 +51,11 @@ function Support() {
             ))}
           </div>
           <p className="mt-8">
-            Want to give instead?{" "}
+            Want a sign for your yard?{" "}
+            <Link to="/yard-signs" className="font-semibold text-navy underline decoration-gold underline-offset-4">
+              Request a yard sign
+            </Link>
+            . Want to give instead?{" "}
             <Link to="/donate" className="font-semibold text-navy underline decoration-gold underline-offset-4">
               Donate to the campaign
             </Link>

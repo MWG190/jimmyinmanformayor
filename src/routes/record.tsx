@@ -1,5 +1,5 @@
 import { useEffect, useRef } from "react";
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteShell } from "@/components/site-shell";
 import { pageTitle } from "@/lib/campaign";
 import noscriptHtml from "@/lib/record-noscript.html?raw";
@@ -63,6 +63,14 @@ function RecordPage() {
 
   return (
     <SiteShell>
+      <div className="border-b border-line bg-cream">
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-4 gap-y-1 px-5 py-2.5 sm:px-8">
+          <p className="text-sm font-semibold text-navy">Want to see what Jimmy’s done on your street?</p>
+          <Link to="/near-you" className="text-sm font-semibold text-gold-deep underline underline-offset-4">
+            Look up your street →
+          </Link>
+        </div>
+      </div>
       {/* The explorer script owns everything inside this element. */}
       <div id="ji-record" ref={rootRef} data-base="/photos/" data-json="/record/projects.json" />
       <noscript dangerouslySetInnerHTML={{ __html: noscriptHtml }} />
