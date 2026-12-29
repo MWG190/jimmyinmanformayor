@@ -50,7 +50,7 @@ const locs=Object.keys(P).filter(k=>R.some(r=>r.place===k)),photos=Object.keys(F
 const tabs={Network:'Explore',Map:'Around Covington',Timeline:'Through the years',List:'All stories'};
 if(!locs.length)delete tabs.Map;
 const styles=['classic','photographic','constellation','connected'],star='<span class="star" aria-hidden="true">✦</span>';
-const hero='hero-trailhead-1800',tiles={school:'graduation',sea:'navy-dress',civic:'family-stadium',money:'podium',local:hero,roads:'road',water:'river',safe:'shield'};
+const hero='hero-trailhead-1800',tiles={school:'graduation',sea:'navy-dress',civic:'family-stadium',money:'podium',local:hero,roads:'road',water:'river',safe:'storm-response'};
 const heads={school:'Teaching, coaching and travel',sea:'Serving in the U.S. Navy',civic:'Life in the community',money:'Inside City Hall',safe:'Safety around town',roads:'Getting around Covington',water:'Water in the neighborhoods',local:'Neighborhood stories'};
 const chapters=[
  ['Growing up in Covington','graduate','family-austin'],['Serving in the Navy','navy interdiction reserves','navy-dress'],['Returning to teach','classroom teacher','graduation'],['Learning abroad','travel ef2009 ef2011','family-austin'],['On the sidelines','soccer cysa','family-stadium'],['Community service','pantry sparks','kickoff'],['On the City Council','','podium']];
