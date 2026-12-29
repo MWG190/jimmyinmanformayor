@@ -97,11 +97,11 @@ function VotePage() {
 
   return (
     <SiteShell>
-      <section className="border-b border-line bg-navy text-paper">
-        <div className="mx-auto grid max-w-6xl gap-8 px-5 py-12 sm:px-8 lg:grid-cols-[1.1fr_1fr] lg:items-center lg:py-16">
+      <header className="border-b-[3px] border-gold bg-navy text-paper">
+        <div className="mx-auto grid max-w-6xl gap-8 px-5 py-12 sm:px-8 sm:py-14 lg:grid-cols-[1.1fr_1fr] lg:items-center">
           <div>
-            <p className="text-[0.8125rem] font-bold tracking-[0.12em] text-gold uppercase">Covington votes</p>
-            <h1 className="mt-2 text-5xl leading-[0.95] font-extrabold uppercase italic sm:text-6xl">Make your plan to vote</h1>
+            <p className="kicker text-gold-light">Covington votes</p>
+            <h1 className="mt-2 font-serif text-5xl leading-[1.05] font-normal tracking-tight sm:text-6xl">Make your plan to vote</h1>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-cream">
               The mayor’s race is on the municipal primary ballot on Saturday, April 17, 2027. Three steps and you’re
               ready.
@@ -116,7 +116,7 @@ function VotePage() {
                 ["sec", time?.seconds],
               ] as const
             ).map(([label, value]) => (
-              <div key={label} className="border border-gold/40 bg-navy-deep px-1 py-4 sm:py-5">
+              <div key={label} className="rounded-xl border border-gold/40 bg-navy-deep px-1 py-4 sm:py-5">
                 <p className="font-display text-4xl font-bold text-gold tabular-nums sm:text-5xl" suppressHydrationWarning>
                   {value ?? "–"}
                 </p>
@@ -126,7 +126,7 @@ function VotePage() {
             <p className="col-span-4 text-sm text-cream/80">until the polls open on April 17</p>
           </div>
         </div>
-      </section>
+      </header>
 
       <section className="border-b border-line">
         <div className="mx-auto max-w-6xl px-5 py-12 sm:px-8">

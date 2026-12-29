@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { PageIntro } from "@/components/page-intro";
 import { SiteShell } from "@/components/site-shell";
 import { YardSignForm } from "@/components/yard-sign-form";
 import { pageTitle } from "@/lib/campaign";
@@ -22,19 +23,19 @@ const steps = [
 function YardSigns() {
   return (
     <SiteShell>
+      <PageIntro kicker="Show your support" title="Put Jimmy in your yard">
+        <p>
+          A yard sign is one of the simplest ways to help. Tell us where you’d like one, and a volunteer will bring it
+          by.
+        </p>
+      </PageIntro>
       <section className="border-b border-line">
-        <div className="mx-auto grid max-w-6xl gap-10 px-5 py-10 sm:px-8 lg:grid-cols-2 lg:py-16">
+        <div className="mx-auto grid max-w-6xl gap-10 px-5 py-10 sm:px-8 lg:grid-cols-2 lg:py-14">
           <div>
-            <p className="kicker">Show your support</p>
-            <h1 className="mt-2 text-6xl leading-[0.9] font-extrabold text-navy uppercase italic sm:text-7xl">Put Jimmy in your yard</h1>
-            <p className="mt-5 max-w-xl text-lg leading-relaxed">
-              A yard sign is one of the simplest ways to help. Tell us where you’d like one, and a volunteer will bring it
-              by.
-            </p>
-            <ol className="mt-8 grid gap-5">
+            <ol className="grid gap-5">
               {steps.map(([title, copy], index) => (
                 <li key={title} className="grid grid-cols-[2.5rem_1fr] gap-3">
-                  <span className="flex size-10 items-center justify-center bg-gold font-display text-xl font-bold text-navy" aria-hidden="true">
+                  <span className="flex size-10 items-center justify-center rounded-full bg-gold font-display text-xl font-bold text-navy" aria-hidden="true">
                     {index + 1}
                   </span>
                   <div>

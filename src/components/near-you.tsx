@@ -192,7 +192,7 @@ export function NearYou() {
                         <li key={story.id}>
                           <a
                             href={`/record#record=${story.id}`}
-                            className="group block border border-line bg-paper p-4 hover:border-navy"
+                            className="group block rounded-xl border border-line bg-paper p-4 hover:border-navy"
                           >
                             <span className="text-xs font-bold tracking-wider text-muted uppercase">
                               {year(story.date)} · {data?.topics[story.tags[0]] ?? "Record"}
