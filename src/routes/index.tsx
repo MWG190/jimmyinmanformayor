@@ -129,7 +129,7 @@ function Home() {
       <section className="border-b border-line" aria-labelledby="take-part">
         <div className="mx-auto max-w-6xl px-5 py-14 sm:px-8">
           <p className="kicker">Your neighborhood, your vote</p>
-          <h2 id="take-part" className="mt-1 text-4xl text-navy sm:text-5xl">Take part</h2>
+          <h2 id="take-part" className="mt-1 font-serif text-4xl font-normal tracking-tight text-navy sm:text-5xl">Take part</h2>
           <div className="mt-8 grid gap-px bg-line sm:grid-cols-3">
             {takePart.map((item) => (
               <Link key={item.to} to={item.to} className="group flex flex-col bg-paper p-6 hover:bg-cream">
