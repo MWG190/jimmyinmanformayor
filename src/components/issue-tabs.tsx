@@ -81,7 +81,7 @@ export function IssueTabs() {
           hidden={index !== active}
           className="mt-5 grid overflow-hidden rounded-2xl border border-line bg-paper md:grid-cols-[5fr_6fr]"
         >
-          <div className={`relative md:aspect-auto md:min-h-80 ${issue.photo ? "aspect-[4/3]" : "aspect-[2/1] sm:aspect-[16/9]"}`}>
+          <div className={`relative md:aspect-auto ${issue.photo ? "aspect-[4/3] md:min-h-[28rem]" : "aspect-[2/1] sm:aspect-[16/9] md:min-h-80"}`}>
             <div className="absolute inset-0">
               <IssueArt issue={issue} />
             </div>
