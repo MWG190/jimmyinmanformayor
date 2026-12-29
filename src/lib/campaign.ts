@@ -179,10 +179,32 @@ export const stats = [
   { value: "32", label: "Years teaching" },
   { value: "25", label: "Years coaching" },
   { value: "2023", label: "On the council since" },
-  { value: "U.S. Navy", label: "Awarded an Armed Forces Expeditionary Service Medal" },
+  { value: "Navy veteran", label: "Armed Forces Expeditionary Medal" },
 ] as const;
 
-export const posts = [
+/**
+ * News list, newest first. A post with `to` links straight to that page of the site;
+ * one without links to its article at /news/<slug>.
+ */
+export type Post = { slug: string; date: string; title: string; summary: string; to?: string };
+
+export const posts: readonly Post[] = [
+  {
+    slug: "record-launch",
+    date: "December 29, 2026",
+    title: "Explore Jimmy’s Record by topic, place or year",
+    summary:
+      "A new interactive page gathers more than 40 stories from Jimmy’s work on the City Council, in the classroom and in the community, each linked to council minutes or another source.",
+    to: "/record",
+  },
+  {
+    slug: "voter-tools",
+    date: "December 29, 2026",
+    title: "See Jimmy’s work on your street, and make your plan to vote",
+    summary:
+      "Type your street to see the work closest to home. Then pick when you’ll vote, add the date to your calendar, or ask for a yard sign.",
+    to: "/near-you",
+  },
   {
     slug: "announcement",
     date: "October 2, 2026",
@@ -190,7 +212,7 @@ export const posts = [
     summary:
       "Educator, coach, Navy veteran, and District D representative says the city needs a mayor who will be a steward for our future.",
   },
-] as const;
+];
 
 /**
  * The four issues, as one source for the homepage tabs and the Priorities cards.
@@ -209,6 +231,8 @@ export type Issue = {
   storiesLabel: string;
   photo?: { src: string; alt: string; position?: string };
   icon?: string;
+  /** Short place line shown on the drawn tile when there is no photo. */
+  place?: string;
   steps: IssueStep[];
 };
 
@@ -227,6 +251,7 @@ export const issues: Issue[] = [
     topic: "water",
     storiesLabel: "Read the drainage stories",
     icon: issueIcons.water,
+    place: "Mile Branch · Simpson Creek",
     steps: [
       { when: "Dec 2023", text: "Joined residents and city leaders in opposing a concrete channel at Mile Branch.", topic: "water", story: "mile" },
       { when: "Jun 2025", text: "Reported progress on the drainage pond behind Lakewood Northshore.", topic: "water", story: "lakewood" },
@@ -243,6 +268,7 @@ export const issues: Issue[] = [
     topic: "roads",
     storiesLabel: "Read the transportation stories",
     icon: issueIcons.roads,
+    place: "Tyler Street · Jefferson Avenue",
     steps: [
       { when: "Aug 2024", text: "Explained the state funding agreement for a roundabout at LA 21 and Tyler Street. Approved 6–0.", topic: "roads", story: "roundabout" },
       { when: "Jun 2025", text: "Seconded the state agreement for the 21st Avenue and Tyler Street intersection. Approved 6–0.", topic: "roads", story: "tyler-21st" },

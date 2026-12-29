@@ -16,10 +16,13 @@ export function IssueArt({ issue, className = "" }: { issue: Issue; className?: 
     );
   }
   return (
-    <div className={`issue-tile grid h-full w-full place-items-center ${className}`} aria-hidden="true">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" className="h-24 w-24">
+    <div className={`issue-tile flex h-full w-full flex-col items-center justify-center gap-3 ${className}`} aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" className="h-20 w-20">
         <path d={issue.icon} />
       </svg>
+      {issue.place ? (
+        <span className="font-display text-lg font-semibold tracking-wider text-[#f6db9e] uppercase">{issue.place}</span>
+      ) : null}
     </div>
   );
 }

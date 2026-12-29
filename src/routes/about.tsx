@@ -5,7 +5,12 @@ import { StatStrip } from "@/components/stat-strip";
 import { pageTitle } from "@/lib/campaign";
 
 export const Route = createFileRoute("/about")({
-  head: () => ({ meta: [{ title: pageTitle("About Jimmy") }] }),
+  head: () => ({
+    meta: [
+      { title: pageTitle("About Jimmy") },
+      { name: "description", content: "Covington has been Jimmy Inman’s home since 1973. Teacher and coach at Covington High, U.S. Navy veteran, and District D councilman since 2023." },
+    ],
+  }),
   component: About,
 });
 

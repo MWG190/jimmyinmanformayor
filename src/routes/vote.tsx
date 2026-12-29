@@ -56,7 +56,7 @@ function useCountdown() {
   useEffect(() => {
     const tick = () => setLeft(Math.max(0, PRIMARY.getTime() - Date.now()));
     tick();
-    const id = window.setInterval(tick, 1000);
+    const id = window.setInterval(tick, 30_000);
     return () => window.clearInterval(id);
   }, []);
   if (left === null) return null;
@@ -64,7 +64,6 @@ function useCountdown() {
     days: Math.floor(left / 86_400_000),
     hours: Math.floor((left / 3_600_000) % 24),
     minutes: Math.floor((left / 60_000) % 60),
-    seconds: Math.floor((left / 1000) % 60),
   };
 }
 
@@ -107,13 +106,12 @@ function VotePage() {
               ready.
             </p>
           </div>
-          <div aria-label="Time until Election Day" className="grid grid-cols-4 gap-2 text-center sm:gap-3">
+          <div role="group" aria-label="Time until Election Day" className="grid grid-cols-3 gap-2 text-center sm:gap-3">
             {(
               [
                 ["days", time?.days],
                 ["hours", time?.hours],
                 ["min", time?.minutes],
-                ["sec", time?.seconds],
               ] as const
             ).map(([label, value]) => (
               <div key={label} className="rounded-xl border border-gold/40 bg-navy-deep px-1 py-4 sm:py-5">
@@ -123,7 +121,7 @@ function VotePage() {
                 <p className="mt-1 text-xs font-semibold tracking-widest text-cream/80 uppercase">{label}</p>
               </div>
             ))}
-            <p className="col-span-4 text-sm text-cream/80">until the polls open on April 17</p>
+            <p className="col-span-3 text-sm text-cream/80">until the polls open on April 17</p>
           </div>
         </div>
       </header>

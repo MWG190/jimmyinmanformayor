@@ -4,7 +4,12 @@ import { SiteShell } from "@/components/site-shell";
 import { contact, pageTitle } from "@/lib/campaign";
 
 export const Route = createFileRoute("/privacy")({
-  head: () => ({ meta: [{ title: pageTitle("Privacy") }] }),
+  head: () => ({
+    meta: [
+      { title: pageTitle("Privacy") },
+      { name: "description", content: "How Jimmy Inman’s campaign uses the details you share on this site. Your information is never sold or shared." },
+    ],
+  }),
   component: Privacy,
 });
 
@@ -12,7 +17,10 @@ function Privacy() {
   return (
     <SiteShell>
       <PageIntro kicker="Privacy" title="Your privacy">
-        <div className="space-y-4">
+        <p>Your information is never sold or shared with other campaigns or organizations.</p>
+      </PageIntro>
+      <section>
+        <div className="mx-auto max-w-3xl space-y-4 px-5 py-12 text-lg leading-relaxed sm:px-8 sm:py-14">
           <p>
             When you sign up to volunteer or get updates, the details you enter (name, email, phone, neighborhood and
             any note) are stored securely in the campaign’s own database. The campaign uses them only to contact you
@@ -36,13 +44,13 @@ function Privacy() {
             looked up with the U.S. Census Bureau’s and OpenStreetMap’s free address search services. “Use my location”
             stays on your device.
           </p>
-          <p>Your information is never sold or shared with other campaigns or organizations.</p>
           <p>
-            To be removed from the campaign’s list, email {contact.email} or call {contact.phone}.
+            To be removed from the campaign’s list, email {contact.email} or call {contact.phone}. To stop text messages,
+            reply STOP to any text.
           </p>
           <p>This site does not run advertising trackers.</p>
         </div>
-      </PageIntro>
+      </section>
     </SiteShell>
   );
 }

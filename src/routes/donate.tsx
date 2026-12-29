@@ -4,7 +4,12 @@ import { SiteShell } from "@/components/site-shell";
 import { contact, DONATE_URL, pageTitle } from "@/lib/campaign";
 
 export const Route = createFileRoute("/donate")({
-  head: () => ({ meta: [{ title: pageTitle("Donate") }] }),
+  head: () => ({
+    meta: [
+      { title: pageTitle("Donate") },
+      { name: "description", content: "Support Jimmy Inman’s neighbor-to-neighbor campaign for Mayor of Covington. Give by check or host a fundraiser." },
+    ],
+  }),
   component: Donate,
 });
 
