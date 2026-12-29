@@ -1,4 +1,4 @@
-// Emails the campaign about a new yard sign request or event RSVP from the website.
+// Emails the campaign about a new yard sign request, event RSVP or supporter-wall name from the website.
 // Called by database triggers with {"table": "...", "id": <row id>}. Like signup-alert,
 // it looks the row up itself and marks it alerted, so callers can't choose the content
 // and the same row is never emailed twice. Uses the same RESEND_API_KEY secret.
@@ -6,7 +6,7 @@ import { createClient } from "npm:@supabase/supabase-js@2";
 
 const ALERT_TO = "inmanformayor@gmail.com";
 const ALERT_FROM = "Inman Website <onboarding@resend.dev>";
-const TABLES = ["yard_sign_requests", "event_rsvps"] as const;
+const TABLES = ["yard_sign_requests", "event_rsvps", "supporters"] as const;
 type Table = (typeof TABLES)[number];
 
 const esc = (v: unknown) =>
@@ -69,6 +69,17 @@ Deno.serve(async (req) => {
       ["Requested", when],
     ];
     footer = "All requests are in Supabase: inman-campaign &rarr; Table Editor &rarr; yard_sign_requests.";
+  } else if (table === "supporters") {
+    heading = "New name for the I'M INMAN wall";
+    subject = `New I'M INMAN wall name to approve: ${row.first_name} (${row.neighborhood})`;
+    fields = [
+      ["First name", row.first_name],
+      ["Neighborhood", row.neighborhood],
+      ["Agreed to show it on the site", row.consent_public ? "Yes" : "No"],
+      ["Added", when],
+    ];
+    footer =
+      "This name is not on the website yet. To show it: Supabase &rarr; inman-campaign &rarr; Table Editor &rarr; supporters, find this row and set <b>approved</b> to true. To leave it off, do nothing.";
   } else {
     const { data: event } = await db.from("events").select("title, starts_at").eq("id", row.event_id).maybeSingle();
     const eventLine = event
