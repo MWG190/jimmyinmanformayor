@@ -53,7 +53,7 @@ const styles=['classic','photographic','constellation','connected'],star='<span 
 const hero='hero-trailhead-1800',tiles={school:'graduation',sea:'navy-dress',civic:'family-stadium',money:'podium',local:hero,roads:'road',water:'river',safe:'shield'};
 const heads={school:'Teaching, coaching and travel',sea:'Serving in the U.S. Navy',civic:'Life in the community',money:'Inside City Hall',safe:'Safety around town',roads:'Getting around Covington',water:'Water in the neighborhoods',local:'Neighborhood stories'};
 const chapters=[
- ['Growing up in Covington','graduate','family-austin'],['Serving in the Navy','navy','navy-dress'],['Returning to teach','classroom teacher','graduation'],['Learning abroad','travel ef2009 ef2011','family-austin'],['On the sidelines','soccer cysa','family-stadium'],['Community service','pantry sparks','kickoff'],['On the City Council','','podium']];
+ ['Growing up in Covington','graduate','family-austin'],['Serving in the Navy','navy interdiction reserves','navy-dress'],['Returning to teach','classroom teacher','graduation'],['Learning abroad','travel ef2009 ef2011','family-austin'],['On the sidelines','soccer cysa','family-stadium'],['Community service','pantry sparks','kickoff'],['On the City Council','','podium']];
 const groupIds=chapters.flatMap(c=>c[1].split(' '));
 const chaptersData=chapters.map(([name,ids,photo])=>({name,photo,rows:ids?ids.split(' ').map(by).filter(Boolean):R.filter(r=>!groupIds.includes(r.id)).sort((a,b)=>a.date.localeCompare(b.date))})).filter(c=>c.rows.length);
 let style,view,t,item,cards,mode,q,filter,chapter,light=0,slide=0,returnee,zoom=1,ox=0,oy=0,drag=null,focusPlace='';
@@ -204,7 +204,7 @@ function reader(){
  const r=item,v=r.video,place=P[r.place],clip=v&&Number.isInteger(v.start)&&v.start>=0&&Number.isInteger(v.end)&&v.end>v.start;
  const video=v?`<div id="video">${button('play',icon('play')+(clip?'Watch excerpt':'Watch the council meeting'),'primary')}<small>City of Covington · ${clip?'Excerpt':'Full meeting'} · Opens a YouTube player here</small></div>${urlLink('Open the full meeting on YouTube','https://www.youtube.com/watch?v='+v.id)}`:'';
  const more=(['Map','List'].includes(view)?filtered():R).filter(o=>o!==r&&(view==='Map'&&place?o.place===r.place:o.tags.some(k=>r.tags.includes(k)))).sort((a,b)=>b.tags.filter(k=>r.tags.includes(k)).length-a.tags.filter(k=>r.tags.includes(k)).length);
- const sequence={elected:['roundabout','study'],travel:['ef2009','ef2011'],ef2009:['travel','ef2011'],ef2011:['travel','ef2009'],navy:['travel']};
+ const sequence={elected:['roundabout','study'],travel:['ef2009','ef2011'],ef2009:['travel','ef2011'],ef2011:['travel','ef2009'],navy:['interdiction','reserves'],interdiction:['navy','reserves'],reserves:['navy','interdiction']};
  const recs=view==='Map'&&place?more:sequence[r.id]?sequence[r.id].map(by).filter(x=>more.includes(x)):more.slice(0,2);
  const bar='<div class="readertop">'+button('return',icon('left')+' Back to '+(t?esc(T[t]):tabs[view].toLowerCase()),'up')+button('share',icon('link')+' Share','up')+'</div>';
  const maplink=r.place==='chambers'&&view==='Map'?'<p><strong>Covington Council Chambers</strong><br>222 East Kirkland Street</p>':place&&view!=='Map'?button('locate',icon('pin')+'View on map · '+esc(place[0]),'where'):'';
@@ -223,7 +223,7 @@ function listView(){return '<div class="filters"><label>'+icon('search')+'<input
 function listResults(){const a=filtered();$('.scroller').innerHTML='<div class="flex"><div class="eyebrow" role="status">'+a.length+' stories</div>'+button('clearfilters','Clear filters','up')+'</div>'+a.map(entry).join('')+(a.length?'':'<p>No matches. Try a street, topic or year.</p>')}
 // No invented dates. Place known life events in their relative order after graduation.
 // Once a real date is supplied in projects.json it automatically takes precedence.
-const early=['navy','classroom','travel'];
+const early=['navy','interdiction','reserves','classroom','travel'];
 function dateBlocks(){
  const datedRows=R.filter(r=>r.date).sort((a,b)=>a.date.localeCompare(b.date));
  const earlyRows=early.map(by).filter(r=>r&&!r.date);

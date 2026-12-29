@@ -736,8 +736,8 @@
     "sea"
    ],
    "status": "U.S. Navy",
-   "role": "After graduating from Covington High, Jimmy served on active duty aboard USS Comte de Grasse (DD-974), a U.S. Navy destroyer.",
-   "result": "He went on to earn a degree at Southeastern Louisiana University in Hammond.",
+   "role": "After graduating from Covington High in 1987, Jimmy served two years on active duty in the U.S. Navy, including time aboard the destroyer USS Comte de Grasse (DD-974).",
+   "result": "His tour took him to the Mediterranean, the Indian Ocean and the Persian Gulf.",
    "sources": [
     [
      "Campaign biography",
@@ -746,13 +746,20 @@
     [
      "City Council biography",
      "https://www.covla.com/covington-city-council/council-members/"
+    ],
+    [
+     "Jimmy Inman, in his own words to the campaign · Dec 2026",
+     ""
     ]
    ],
    "place": "",
    "photo": "navy-dress",
-   "sourceType": "Biography",
+   "sourceType": "Biography and Jimmy’s own account",
    "video": null,
-   "approved": false
+   "approved": false,
+   "more": [
+    "He went on to earn his degree at Southeastern Louisiana University in Hammond and came home to teach."
+   ]
   },
   {
    "id": "classroom",
@@ -763,8 +770,8 @@
     "school"
    ],
    "status": "Teaching",
-   "role": "After college, Jimmy returned to Covington High as a teacher.",
-   "result": "His classes included driver’s education.",
+   "role": "After college, Jimmy returned to Covington High as a teacher. His classes have included Civics, Free Enterprise, World Geography and AP Human Geography, along with driver’s education.",
+   "result": "Every one of those subjects is about how communities govern themselves, how systems work and how people deal with one another: the same questions a mayor faces every day.",
    "sources": [
     [
      "Campaign biography",
@@ -773,11 +780,15 @@
     [
      "City Council biography",
      "https://www.covla.com/covington-city-council/council-members/"
+    ],
+    [
+     "Jimmy Inman, in his own words to the campaign · Dec 2026",
+     ""
     ]
    ],
    "place": "chs",
    "photo": "students",
-   "sourceType": "Campaign biography",
+   "sourceType": "Campaign biography and Jimmy’s own account",
    "video": null,
    "approved": false
   },
@@ -1284,6 +1295,53 @@
      "https://www.covla.com/wp-content/uploads/2026/07/6.-March-31-2026-Meeting-Minutes.pdf"
     ]
    ]
+  },
+  {
+   "date": "",
+   "place": "",
+   "video": null,
+   "approved": false,
+   "sourceType": "Jimmy’s own account",
+   "sources": [
+    [
+     "Jimmy Inman, in his own words to the campaign · Dec 2026",
+     ""
+    ]
+   ],
+   "id": "interdiction",
+   "short": "Caribbean patrol",
+   "title": "A drug interdiction operation in the Caribbean",
+   "tags": [
+    "sea",
+    "safe"
+   ],
+   "status": "U.S. Navy",
+   "photo": "navy-sn",
+   "role": "During his active duty, Jimmy took part in a Navy drug interdiction operation in the Caribbean Sea.",
+   "result": "It was early experience in the kind of coordinated work between agencies that public safety still depends on."
+  },
+  {
+   "date": "",
+   "place": "",
+   "video": null,
+   "approved": false,
+   "sourceType": "Jimmy’s own account",
+   "sources": [
+    [
+     "Jimmy Inman, in his own words to the campaign · Dec 2026",
+     ""
+    ]
+   ],
+   "id": "reserves",
+   "short": "Navy Reserve",
+   "title": "Special Boat Unit 22",
+   "tags": [
+    "sea"
+   ],
+   "status": "Navy Reserve",
+   "photo": "",
+   "role": "After two years of active duty, Jimmy served four years in the Navy Reserve with Special Boat Unit 22, then two more years in the inactive reserve.",
+   "result": "In all, he gave eight years to Navy service before his teaching career took off."
   }
  ],
  "photos": {
@@ -1339,8 +1397,8 @@
   ]
  },
  "intros": {
-  "school": "Jimmy has spent more than three decades at Covington High, first as a student, then as a teacher and coach. A good coach studies what works, prepares for what is coming and finishes the season strong. Those habits, and the trust built with generations of Covington families, are what he brings to City Hall.",
-  "sea": "Before he ever stood in front of a classroom, Jimmy served his country on active duty in the U.S. Navy and was awarded the Armed Forces Expeditionary Service Medal. Service came first, and it still shapes how he works: show up, do the job right and look out for the people beside you.",
+  "school": "Jimmy has spent more than three decades at Covington High, first as a student, then as a teacher and coach. In the classroom he taught Civics, Free Enterprise, World Geography and AP Human Geography, all subjects about how government works, how systems run and how people get along. On the field he learned to study what works and finish the season strong. He brings both to City Hall.",
+  "sea": "Before he ever stood in front of a classroom, Jimmy served his country in the U.S. Navy: two years on active duty, with a tour through the Mediterranean, the Indian Ocean and the Persian Gulf, then four years in the reserve with Special Boat Unit 22 and two in the inactive reserve. He was awarded the Armed Forces Expeditionary Service Medal. Service came first, and it still shapes how he works.",
   "civic": "Long before he held office, Jimmy was showing up for Covington: at the St. Peter food pantry, on the youth soccer fields and through the St. Vincent de Paul Society. For the Inman family, service is not a campaign theme. It is how they have lived in Covington for generations.",
   "money": "On the council since 2023, Jimmy has done the steady work that keeps a city running: reading the ordinances, asking the questions and working with the mayor, city staff and fellow council members to get results. He takes what residents raise straight to Public Works and follows up. As mayor, there would be no learning curve on day one.",
   "safe": "Jimmy believes safety starts close to home: slower streets near schools, patrols where neighbors ask for them and a police department that answers fast. He has spoken up for adding a traffic officer, followed District D’s speed bump requests through review and thanked Covington police for showing up within about a minute of a call.",
