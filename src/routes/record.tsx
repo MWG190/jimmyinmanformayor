@@ -30,7 +30,7 @@ function loadRecordScript(): Promise<void> {
 export const Route = createFileRoute("/record")({
   head: () => ({
     meta: [
-      { title: pageTitle("Jimmy’s Record") },
+      { title: pageTitle("Jimmy’s Record · Interactive") },
       {
         name: "description",
         content:
