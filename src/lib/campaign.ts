@@ -95,9 +95,9 @@ export const record = [
   },
 ] as const;
 
-/** Homepage quote (option 2, "Accountability", from the v3.3 mockup). */
+/** Homepage quote (Matt's wording, Dec 30). */
 export const homeQuote =
-  "When you call City Hall with a concern, you deserve someone who listens, someone who follows through, and someone who calls you back. That’s the responsibility I believe comes with being your mayor.";
+  "Experience teaches that leadership is measured in outcomes: the question answered, the problem resolved, the promise kept. I have spent my life putting in the work to accomplish positive outcomes, and I will continue to do so as your mayor.";
 
 export const highlights = [
   {
