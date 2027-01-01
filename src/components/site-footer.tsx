@@ -1,11 +1,12 @@
 import { Link } from "@tanstack/react-router";
 import { contact, election, social } from "@/lib/campaign";
 import { UpdatesSignup } from "@/components/updates-signup";
+import { FacebookLink } from "@/components/facebook-link";
 
 const link = "font-semibold text-cream hover:text-gold";
 
 export function SiteFooter() {
-  const socials = Object.entries(social).filter(([, href]) => href);
+  const otherSocials = Object.entries(social).filter(([name, href]) => href && name !== "facebook");
 
   return (
     <footer className="border-t-4 border-gold bg-navy text-cream">
@@ -64,11 +65,12 @@ export function SiteFooter() {
               <br />
               <a href={`mailto:${contact.email}`} className={link}>{contact.email}</a>
             </address>
-            {socials.length ? (
+            <FacebookLink className={`mt-3 ${link}`}>Jimmy Inman for Mayor on Facebook</FacebookLink>
+            {otherSocials.length ? (
               <ul className="mt-3 flex gap-4">
-                {socials.map(([name, href]) => (
+                {otherSocials.map(([name, href]) => (
                   <li key={name}>
-                    <a href={href} className={`${link} capitalize`}>{name}</a>
+                    <a href={href} target="_blank" rel="noopener noreferrer" className={`${link} capitalize`}>{name}</a>
                   </li>
                 ))}
               </ul>

@@ -32,7 +32,7 @@ export const DONATE_URL = "";
 
 /** Social profiles. Empty entries are not shown. */
 export const social = {
-  facebook: "",
+  facebook: "https://www.facebook.com/people/Jimmy-Inman-For-Mayor/100089385171764/",
   instagram: "",
 } as const;
 
