@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageIntro } from "@/components/page-intro";
 import { SiteShell } from "@/components/site-shell";
+import { FacebookLink } from "@/components/facebook-link";
 import { pageTitle, posts } from "@/lib/campaign";
 
 export const Route = createFileRoute("/news/")({
@@ -18,6 +19,9 @@ function NewsIndex() {
     <SiteShell>
       <PageIntro kicker="News" title="Campaign news">
         <p>Announcements, events and updates from the Inman campaign.</p>
+        <FacebookLink className="mt-3 font-semibold text-gold underline underline-offset-4 hover:text-paper">
+          Follow day-to-day updates on Facebook
+        </FacebookLink>
       </PageIntro>
       <section>
         <div className="mx-auto max-w-6xl px-5 py-12 sm:px-8">

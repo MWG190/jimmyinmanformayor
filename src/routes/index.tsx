@@ -6,6 +6,7 @@ import { IssueTabs } from "@/components/issue-tabs";
 import { RecordTeaser } from "@/components/record-teaser";
 import { IssuePoll } from "@/components/issue-poll";
 import { SupporterWallTeaser } from "@/components/supporter-wall";
+import { FacebookLink } from "@/components/facebook-link";
 import { homeQuote, pageTitle, photos, pillars } from "@/lib/campaign";
 
 export const Route = createFileRoute("/")({
@@ -197,6 +198,9 @@ function Home() {
               If Jimmy has been your teacher, your coach, or your councilman, tell a neighbor. That is how this campaign
               grows.
             </p>
+            <FacebookLink className="mt-3 font-semibold text-gold underline underline-offset-4 hover:text-paper">
+              Follow Jimmy on Facebook and share his posts
+            </FacebookLink>
           </div>
           <div className="flex flex-wrap gap-3">
             <Link to="/support" className="btn btn-primary">
